@@ -1,0 +1,4 @@
+remodnav==1.1.2
+numpy==1.26.4
+scipy==1.15.3
+pandas==2.3.3

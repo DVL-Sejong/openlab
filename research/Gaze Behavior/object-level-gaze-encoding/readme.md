@@ -9,7 +9,7 @@ Code and data for the paper
 
 **Status:** the manuscript is under review.
 
-The object-level encoder assigns every gaze sample to an object of the stimulus before fixation events are identified, so that a fixation event never spans two objects. This repository contains the encoder, the coordinate-level encoding with the same velocity rule, the measures of transition-structure and path-geometry preservation, and the gaze samples and object label maps of the two recordings used in the paper.
+The object-level encoder assigns every gaze sample to an object of the stimulus before fixation events are identified, so that a fixation event never spans two objects. This repository contains the encoder, the coordinate-level encoding with the same velocity rule, the measures of transition-structure and path-geometry preservation, the scripts that run the four released detectors of the comparison, and the object label maps of the visual-search stimuli.
 
 ## Requirements
 
@@ -41,9 +41,9 @@ The object label maps of the 912 stimuli are included in `data/visual_search/map
 
 | | Free viewing | Visual search |
 |---|---|---|
-| Stimuli | 60 | 912 |
+| Stimuli | 89 | 912 |
 | Observers | 9 | 14 |
-| Observations | 540 | 12,768 |
+| Observations | 801 | 12,768 |
 | Sampling rate | 30 Hz | 240 Hz |
 | Pixels per degree | 61.5 | 34.0 |
 | Velocity threshold | 30°/s | 43.5°/s |
@@ -98,6 +98,8 @@ The command prints the medians below and compares them with `expected/summary.js
 |---|---:|---:|---:|---:|---:|
 | object-level | 12,392 | 0.615 | 0.748 | 2,608 | 157.7 |
 | I-VT | 11,987 | 0.273 | 0.716 | 2,961 | 157.9 |
+
+The four released detectors of the comparison are run and scored by the scripts in [`baselines/`](baselines/README.md).
 
 Tests, which need no data:
 

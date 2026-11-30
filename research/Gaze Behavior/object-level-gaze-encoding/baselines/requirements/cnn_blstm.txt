@@ -1,0 +1,10 @@
+tensorflow==2.9.1
+keras==2.9.0
+protobuf==3.19.6
+numpy==1.23.1
+scipy==1.13.1
+h5py==3.16.0
+scikit-learn==1.5.0
+liac-arff==2.5.0
+jellyfish==0.9.0
+tqdm

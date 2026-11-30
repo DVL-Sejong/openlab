@@ -49,8 +49,8 @@ def _mode_earliest(labels) -> int:
     return max(counts, key=counts.get)
 
 
-def dwell_starts(x, y, radius_px: float) -> list[int]:
-    """Index of the first sample of each dwell."""
+def window_starts(x, y, radius_px: float) -> list[int]:
+    """Index of the first sample of each stabilization window."""
     x = np.asarray(x, dtype=np.float64)
     y = np.asarray(y, dtype=np.float64)
     if not radius_px > 0:
@@ -66,10 +66,10 @@ def dwell_starts(x, y, radius_px: float) -> list[int]:
 
 
 def stabilize_labels(x, y, labels, radius_px: float) -> np.ndarray:
-    """Give every sample of a dwell the most frequent label of the dwell (ties to the earliest)."""
+    """Give every sample of a stabilization window the most frequent label of the window (ties to the earliest)."""
     labels = np.asarray(labels)
     out = labels.astype(np.int64, copy=True)
-    starts = dwell_starts(x, y, radius_px)
+    starts = window_starts(x, y, radius_px)
     for a, b in zip(starts, starts[1:] + [len(out)]):
         out[a:b] = _mode_earliest(labels[a:b])
     return out
@@ -93,7 +93,7 @@ def fixational_samples(t_us, x, y, theta: float) -> np.ndarray:
     return mask
 
 
-def _layers(labels) -> list[tuple[int, int, int]]:
+def _visits(labels) -> list[tuple[int, int, int]]:
     labels = np.asarray(labels)
     out, start = [], 0
     for i in range(1, len(labels)):
@@ -130,7 +130,7 @@ def encode_object_level(t_us, x, y, unit_map, radius_px: float, theta: float, mi
     events: list[Fixation] = []
     if len(t) >= 2:
         fix = fixational_samples(t, x, y, theta)
-        for first, last, unit in _events(_layers(labels), fix):
+        for first, last, unit in _events(_visits(labels), fix):
             if last - first + 1 < min_samples:
                 continue
             events.append(Fixation(int(t[first]), int(t[last]), float(x[first:last + 1].mean()),

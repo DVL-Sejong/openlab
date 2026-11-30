@@ -1,0 +1,20 @@
+{
+ "visual_search": {
+  "remodnav": {
+   "scored": 11472,
+   "nlcs": 0.21428571428571427
+  },
+  "uneye": {
+   "scored": 12139,
+   "nlcs": 0.3
+  },
+  "gazenet": {
+   "scored": 11808,
+   "nlcs": 0.2222222222222222
+  },
+  "cnn_blstm": {
+   "scored": 11827,
+   "nlcs": 0.225
+  }
+ }
+}
