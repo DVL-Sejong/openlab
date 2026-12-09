@@ -1,0 +1,155 @@
+{
+ "stimulus": "i11560614",
+ "height": 861,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 217773
+  },
+  {
+   "id": 1,
+   "label": "tv",
+   "thing": true,
+   "score": 0.996607,
+   "area_px": 3305
+  },
+  {
+   "id": 2,
+   "label": "chair",
+   "thing": true,
+   "score": 0.987594,
+   "area_px": 14113
+  },
+  {
+   "id": 3,
+   "label": "book",
+   "thing": true,
+   "score": 0.883151,
+   "area_px": 829
+  },
+  {
+   "id": 4,
+   "label": "cardboard",
+   "thing": false,
+   "score": 0.988309,
+   "area_px": 13003
+  },
+  {
+   "id": 5,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.991518,
+   "area_px": 44297
+  },
+  {
+   "id": 6,
+   "label": "floor-other-merged",
+   "thing": false,
+   "score": 0.990659,
+   "area_px": 149713
+  },
+  {
+   "id": 7,
+   "label": "suitcase",
+   "thing": true,
+   "score": 0.614103,
+   "area_px": 8779
+  },
+  {
+   "id": 8,
+   "label": "rug-merged",
+   "thing": false,
+   "score": 0.919602,
+   "area_px": 28666
+  },
+  {
+   "id": 9,
+   "label": "stairs",
+   "thing": false,
+   "score": 0.976585,
+   "area_px": 85794
+  },
+  {
+   "id": 10,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.993552,
+   "area_px": 203807
+  },
+  {
+   "id": 11,
+   "label": "chair",
+   "thing": true,
+   "score": 0.505702,
+   "area_px": 4432
+  },
+  {
+   "id": 12,
+   "label": "cabinet-merged",
+   "thing": false,
+   "score": 0.925421,
+   "area_px": 70124
+  },
+  {
+   "id": 13,
+   "label": "chair",
+   "thing": true,
+   "score": 0.995531,
+   "area_px": 6355
+  },
+  {
+   "id": 14,
+   "label": "tv",
+   "thing": true,
+   "score": 0.98424,
+   "area_px": 3033
+  },
+  {
+   "id": 15,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.786593,
+   "area_px": 17682
+  },
+  {
+   "id": 16,
+   "label": "mouse",
+   "thing": true,
+   "score": 0.965673,
+   "area_px": 308
+  },
+  {
+   "id": 17,
+   "label": "tv",
+   "thing": true,
+   "score": 0.963594,
+   "area_px": 3018
+  },
+  {
+   "id": 18,
+   "label": "keyboard",
+   "thing": true,
+   "score": 0.993131,
+   "area_px": 1914
+  },
+  {
+   "id": 19,
+   "label": "keyboard",
+   "thing": true,
+   "score": 0.992728,
+   "area_px": 1300
+  },
+  {
+   "id": 20,
+   "label": "paper-merged",
+   "thing": false,
+   "score": 0.970461,
+   "area_px": 3419
+  }
+ ]
+}

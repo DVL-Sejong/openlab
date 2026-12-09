@@ -1,0 +1,50 @@
+{
+ "stimulus": "i2248598896",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 650851
+  },
+  {
+   "id": 1,
+   "label": "food-other-merged",
+   "thing": false,
+   "score": 0.89072,
+   "area_px": 41510
+  },
+  {
+   "id": 2,
+   "label": "tv",
+   "thing": true,
+   "score": 0.583646,
+   "area_px": 45564
+  },
+  {
+   "id": 3,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.950504,
+   "area_px": 42950
+  },
+  {
+   "id": 4,
+   "label": "donut",
+   "thing": true,
+   "score": 0.646764,
+   "area_px": 1915
+  },
+  {
+   "id": 5,
+   "label": "light",
+   "thing": false,
+   "score": 0.984782,
+   "area_px": 3642
+  }
+ ]
+}

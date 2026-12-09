@@ -1,4 +1,5 @@
 from __future__ import annotations
+from collections import Counter
 
 import numpy as np
 
@@ -30,12 +31,70 @@ def edit_distance(a, b) -> int:
 
 
 def transition_scores(reference, sequence) -> dict:
-    """LCS and edit distance against the reference, both normalized by the reference length."""
+    """LCS and edit distance against the reference, both normalized by the reference length, and the
+    precision, the LCS divided by the length of the sequence."""
     g, r = list(reference), list(sequence)
     if not g:
         raise ValueError('empty reference')
     lcs, ed = lcs_length(g, r), edit_distance(g, r)
-    return dict(lcs=lcs, ed=ed, reference_length=len(g), sequence_length=len(r), nlcs=lcs / len(g), ned=ed / len(g))
+    return dict(lcs=lcs, ed=ed, reference_length=len(g), sequence_length=len(r), nlcs=lcs / len(g), ned=ed / len(g),
+                precision=lcs / len(r) if r else None)
+
+
+def compare_sequences(a, b) -> dict:
+    """Two sequences compared without a reference: whether they are identical, whether they hold the
+    same set of units, and the LCS divided by the length of the longer one (None if one is empty)."""
+    a, b = list(a), list(b)
+    return dict(identical=a == b, same_set=set(a) == set(b),
+                lcs_over_longer=lcs_length(a, b) / max(len(a), len(b)) if a and b else None)
+
+
+def sequence_measures(sequence) -> dict:
+    """Distinct units, transitions and revisits of a transition sequence."""
+    s = list(sequence)
+    return dict(units=len(set(s)), transitions=max(len(s) - 1, 0), revisits=len(s) - len(set(s)))
+
+
+def dwell_times(events, sample_interval_us: float) -> dict[int, float]:
+    """Summed duration of the fixation events on each unit, in microseconds. An event lasts from its
+    first to its last sample plus one sampling interval."""
+    out: dict[int, float] = {}
+    for e in events:
+        out[e.unit] = out.get(e.unit, 0.0) + (e.t_end - e.t_start) + sample_interval_us
+    return out
+
+
+def longest_dwell(dwell_times_of_observations) -> int | None:
+    """Unit with the longest dwell time summed over the observations of a stimulus."""
+    total: dict[int, float] = {}
+    for d in dwell_times_of_observations:
+        for unit, v in d.items():
+            total[unit] = total.get(unit, 0.0) + v
+    return max(total, key=total.get) if total else None
+
+
+def transition_counts(sequences, ordered: bool = False) -> Counter:
+    """Transitions between two units counted over the sequences of a stimulus, as unordered pairs
+    unless ordered is set."""
+    counts: Counter = Counter()
+    for s in sequences:
+        s = list(s)
+        counts.update((a, b) if ordered else frozenset((a, b)) for a, b in zip(s, s[1:]))
+    return counts
+
+
+def most_frequent_transitions(counts) -> set:
+    """The pairs with the highest count."""
+    if not counts:
+        return set()
+    top = max(counts.values())
+    return {pair for pair, c in counts.items() if c == top}
+
+
+def distribution_overlap(a, b) -> float:
+    """Overlap of two distributions of transitions: the sum over the pairs of the smaller share."""
+    na, nb = sum(a.values()), sum(b.values())
+    return sum(min(a.get(q, 0) / na, b.get(q, 0) / nb) for q in set(a) | set(b))
 
 
 def stroke_mask(points, half_width: float, shape: tuple[int, int]) -> np.ndarray:

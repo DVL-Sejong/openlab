@@ -1,0 +1,50 @@
+{
+ "stimulus": "istatic_coast_landscape_outdoor_dsc03095",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 9972
+  },
+  {
+   "id": 1,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.97336,
+   "area_px": 16395
+  },
+  {
+   "id": 2,
+   "label": "sea",
+   "thing": false,
+   "score": 0.996707,
+   "area_px": 175262
+  },
+  {
+   "id": 3,
+   "label": "rock-merged",
+   "thing": false,
+   "score": 0.877082,
+   "area_px": 379090
+  },
+  {
+   "id": 4,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999184,
+   "area_px": 196037
+  },
+  {
+   "id": 5,
+   "label": "mountain-merged",
+   "thing": false,
+   "score": 0.975961,
+   "area_px": 9676
+  }
+ ]
+}

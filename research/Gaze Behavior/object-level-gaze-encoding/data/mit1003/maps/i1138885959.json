@@ -1,0 +1,127 @@
+{
+ "stimulus": "i1138885959",
+ "height": 683,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 31066
+  },
+  {
+   "id": 1,
+   "label": "bird",
+   "thing": true,
+   "score": 0.981224,
+   "area_px": 253
+  },
+  {
+   "id": 2,
+   "label": "bird",
+   "thing": true,
+   "score": 0.979103,
+   "area_px": 236
+  },
+  {
+   "id": 3,
+   "label": "bird",
+   "thing": true,
+   "score": 0.998795,
+   "area_px": 1723
+  },
+  {
+   "id": 4,
+   "label": "bird",
+   "thing": true,
+   "score": 0.998607,
+   "area_px": 1802
+  },
+  {
+   "id": 5,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.897901,
+   "area_px": 231579
+  },
+  {
+   "id": 6,
+   "label": "bird",
+   "thing": true,
+   "score": 0.975304,
+   "area_px": 343
+  },
+  {
+   "id": 7,
+   "label": "bird",
+   "thing": true,
+   "score": 0.950496,
+   "area_px": 346
+  },
+  {
+   "id": 8,
+   "label": "river",
+   "thing": false,
+   "score": 0.943519,
+   "area_px": 349722
+  },
+  {
+   "id": 9,
+   "label": "bird",
+   "thing": true,
+   "score": 0.990072,
+   "area_px": 290
+  },
+  {
+   "id": 10,
+   "label": "bird",
+   "thing": true,
+   "score": 0.973045,
+   "area_px": 359
+  },
+  {
+   "id": 11,
+   "label": "bird",
+   "thing": true,
+   "score": 0.982965,
+   "area_px": 182
+  },
+  {
+   "id": 12,
+   "label": "rock-merged",
+   "thing": false,
+   "score": 0.932928,
+   "area_px": 79995
+  },
+  {
+   "id": 13,
+   "label": "bird",
+   "thing": true,
+   "score": 0.988815,
+   "area_px": 426
+  },
+  {
+   "id": 14,
+   "label": "bird",
+   "thing": true,
+   "score": 0.988033,
+   "area_px": 355
+  },
+  {
+   "id": 15,
+   "label": "bird",
+   "thing": true,
+   "score": 0.986444,
+   "area_px": 254
+  },
+  {
+   "id": 16,
+   "label": "bird",
+   "thing": true,
+   "score": 0.982661,
+   "area_px": 461
+  }
+ ]
+}

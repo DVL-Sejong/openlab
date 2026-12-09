@@ -18,9 +18,9 @@ from . import features                                              # noqa: E402
 
 EXTERNAL = HERE / 'external'
 ENVS = HERE / 'envs'
-RATE_HZ = {'free_viewing': 33.373938300881235, 'visual_search': 239.98080153587713}
-FRAME_PX = {'free_viewing': (1920.0, 1080.0), 'visual_search': (800.0, 600.0)}
-VIEWING_MM = {'free_viewing': 650.0, 'visual_search': 750.0}
+RATE_HZ = {'free_viewing': 33.373938300881235, 'visual_search': 239.98080153587713, 'mit1003': 240.0}
+FRAME_PX = {'free_viewing': (1920.0, 1080.0), 'visual_search': (800.0, 600.0), 'mit1003': (1024.0, 768.0)}
+VIEWING_MM = {'free_viewing': 650.0, 'visual_search': 750.0, 'mit1003': 609.6}
 FRAME_DEG = {'visual_search': (23.5, 17.7)}
 REMODNAV_SAVGOL_S = 0.019
 UNEYE_MIN_SAMPLES = 25

@@ -1,0 +1,29 @@
+{
+ "stimulus": "i1156480850",
+ "height": 1024,
+ "width": 933,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 45409
+  },
+  {
+   "id": 1,
+   "label": "wall-tile",
+   "thing": false,
+   "score": 0.994921,
+   "area_px": 740976
+  },
+  {
+   "id": 2,
+   "label": "towel",
+   "thing": false,
+   "score": 0.991503,
+   "area_px": 169007
+  }
+ ]
+}

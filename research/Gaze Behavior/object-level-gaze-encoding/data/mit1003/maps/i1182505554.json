@@ -1,0 +1,29 @@
+{
+ "stimulus": "i1182505554",
+ "height": 683,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 18855
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.994459,
+   "area_px": 487884
+  },
+  {
+   "id": 2,
+   "label": "bed",
+   "thing": true,
+   "score": 0.930473,
+   "area_px": 192653
+  }
+ ]
+}

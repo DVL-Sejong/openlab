@@ -1,0 +1,386 @@
+{
+ "stimulus": "istatic_street_outdoor_palma_mallorca_spain_IMG_0805",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 211349
+  },
+  {
+   "id": 1,
+   "label": "chair",
+   "thing": true,
+   "score": 0.994753,
+   "area_px": 4562
+  },
+  {
+   "id": 2,
+   "label": "chair",
+   "thing": true,
+   "score": 0.988043,
+   "area_px": 2221
+  },
+  {
+   "id": 3,
+   "label": "umbrella",
+   "thing": true,
+   "score": 0.694192,
+   "area_px": 21025
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.984971,
+   "area_px": 556
+  },
+  {
+   "id": 5,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.931612,
+   "area_px": 342
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.957976,
+   "area_px": 468
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.970203,
+   "area_px": 1050
+  },
+  {
+   "id": 8,
+   "label": "chair",
+   "thing": true,
+   "score": 0.996993,
+   "area_px": 36691
+  },
+  {
+   "id": 9,
+   "label": "chair",
+   "thing": true,
+   "score": 0.997988,
+   "area_px": 57730
+  },
+  {
+   "id": 10,
+   "label": "person",
+   "thing": true,
+   "score": 0.997789,
+   "area_px": 3189
+  },
+  {
+   "id": 11,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.962497,
+   "area_px": 3867
+  },
+  {
+   "id": 12,
+   "label": "chair",
+   "thing": true,
+   "score": 0.908731,
+   "area_px": 1483
+  },
+  {
+   "id": 13,
+   "label": "person",
+   "thing": true,
+   "score": 0.947791,
+   "area_px": 557
+  },
+  {
+   "id": 14,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.504985,
+   "area_px": 5532
+  },
+  {
+   "id": 15,
+   "label": "person",
+   "thing": true,
+   "score": 0.999018,
+   "area_px": 9018
+  },
+  {
+   "id": 16,
+   "label": "chair",
+   "thing": true,
+   "score": 0.895832,
+   "area_px": 306
+  },
+  {
+   "id": 17,
+   "label": "person",
+   "thing": true,
+   "score": 0.995955,
+   "area_px": 2059
+  },
+  {
+   "id": 18,
+   "label": "person",
+   "thing": true,
+   "score": 0.999676,
+   "area_px": 21316
+  },
+  {
+   "id": 19,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.989852,
+   "area_px": 3579
+  },
+  {
+   "id": 20,
+   "label": "chair",
+   "thing": true,
+   "score": 0.996342,
+   "area_px": 11961
+  },
+  {
+   "id": 21,
+   "label": "umbrella",
+   "thing": true,
+   "score": 0.996571,
+   "area_px": 13211
+  },
+  {
+   "id": 22,
+   "label": "chair",
+   "thing": true,
+   "score": 0.986918,
+   "area_px": 12848
+  },
+  {
+   "id": 23,
+   "label": "chair",
+   "thing": true,
+   "score": 0.846601,
+   "area_px": 460
+  },
+  {
+   "id": 24,
+   "label": "wall-brick",
+   "thing": false,
+   "score": 0.96154,
+   "area_px": 8109
+  },
+  {
+   "id": 25,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.851592,
+   "area_px": 944
+  },
+  {
+   "id": 26,
+   "label": "ceiling-merged",
+   "thing": false,
+   "score": 0.839961,
+   "area_px": 63616
+  },
+  {
+   "id": 27,
+   "label": "person",
+   "thing": true,
+   "score": 0.827021,
+   "area_px": 279
+  },
+  {
+   "id": 28,
+   "label": "cup",
+   "thing": true,
+   "score": 0.524502,
+   "area_px": 208
+  },
+  {
+   "id": 29,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.878964,
+   "area_px": 474
+  },
+  {
+   "id": 30,
+   "label": "door-stuff",
+   "thing": false,
+   "score": 0.957862,
+   "area_px": 8378
+  },
+  {
+   "id": 31,
+   "label": "person",
+   "thing": true,
+   "score": 0.999519,
+   "area_px": 39764
+  },
+  {
+   "id": 32,
+   "label": "person",
+   "thing": true,
+   "score": 0.81574,
+   "area_px": 594
+  },
+  {
+   "id": 33,
+   "label": "person",
+   "thing": true,
+   "score": 0.965776,
+   "area_px": 13128
+  },
+  {
+   "id": 34,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.919946,
+   "area_px": 3277
+  },
+  {
+   "id": 35,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.955736,
+   "area_px": 37527
+  },
+  {
+   "id": 36,
+   "label": "chair",
+   "thing": true,
+   "score": 0.99861,
+   "area_px": 40396
+  },
+  {
+   "id": 37,
+   "label": "backpack",
+   "thing": true,
+   "score": 0.94662,
+   "area_px": 332
+  },
+  {
+   "id": 38,
+   "label": "cell phone",
+   "thing": true,
+   "score": 0.9245,
+   "area_px": 89
+  },
+  {
+   "id": 39,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.896617,
+   "area_px": 1152
+  },
+  {
+   "id": 40,
+   "label": "chair",
+   "thing": true,
+   "score": 0.6414,
+   "area_px": 838
+  },
+  {
+   "id": 41,
+   "label": "chair",
+   "thing": true,
+   "score": 0.937159,
+   "area_px": 699
+  },
+  {
+   "id": 42,
+   "label": "chair",
+   "thing": true,
+   "score": 0.976246,
+   "area_px": 828
+  },
+  {
+   "id": 43,
+   "label": "person",
+   "thing": true,
+   "score": 0.999429,
+   "area_px": 9444
+  },
+  {
+   "id": 44,
+   "label": "chair",
+   "thing": true,
+   "score": 0.984953,
+   "area_px": 1198
+  },
+  {
+   "id": 45,
+   "label": "person",
+   "thing": true,
+   "score": 0.964424,
+   "area_px": 257
+  },
+  {
+   "id": 46,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.934763,
+   "area_px": 2666
+  },
+  {
+   "id": 47,
+   "label": "window-other",
+   "thing": false,
+   "score": 0.970696,
+   "area_px": 16103
+  },
+  {
+   "id": 48,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.967605,
+   "area_px": 1075
+  },
+  {
+   "id": 49,
+   "label": "person",
+   "thing": true,
+   "score": 0.969851,
+   "area_px": 1805
+  },
+  {
+   "id": 50,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.999164,
+   "area_px": 105607
+  },
+  {
+   "id": 51,
+   "label": "chair",
+   "thing": true,
+   "score": 0.888164,
+   "area_px": 739
+  },
+  {
+   "id": 52,
+   "label": "chair",
+   "thing": true,
+   "score": 0.938087,
+   "area_px": 427
+  },
+  {
+   "id": 53,
+   "label": "chair",
+   "thing": true,
+   "score": 0.554549,
+   "area_px": 1099
+  }
+ ]
+}

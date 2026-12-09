@@ -1,0 +1,204 @@
+{
+ "stimulus": "istatic_outdoor_urban_city_london_uk_IMG_8638",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 18403
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.966207,
+   "area_px": 212
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.959339,
+   "area_px": 342
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.863473,
+   "area_px": 121
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.97958,
+   "area_px": 230
+  },
+  {
+   "id": 5,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.990702,
+   "area_px": 293395
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.998436,
+   "area_px": 860
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.999667,
+   "area_px": 6344
+  },
+  {
+   "id": 8,
+   "label": "wall-brick",
+   "thing": false,
+   "score": 0.943624,
+   "area_px": 43563
+  },
+  {
+   "id": 9,
+   "label": "person",
+   "thing": true,
+   "score": 0.952547,
+   "area_px": 151
+  },
+  {
+   "id": 10,
+   "label": "person",
+   "thing": true,
+   "score": 0.990269,
+   "area_px": 657
+  },
+  {
+   "id": 11,
+   "label": "road",
+   "thing": false,
+   "score": 0.994469,
+   "area_px": 64223
+  },
+  {
+   "id": 12,
+   "label": "person",
+   "thing": true,
+   "score": 0.998063,
+   "area_px": 1627
+  },
+  {
+   "id": 13,
+   "label": "car",
+   "thing": true,
+   "score": 0.998876,
+   "area_px": 7903
+  },
+  {
+   "id": 14,
+   "label": "person",
+   "thing": true,
+   "score": 0.941683,
+   "area_px": 170
+  },
+  {
+   "id": 15,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.992418,
+   "area_px": 66135
+  },
+  {
+   "id": 16,
+   "label": "stairs",
+   "thing": false,
+   "score": 0.966865,
+   "area_px": 7325
+  },
+  {
+   "id": 17,
+   "label": "person",
+   "thing": true,
+   "score": 0.955613,
+   "area_px": 164
+  },
+  {
+   "id": 18,
+   "label": "car",
+   "thing": true,
+   "score": 0.890878,
+   "area_px": 174
+  },
+  {
+   "id": 19,
+   "label": "backpack",
+   "thing": true,
+   "score": 0.988431,
+   "area_px": 262
+  },
+  {
+   "id": 20,
+   "label": "car",
+   "thing": true,
+   "score": 0.994737,
+   "area_px": 559
+  },
+  {
+   "id": 21,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.948032,
+   "area_px": 109494
+  },
+  {
+   "id": 22,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.99943,
+   "area_px": 147498
+  },
+  {
+   "id": 23,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.828452,
+   "area_px": 406
+  },
+  {
+   "id": 24,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.988822,
+   "area_px": 404
+  },
+  {
+   "id": 25,
+   "label": "car",
+   "thing": true,
+   "score": 0.969937,
+   "area_px": 245
+  },
+  {
+   "id": 26,
+   "label": "car",
+   "thing": true,
+   "score": 0.922345,
+   "area_px": 141
+  },
+  {
+   "id": 27,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.998443,
+   "area_px": 15424
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "stimulus": "istatic_outdoor_street_village_puigpunyent_mallorca_spain_IMG_4220",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 20325
+  },
+  {
+   "id": 1,
+   "label": "car",
+   "thing": true,
+   "score": 0.999702,
+   "area_px": 15535
+  },
+  {
+   "id": 2,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.823438,
+   "area_px": 3993
+  },
+  {
+   "id": 3,
+   "label": "road",
+   "thing": false,
+   "score": 0.994442,
+   "area_px": 416925
+  },
+  {
+   "id": 4,
+   "label": "stop sign",
+   "thing": true,
+   "score": 0.999171,
+   "area_px": 3450
+  },
+  {
+   "id": 5,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.989087,
+   "area_px": 69025
+  },
+  {
+   "id": 6,
+   "label": "house",
+   "thing": false,
+   "score": 0.975497,
+   "area_px": 43697
+  },
+  {
+   "id": 7,
+   "label": "car",
+   "thing": true,
+   "score": 0.997904,
+   "area_px": 10642
+  },
+  {
+   "id": 8,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.98407,
+   "area_px": 20697
+  },
+  {
+   "id": 9,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.995935,
+   "area_px": 16599
+  },
+  {
+   "id": 10,
+   "label": "roof",
+   "thing": false,
+   "score": 0.900786,
+   "area_px": 7471
+  },
+  {
+   "id": 11,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.99962,
+   "area_px": 158073
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "stimulus": "i2290865981",
+ "height": 1024,
+ "width": 681,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 104034
+  },
+  {
+   "id": 1,
+   "label": "car",
+   "thing": true,
+   "score": 0.999296,
+   "area_px": 272504
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.999814,
+   "area_px": 124554
+  },
+  {
+   "id": 3,
+   "label": "ceiling-merged",
+   "thing": false,
+   "score": 0.964675,
+   "area_px": 80530
+  },
+  {
+   "id": 4,
+   "label": "road",
+   "thing": false,
+   "score": 0.94359,
+   "area_px": 6292
+  },
+  {
+   "id": 5,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.974749,
+   "area_px": 21123
+  },
+  {
+   "id": 6,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.739506,
+   "area_px": 22825
+  },
+  {
+   "id": 7,
+   "label": "tie",
+   "thing": true,
+   "score": 0.990046,
+   "area_px": 2206
+  },
+  {
+   "id": 8,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.843053,
+   "area_px": 5914
+  },
+  {
+   "id": 9,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.997001,
+   "area_px": 21038
+  },
+  {
+   "id": 10,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.996522,
+   "area_px": 36324
+  }
+ ]
+}

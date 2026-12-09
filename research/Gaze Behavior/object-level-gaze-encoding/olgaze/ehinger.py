@@ -22,8 +22,7 @@ def _sources(folder: Path):
 
 def prepare(folder: Path, map_folder: Path) -> int:
     """Convert the eye data of Ehinger et al. (2009) found in folder into gaze/<observation>.csv
-    and observations.csv. Coordinates are kept to 16 significant digits. Returns the number of
-    observations written."""
+    and observations.csv. Returns the number of observations written."""
     from scipy.io import loadmat
     sources = _sources(folder)
     if not sources:

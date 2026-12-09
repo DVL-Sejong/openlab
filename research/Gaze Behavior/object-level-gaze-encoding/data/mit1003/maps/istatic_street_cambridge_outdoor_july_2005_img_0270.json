@@ -1,0 +1,197 @@
+{
+ "stimulus": "istatic_street_cambridge_outdoor_july_2005_img_0270",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 289546
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.997551,
+   "area_px": 881
+  },
+  {
+   "id": 2,
+   "label": "car",
+   "thing": true,
+   "score": 0.790932,
+   "area_px": 1576
+  },
+  {
+   "id": 3,
+   "label": "car",
+   "thing": true,
+   "score": 0.982697,
+   "area_px": 91687
+  },
+  {
+   "id": 4,
+   "label": "car",
+   "thing": true,
+   "score": 0.985365,
+   "area_px": 496
+  },
+  {
+   "id": 5,
+   "label": "parking meter",
+   "thing": true,
+   "score": 0.994398,
+   "area_px": 593
+  },
+  {
+   "id": 6,
+   "label": "car",
+   "thing": true,
+   "score": 0.739245,
+   "area_px": 93
+  },
+  {
+   "id": 7,
+   "label": "car",
+   "thing": true,
+   "score": 0.939845,
+   "area_px": 361
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.99808,
+   "area_px": 661
+  },
+  {
+   "id": 9,
+   "label": "person",
+   "thing": true,
+   "score": 0.998978,
+   "area_px": 740
+  },
+  {
+   "id": 10,
+   "label": "car",
+   "thing": true,
+   "score": 0.960292,
+   "area_px": 249
+  },
+  {
+   "id": 11,
+   "label": "door-stuff",
+   "thing": false,
+   "score": 0.946723,
+   "area_px": 32419
+  },
+  {
+   "id": 12,
+   "label": "person",
+   "thing": true,
+   "score": 0.999634,
+   "area_px": 3551
+  },
+  {
+   "id": 13,
+   "label": "road",
+   "thing": false,
+   "score": 0.990973,
+   "area_px": 12900
+  },
+  {
+   "id": 14,
+   "label": "car",
+   "thing": true,
+   "score": 0.935579,
+   "area_px": 4975
+  },
+  {
+   "id": 15,
+   "label": "clock",
+   "thing": true,
+   "score": 0.973533,
+   "area_px": 346
+  },
+  {
+   "id": 16,
+   "label": "car",
+   "thing": true,
+   "score": 0.938918,
+   "area_px": 249
+  },
+  {
+   "id": 17,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.995123,
+   "area_px": 178681
+  },
+  {
+   "id": 18,
+   "label": "car",
+   "thing": true,
+   "score": 0.956799,
+   "area_px": 20103
+  },
+  {
+   "id": 19,
+   "label": "car",
+   "thing": true,
+   "score": 0.997104,
+   "area_px": 767
+  },
+  {
+   "id": 20,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.920746,
+   "area_px": 5269
+  },
+  {
+   "id": 21,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999345,
+   "area_px": 86567
+  },
+  {
+   "id": 22,
+   "label": "parking meter",
+   "thing": true,
+   "score": 0.989207,
+   "area_px": 212
+  },
+  {
+   "id": 23,
+   "label": "car",
+   "thing": true,
+   "score": 0.99855,
+   "area_px": 3218
+  },
+  {
+   "id": 24,
+   "label": "car",
+   "thing": true,
+   "score": 0.952572,
+   "area_px": 269
+  },
+  {
+   "id": 25,
+   "label": "car",
+   "thing": true,
+   "score": 0.777887,
+   "area_px": 666
+  },
+  {
+   "id": 26,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.999546,
+   "area_px": 49357
+  }
+ ]
+}

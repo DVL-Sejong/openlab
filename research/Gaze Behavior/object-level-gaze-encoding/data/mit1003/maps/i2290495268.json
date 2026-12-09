@@ -1,0 +1,176 @@
+{
+ "stimulus": "i2290495268",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 88929
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.999402,
+   "area_px": 42161
+  },
+  {
+   "id": 2,
+   "label": "sports ball",
+   "thing": true,
+   "score": 0.910045,
+   "area_px": 372
+  },
+  {
+   "id": 3,
+   "label": "sports ball",
+   "thing": true,
+   "score": 0.989323,
+   "area_px": 475
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.996568,
+   "area_px": 15170
+  },
+  {
+   "id": 5,
+   "label": "sports ball",
+   "thing": true,
+   "score": 0.863937,
+   "area_px": 425
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.99893,
+   "area_px": 19582
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.999715,
+   "area_px": 17301
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.999837,
+   "area_px": 77608
+  },
+  {
+   "id": 9,
+   "label": "person",
+   "thing": true,
+   "score": 0.937284,
+   "area_px": 7616
+  },
+  {
+   "id": 10,
+   "label": "wall-brick",
+   "thing": false,
+   "score": 0.981424,
+   "area_px": 52266
+  },
+  {
+   "id": 11,
+   "label": "ceiling-merged",
+   "thing": false,
+   "score": 0.968916,
+   "area_px": 95049
+  },
+  {
+   "id": 12,
+   "label": "door-stuff",
+   "thing": false,
+   "score": 0.975547,
+   "area_px": 31228
+  },
+  {
+   "id": 13,
+   "label": "person",
+   "thing": true,
+   "score": 0.997604,
+   "area_px": 84392
+  },
+  {
+   "id": 14,
+   "label": "person",
+   "thing": true,
+   "score": 0.998729,
+   "area_px": 31815
+  },
+  {
+   "id": 15,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.992781,
+   "area_px": 126146
+  },
+  {
+   "id": 16,
+   "label": "sports ball",
+   "thing": true,
+   "score": 0.990258,
+   "area_px": 224
+  },
+  {
+   "id": 17,
+   "label": "wall-wood",
+   "thing": false,
+   "score": 0.81095,
+   "area_px": 65242
+  },
+  {
+   "id": 18,
+   "label": "person",
+   "thing": true,
+   "score": 0.952968,
+   "area_px": 1415
+  },
+  {
+   "id": 19,
+   "label": "sports ball",
+   "thing": true,
+   "score": 0.991229,
+   "area_px": 425
+  },
+  {
+   "id": 20,
+   "label": "sports ball",
+   "thing": true,
+   "score": 0.977252,
+   "area_px": 373
+  },
+  {
+   "id": 21,
+   "label": "sports ball",
+   "thing": true,
+   "score": 0.981997,
+   "area_px": 213
+  },
+  {
+   "id": 22,
+   "label": "light",
+   "thing": false,
+   "score": 0.990547,
+   "area_px": 24955
+  },
+  {
+   "id": 23,
+   "label": "paper-merged",
+   "thing": false,
+   "score": 0.916487,
+   "area_px": 3050
+  }
+ ]
+}

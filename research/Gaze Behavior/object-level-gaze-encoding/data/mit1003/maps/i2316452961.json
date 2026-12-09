@@ -1,0 +1,78 @@
+{
+ "stimulus": "i2316452961",
+ "height": 681,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 68804
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.999916,
+   "area_px": 188325
+  },
+  {
+   "id": 2,
+   "label": "wall-brick",
+   "thing": false,
+   "score": 0.991967,
+   "area_px": 127008
+  },
+  {
+   "id": 3,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.989789,
+   "area_px": 38397
+  },
+  {
+   "id": 4,
+   "label": "tv",
+   "thing": true,
+   "score": 0.991483,
+   "area_px": 206526
+  },
+  {
+   "id": 5,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.926975,
+   "area_px": 3790
+  },
+  {
+   "id": 6,
+   "label": "chair",
+   "thing": true,
+   "score": 0.972677,
+   "area_px": 3298
+  },
+  {
+   "id": 7,
+   "label": "chair",
+   "thing": true,
+   "score": 0.967295,
+   "area_px": 44187
+  },
+  {
+   "id": 8,
+   "label": "laptop",
+   "thing": true,
+   "score": 0.979463,
+   "area_px": 9133
+  },
+  {
+   "id": 9,
+   "label": "window-other",
+   "thing": false,
+   "score": 0.812218,
+   "area_px": 7876
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "stimulus": "i2297503703",
+ "height": 1024,
+ "width": 679,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 4701
+  },
+  {
+   "id": 1,
+   "label": "traffic light",
+   "thing": true,
+   "score": 0.939434,
+   "area_px": 690595
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "stimulus": "i2274554255",
+ "height": 1024,
+ "width": 647,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 546
+  },
+  {
+   "id": 1,
+   "label": "bird",
+   "thing": true,
+   "score": 0.999269,
+   "area_px": 2100
+  },
+  {
+   "id": 2,
+   "label": "bird",
+   "thing": true,
+   "score": 0.998099,
+   "area_px": 1233
+  },
+  {
+   "id": 3,
+   "label": "bird",
+   "thing": true,
+   "score": 0.995264,
+   "area_px": 1373
+  },
+  {
+   "id": 4,
+   "label": "bird",
+   "thing": true,
+   "score": 0.996813,
+   "area_px": 1479
+  },
+  {
+   "id": 5,
+   "label": "bird",
+   "thing": true,
+   "score": 0.998934,
+   "area_px": 2124
+  },
+  {
+   "id": 6,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999258,
+   "area_px": 650682
+  },
+  {
+   "id": 7,
+   "label": "bird",
+   "thing": true,
+   "score": 0.999282,
+   "area_px": 2253
+  },
+  {
+   "id": 8,
+   "label": "bird",
+   "thing": true,
+   "score": 0.996439,
+   "area_px": 738
+  }
+ ]
+}

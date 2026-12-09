@@ -1,0 +1,232 @@
+{
+ "stimulus": "istatic_boston_street_april_p1010179",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 29337
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.996322,
+   "area_px": 481
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.98022,
+   "area_px": 1231
+  },
+  {
+   "id": 3,
+   "label": "book",
+   "thing": true,
+   "score": 0.82557,
+   "area_px": 149
+  },
+  {
+   "id": 4,
+   "label": "car",
+   "thing": true,
+   "score": 0.995915,
+   "area_px": 6742
+  },
+  {
+   "id": 5,
+   "label": "dog",
+   "thing": true,
+   "score": 0.999404,
+   "area_px": 2075
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.985868,
+   "area_px": 713
+  },
+  {
+   "id": 7,
+   "label": "banner",
+   "thing": false,
+   "score": 0.865031,
+   "area_px": 4405
+  },
+  {
+   "id": 8,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.980951,
+   "area_px": 459718
+  },
+  {
+   "id": 9,
+   "label": "person",
+   "thing": true,
+   "score": 0.998678,
+   "area_px": 1909
+  },
+  {
+   "id": 10,
+   "label": "person",
+   "thing": true,
+   "score": 0.992925,
+   "area_px": 2156
+  },
+  {
+   "id": 11,
+   "label": "person",
+   "thing": true,
+   "score": 0.989726,
+   "area_px": 1516
+  },
+  {
+   "id": 12,
+   "label": "book",
+   "thing": true,
+   "score": 0.739734,
+   "area_px": 203
+  },
+  {
+   "id": 13,
+   "label": "person",
+   "thing": true,
+   "score": 0.999077,
+   "area_px": 2026
+  },
+  {
+   "id": 14,
+   "label": "person",
+   "thing": true,
+   "score": 0.758601,
+   "area_px": 1870
+  },
+  {
+   "id": 15,
+   "label": "road",
+   "thing": false,
+   "score": 0.997328,
+   "area_px": 145216
+  },
+  {
+   "id": 16,
+   "label": "person",
+   "thing": true,
+   "score": 0.998357,
+   "area_px": 4736
+  },
+  {
+   "id": 17,
+   "label": "car",
+   "thing": true,
+   "score": 0.997657,
+   "area_px": 2220
+  },
+  {
+   "id": 18,
+   "label": "book",
+   "thing": true,
+   "score": 0.571702,
+   "area_px": 179
+  },
+  {
+   "id": 19,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.98595,
+   "area_px": 43419
+  },
+  {
+   "id": 20,
+   "label": "person",
+   "thing": true,
+   "score": 0.990527,
+   "area_px": 1464
+  },
+  {
+   "id": 21,
+   "label": "person",
+   "thing": true,
+   "score": 0.982122,
+   "area_px": 391
+  },
+  {
+   "id": 22,
+   "label": "person",
+   "thing": true,
+   "score": 0.998714,
+   "area_px": 2474
+  },
+  {
+   "id": 23,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.959875,
+   "area_px": 237
+  },
+  {
+   "id": 24,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.998945,
+   "area_px": 64448
+  },
+  {
+   "id": 25,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.809746,
+   "area_px": 127
+  },
+  {
+   "id": 26,
+   "label": "book",
+   "thing": true,
+   "score": 0.836661,
+   "area_px": 119
+  },
+  {
+   "id": 27,
+   "label": "book",
+   "thing": true,
+   "score": 0.815076,
+   "area_px": 74
+  },
+  {
+   "id": 28,
+   "label": "roof",
+   "thing": false,
+   "score": 0.888572,
+   "area_px": 3552
+  },
+  {
+   "id": 29,
+   "label": "car",
+   "thing": true,
+   "score": 0.995601,
+   "area_px": 2480
+  },
+  {
+   "id": 30,
+   "label": "book",
+   "thing": true,
+   "score": 0.813021,
+   "area_px": 492
+  },
+  {
+   "id": 31,
+   "label": "car",
+   "thing": true,
+   "score": 0.887834,
+   "area_px": 273
+  }
+ ]
+}

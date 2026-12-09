@@ -1,0 +1,78 @@
+{
+ "stimulus": "i2309997405",
+ "height": 680,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 223963
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.894124,
+   "area_px": 585
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.99971,
+   "area_px": 1690
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.997401,
+   "area_px": 913
+  },
+  {
+   "id": 4,
+   "label": "dirt-merged",
+   "thing": false,
+   "score": 0.971844,
+   "area_px": 82339
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.997432,
+   "area_px": 581
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.793575,
+   "area_px": 434
+  },
+  {
+   "id": 7,
+   "label": "rock-merged",
+   "thing": false,
+   "score": 0.983153,
+   "area_px": 19073
+  },
+  {
+   "id": 8,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.864344,
+   "area_px": 74752
+  },
+  {
+   "id": 9,
+   "label": "roof",
+   "thing": false,
+   "score": 0.751716,
+   "area_px": 291990
+  }
+ ]
+}

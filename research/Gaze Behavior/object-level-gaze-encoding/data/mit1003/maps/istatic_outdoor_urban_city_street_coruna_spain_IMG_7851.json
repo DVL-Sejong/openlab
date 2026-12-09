@@ -1,0 +1,113 @@
+{
+ "stimulus": "istatic_outdoor_urban_city_street_coruna_spain_IMG_7851",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 46828
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.929025,
+   "area_px": 124
+  },
+  {
+   "id": 2,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.970045,
+   "area_px": 597090
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.999499,
+   "area_px": 3137
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.999845,
+   "area_px": 7043
+  },
+  {
+   "id": 5,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.952929,
+   "area_px": 815
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.999271,
+   "area_px": 2287
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.999447,
+   "area_px": 4052
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.998715,
+   "area_px": 2360
+  },
+  {
+   "id": 9,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.978416,
+   "area_px": 105718
+  },
+  {
+   "id": 10,
+   "label": "person",
+   "thing": true,
+   "score": 0.996316,
+   "area_px": 2883
+  },
+  {
+   "id": 11,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.80297,
+   "area_px": 1052
+  },
+  {
+   "id": 12,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.995205,
+   "area_px": 10142
+  },
+  {
+   "id": 13,
+   "label": "dog",
+   "thing": true,
+   "score": 0.808178,
+   "area_px": 211
+  },
+  {
+   "id": 14,
+   "label": "light",
+   "thing": false,
+   "score": 0.967816,
+   "area_px": 2690
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "stimulus": "i2277843532",
+ "height": 681,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 21102
+  },
+  {
+   "id": 1,
+   "label": "bus",
+   "thing": true,
+   "score": 0.999699,
+   "area_px": 239488
+  },
+  {
+   "id": 2,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.986925,
+   "area_px": 175955
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.994877,
+   "area_px": 961
+  },
+  {
+   "id": 4,
+   "label": "ceiling-merged",
+   "thing": false,
+   "score": 0.836872,
+   "area_px": 32983
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.999197,
+   "area_px": 2908
+  },
+  {
+   "id": 6,
+   "label": "road",
+   "thing": false,
+   "score": 0.992722,
+   "area_px": 138697
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.993345,
+   "area_px": 1974
+  },
+  {
+   "id": 8,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.979985,
+   "area_px": 8619
+  },
+  {
+   "id": 9,
+   "label": "stairs",
+   "thing": false,
+   "score": 0.98579,
+   "area_px": 9414
+  },
+  {
+   "id": 10,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.911251,
+   "area_px": 6741
+  },
+  {
+   "id": 11,
+   "label": "bus",
+   "thing": true,
+   "score": 0.766831,
+   "area_px": 13180
+  },
+  {
+   "id": 12,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.967208,
+   "area_px": 31395
+  },
+  {
+   "id": 13,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.99659,
+   "area_px": 13927
+  }
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "stimulus": "i2206265639",
+ "height": 922,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 25964
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.960582,
+   "area_px": 677
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.981583,
+   "area_px": 1680
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.886016,
+   "area_px": 303
+  },
+  {
+   "id": 4,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.989632,
+   "area_px": 285519
+  },
+  {
+   "id": 5,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.979754,
+   "area_px": 360529
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.976113,
+   "area_px": 930
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.999068,
+   "area_px": 39470
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.999515,
+   "area_px": 21718
+  },
+  {
+   "id": 9,
+   "label": "road",
+   "thing": false,
+   "score": 0.994696,
+   "area_px": 24784
+  },
+  {
+   "id": 10,
+   "label": "person",
+   "thing": true,
+   "score": 0.993559,
+   "area_px": 53113
+  },
+  {
+   "id": 11,
+   "label": "horse",
+   "thing": true,
+   "score": 0.994193,
+   "area_px": 5039
+  },
+  {
+   "id": 12,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.918972,
+   "area_px": 2236
+  },
+  {
+   "id": 13,
+   "label": "horse",
+   "thing": true,
+   "score": 0.933615,
+   "area_px": 13414
+  },
+  {
+   "id": 14,
+   "label": "person",
+   "thing": true,
+   "score": 0.996288,
+   "area_px": 4985
+  },
+  {
+   "id": 15,
+   "label": "person",
+   "thing": true,
+   "score": 0.921394,
+   "area_px": 1123
+  },
+  {
+   "id": 16,
+   "label": "person",
+   "thing": true,
+   "score": 0.997109,
+   "area_px": 8552
+  },
+  {
+   "id": 17,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.520997,
+   "area_px": 2681
+  },
+  {
+   "id": 18,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.998533,
+   "area_px": 37549
+  },
+  {
+   "id": 19,
+   "label": "person",
+   "thing": true,
+   "score": 0.991862,
+   "area_px": 851
+  },
+  {
+   "id": 20,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.99574,
+   "area_px": 44141
+  },
+  {
+   "id": 21,
+   "label": "paper-merged",
+   "thing": false,
+   "score": 0.721489,
+   "area_px": 8870
+  }
+ ]
+}

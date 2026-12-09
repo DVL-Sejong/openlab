@@ -1,0 +1,134 @@
+{
+ "stimulus": "i1116953942",
+ "height": 1024,
+ "width": 768,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 22576
+  },
+  {
+   "id": 1,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.902076,
+   "area_px": 2222
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.981426,
+   "area_px": 2665
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.991619,
+   "area_px": 4385
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.999896,
+   "area_px": 235942
+  },
+  {
+   "id": 5,
+   "label": "suitcase",
+   "thing": true,
+   "score": 0.91829,
+   "area_px": 16328
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.56467,
+   "area_px": 758
+  },
+  {
+   "id": 7,
+   "label": "floor-other-merged",
+   "thing": false,
+   "score": 0.984157,
+   "area_px": 352391
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.981865,
+   "area_px": 7778
+  },
+  {
+   "id": 9,
+   "label": "person",
+   "thing": true,
+   "score": 0.992647,
+   "area_px": 37440
+  },
+  {
+   "id": 10,
+   "label": "backpack",
+   "thing": true,
+   "score": 0.937595,
+   "area_px": 70504
+  },
+  {
+   "id": 11,
+   "label": "suitcase",
+   "thing": true,
+   "score": 0.561207,
+   "area_px": 2481
+  },
+  {
+   "id": 12,
+   "label": "suitcase",
+   "thing": true,
+   "score": 0.514016,
+   "area_px": 7000
+  },
+  {
+   "id": 13,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.778452,
+   "area_px": 6512
+  },
+  {
+   "id": 14,
+   "label": "person",
+   "thing": true,
+   "score": 0.824631,
+   "area_px": 1116
+  },
+  {
+   "id": 15,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.560201,
+   "area_px": 1972
+  },
+  {
+   "id": 16,
+   "label": "person",
+   "thing": true,
+   "score": 0.998673,
+   "area_px": 13052
+  },
+  {
+   "id": 17,
+   "label": "suitcase",
+   "thing": true,
+   "score": 0.637772,
+   "area_px": 1310
+  }
+ ]
+}

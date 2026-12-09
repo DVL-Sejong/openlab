@@ -1,0 +1,169 @@
+{
+ "stimulus": "i2186383189",
+ "height": 1024,
+ "width": 683,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 18688
+  },
+  {
+   "id": 1,
+   "label": "bird",
+   "thing": true,
+   "score": 0.981578,
+   "area_px": 6454
+  },
+  {
+   "id": 2,
+   "label": "bird",
+   "thing": true,
+   "score": 0.850719,
+   "area_px": 4670
+  },
+  {
+   "id": 3,
+   "label": "bird",
+   "thing": true,
+   "score": 0.897307,
+   "area_px": 9993
+  },
+  {
+   "id": 4,
+   "label": "bird",
+   "thing": true,
+   "score": 0.74529,
+   "area_px": 5713
+  },
+  {
+   "id": 5,
+   "label": "bird",
+   "thing": true,
+   "score": 0.777077,
+   "area_px": 9827
+  },
+  {
+   "id": 6,
+   "label": "bird",
+   "thing": true,
+   "score": 0.991322,
+   "area_px": 10123
+  },
+  {
+   "id": 7,
+   "label": "bird",
+   "thing": true,
+   "score": 0.977564,
+   "area_px": 155398
+  },
+  {
+   "id": 8,
+   "label": "bird",
+   "thing": true,
+   "score": 0.783707,
+   "area_px": 3549
+  },
+  {
+   "id": 9,
+   "label": "bird",
+   "thing": true,
+   "score": 0.77628,
+   "area_px": 6563
+  },
+  {
+   "id": 10,
+   "label": "river",
+   "thing": false,
+   "score": 0.817937,
+   "area_px": 217423
+  },
+  {
+   "id": 11,
+   "label": "bird",
+   "thing": true,
+   "score": 0.994182,
+   "area_px": 11458
+  },
+  {
+   "id": 12,
+   "label": "bird",
+   "thing": true,
+   "score": 0.980612,
+   "area_px": 9211
+  },
+  {
+   "id": 13,
+   "label": "bird",
+   "thing": true,
+   "score": 0.987396,
+   "area_px": 14480
+  },
+  {
+   "id": 14,
+   "label": "bird",
+   "thing": true,
+   "score": 0.749951,
+   "area_px": 4770
+  },
+  {
+   "id": 15,
+   "label": "bird",
+   "thing": true,
+   "score": 0.798225,
+   "area_px": 3110
+  },
+  {
+   "id": 16,
+   "label": "bird",
+   "thing": true,
+   "score": 0.93148,
+   "area_px": 6106
+  },
+  {
+   "id": 17,
+   "label": "bird",
+   "thing": true,
+   "score": 0.985045,
+   "area_px": 7138
+  },
+  {
+   "id": 18,
+   "label": "bird",
+   "thing": true,
+   "score": 0.807844,
+   "area_px": 3897
+  },
+  {
+   "id": 19,
+   "label": "dirt-merged",
+   "thing": false,
+   "score": 0.966954,
+   "area_px": 68766
+  },
+  {
+   "id": 20,
+   "label": "bird",
+   "thing": true,
+   "score": 0.90413,
+   "area_px": 4535
+  },
+  {
+   "id": 21,
+   "label": "bird",
+   "thing": true,
+   "score": 0.880427,
+   "area_px": 4549
+  },
+  {
+   "id": 22,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.946925,
+   "area_px": 112971
+  }
+ ]
+}

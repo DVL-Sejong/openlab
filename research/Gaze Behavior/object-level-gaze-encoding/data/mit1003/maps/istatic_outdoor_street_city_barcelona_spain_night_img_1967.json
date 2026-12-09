@@ -1,0 +1,176 @@
+{
+ "stimulus": "istatic_outdoor_street_city_barcelona_spain_night_img_1967",
+ "height": 683,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 7029
+  },
+  {
+   "id": 1,
+   "label": "car",
+   "thing": true,
+   "score": 0.993306,
+   "area_px": 1049
+  },
+  {
+   "id": 2,
+   "label": "motorcycle",
+   "thing": true,
+   "score": 0.567991,
+   "area_px": 4498
+  },
+  {
+   "id": 3,
+   "label": "motorcycle",
+   "thing": true,
+   "score": 0.998611,
+   "area_px": 4860
+  },
+  {
+   "id": 4,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.997659,
+   "area_px": 320822
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.914945,
+   "area_px": 1125
+  },
+  {
+   "id": 6,
+   "label": "motorcycle",
+   "thing": true,
+   "score": 0.699346,
+   "area_px": 60
+  },
+  {
+   "id": 7,
+   "label": "wall-brick",
+   "thing": false,
+   "score": 0.951506,
+   "area_px": 53728
+  },
+  {
+   "id": 8,
+   "label": "motorcycle",
+   "thing": true,
+   "score": 0.992518,
+   "area_px": 3340
+  },
+  {
+   "id": 9,
+   "label": "road",
+   "thing": false,
+   "score": 0.997705,
+   "area_px": 105980
+  },
+  {
+   "id": 10,
+   "label": "car",
+   "thing": true,
+   "score": 0.998494,
+   "area_px": 2281
+  },
+  {
+   "id": 11,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.989244,
+   "area_px": 34031
+  },
+  {
+   "id": 12,
+   "label": "wall-stone",
+   "thing": false,
+   "score": 0.9625,
+   "area_px": 13031
+  },
+  {
+   "id": 13,
+   "label": "car",
+   "thing": true,
+   "score": 0.93901,
+   "area_px": 892
+  },
+  {
+   "id": 14,
+   "label": "car",
+   "thing": true,
+   "score": 0.739651,
+   "area_px": 240
+  },
+  {
+   "id": 15,
+   "label": "motorcycle",
+   "thing": true,
+   "score": 0.998047,
+   "area_px": 6019
+  },
+  {
+   "id": 16,
+   "label": "car",
+   "thing": true,
+   "score": 0.995075,
+   "area_px": 2446
+  },
+  {
+   "id": 17,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.981953,
+   "area_px": 26770
+  },
+  {
+   "id": 18,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.997605,
+   "area_px": 8617
+  },
+  {
+   "id": 19,
+   "label": "car",
+   "thing": true,
+   "score": 0.979435,
+   "area_px": 829
+  },
+  {
+   "id": 20,
+   "label": "car",
+   "thing": true,
+   "score": 0.867383,
+   "area_px": 167
+  },
+  {
+   "id": 21,
+   "label": "window-other",
+   "thing": false,
+   "score": 0.886439,
+   "area_px": 549
+  },
+  {
+   "id": 22,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.994105,
+   "area_px": 92690
+  },
+  {
+   "id": 23,
+   "label": "motorcycle",
+   "thing": true,
+   "score": 0.99858,
+   "area_px": 8339
+  }
+ ]
+}

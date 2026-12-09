@@ -1,0 +1,113 @@
+{
+ "stimulus": "i2257749827",
+ "height": 1024,
+ "width": 768,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 73475
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.990132,
+   "area_px": 672
+  },
+  {
+   "id": 2,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.977556,
+   "area_px": 7620
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.99685,
+   "area_px": 2261
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.999649,
+   "area_px": 14199
+  },
+  {
+   "id": 5,
+   "label": "bench",
+   "thing": true,
+   "score": 0.647321,
+   "area_px": 490
+  },
+  {
+   "id": 6,
+   "label": "sea",
+   "thing": false,
+   "score": 0.897429,
+   "area_px": 2091
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.99932,
+   "area_px": 36314
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.999172,
+   "area_px": 100317
+  },
+  {
+   "id": 9,
+   "label": "traffic light",
+   "thing": true,
+   "score": 0.65995,
+   "area_px": 893
+  },
+  {
+   "id": 10,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.980427,
+   "area_px": 325119
+  },
+  {
+   "id": 11,
+   "label": "person",
+   "thing": true,
+   "score": 0.964556,
+   "area_px": 415
+  },
+  {
+   "id": 12,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999516,
+   "area_px": 9172
+  },
+  {
+   "id": 13,
+   "label": "backpack",
+   "thing": true,
+   "score": 0.892968,
+   "area_px": 2730
+  },
+  {
+   "id": 14,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.998978,
+   "area_px": 210664
+  }
+ ]
+}

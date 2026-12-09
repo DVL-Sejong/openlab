@@ -1,0 +1,29 @@
+{
+ "stimulus": "istatic_outdoor_urban_city_street_coruna_spain_IMG_7859",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 607193
+  },
+  {
+   "id": 1,
+   "label": "door-stuff",
+   "thing": false,
+   "score": 0.955428,
+   "area_px": 69237
+  },
+  {
+   "id": 2,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.97042,
+   "area_px": 110002
+  }
+ ]
+}

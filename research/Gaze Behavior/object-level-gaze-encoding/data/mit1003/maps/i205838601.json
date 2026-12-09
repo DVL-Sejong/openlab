@@ -1,0 +1,141 @@
+{
+ "stimulus": "i205838601",
+ "height": 1024,
+ "width": 768,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 16145
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.948775,
+   "area_px": 320
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.929297,
+   "area_px": 423
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.955645,
+   "area_px": 478
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.971929,
+   "area_px": 425
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.982551,
+   "area_px": 595
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.994218,
+   "area_px": 504
+  },
+  {
+   "id": 7,
+   "label": "sea",
+   "thing": false,
+   "score": 0.992868,
+   "area_px": 30234
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.989414,
+   "area_px": 732
+  },
+  {
+   "id": 9,
+   "label": "dirt-merged",
+   "thing": false,
+   "score": 0.920534,
+   "area_px": 163360
+  },
+  {
+   "id": 10,
+   "label": "person",
+   "thing": true,
+   "score": 0.979497,
+   "area_px": 540
+  },
+  {
+   "id": 11,
+   "label": "person",
+   "thing": true,
+   "score": 0.942264,
+   "area_px": 455
+  },
+  {
+   "id": 12,
+   "label": "person",
+   "thing": true,
+   "score": 0.969393,
+   "area_px": 339
+  },
+  {
+   "id": 13,
+   "label": "person",
+   "thing": true,
+   "score": 0.968803,
+   "area_px": 520
+  },
+  {
+   "id": 14,
+   "label": "rock-merged",
+   "thing": false,
+   "score": 0.969929,
+   "area_px": 199381
+  },
+  {
+   "id": 15,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999537,
+   "area_px": 288457
+  },
+  {
+   "id": 16,
+   "label": "person",
+   "thing": true,
+   "score": 0.815032,
+   "area_px": 283
+  },
+  {
+   "id": 17,
+   "label": "person",
+   "thing": true,
+   "score": 0.931907,
+   "area_px": 343
+  },
+  {
+   "id": 18,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.992127,
+   "area_px": 82898
+  }
+ ]
+}

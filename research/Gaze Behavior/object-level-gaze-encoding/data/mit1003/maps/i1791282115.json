@@ -1,0 +1,106 @@
+{
+ "stimulus": "i1791282115",
+ "height": 1024,
+ "width": 768,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 512338
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.995538,
+   "area_px": 16287
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.999621,
+   "area_px": 37726
+  },
+  {
+   "id": 3,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.516989,
+   "area_px": 24117
+  },
+  {
+   "id": 4,
+   "label": "book",
+   "thing": true,
+   "score": 0.601839,
+   "area_px": 1135
+  },
+  {
+   "id": 5,
+   "label": "floor-other-merged",
+   "thing": false,
+   "score": 0.968251,
+   "area_px": 71894
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.999607,
+   "area_px": 21767
+  },
+  {
+   "id": 7,
+   "label": "book",
+   "thing": true,
+   "score": 0.897166,
+   "area_px": 2716
+  },
+  {
+   "id": 8,
+   "label": "book",
+   "thing": true,
+   "score": 0.751597,
+   "area_px": 1083
+  },
+  {
+   "id": 9,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.985988,
+   "area_px": 47892
+  },
+  {
+   "id": 10,
+   "label": "book",
+   "thing": true,
+   "score": 0.996007,
+   "area_px": 4600
+  },
+  {
+   "id": 11,
+   "label": "book",
+   "thing": true,
+   "score": 0.603074,
+   "area_px": 592
+  },
+  {
+   "id": 12,
+   "label": "window-other",
+   "thing": false,
+   "score": 0.976403,
+   "area_px": 7883
+  },
+  {
+   "id": 13,
+   "label": "paper-merged",
+   "thing": false,
+   "score": 0.945161,
+   "area_px": 36402
+  }
+ ]
+}

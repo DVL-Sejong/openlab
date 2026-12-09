@@ -1,0 +1,57 @@
+{
+ "stimulus": "i1872905470",
+ "height": 1024,
+ "width": 681,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 24311
+  },
+  {
+   "id": 1,
+   "label": "floor-other-merged",
+   "thing": false,
+   "score": 0.750059,
+   "area_px": 4670
+  },
+  {
+   "id": 2,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.981991,
+   "area_px": 473784
+  },
+  {
+   "id": 3,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.985154,
+   "area_px": 81747
+  },
+  {
+   "id": 4,
+   "label": "cardboard",
+   "thing": false,
+   "score": 0.742768,
+   "area_px": 13143
+  },
+  {
+   "id": 5,
+   "label": "cup",
+   "thing": true,
+   "score": 0.998715,
+   "area_px": 34421
+  },
+  {
+   "id": 6,
+   "label": "paper-merged",
+   "thing": false,
+   "score": 0.893123,
+   "area_px": 65268
+  }
+ ]
+}

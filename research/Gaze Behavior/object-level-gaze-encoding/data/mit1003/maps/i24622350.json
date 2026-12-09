@@ -1,0 +1,36 @@
+{
+ "stimulus": "i24622350",
+ "height": 405,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 321353
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.999731,
+   "area_px": 5477
+  },
+  {
+   "id": 2,
+   "label": "sand",
+   "thing": false,
+   "score": 0.520602,
+   "area_px": 3801
+  },
+  {
+   "id": 3,
+   "label": "mountain-merged",
+   "thing": false,
+   "score": 0.990999,
+   "area_px": 84089
+  }
+ ]
+}

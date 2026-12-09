@@ -1,0 +1,92 @@
+{
+ "stimulus": "i1866531260",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 82815
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.999853,
+   "area_px": 147686
+  },
+  {
+   "id": 2,
+   "label": "door-stuff",
+   "thing": false,
+   "score": 0.65441,
+   "area_px": 38651
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.999043,
+   "area_px": 100424
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.749923,
+   "area_px": 11868
+  },
+  {
+   "id": 5,
+   "label": "cup",
+   "thing": true,
+   "score": 0.997658,
+   "area_px": 5419
+  },
+  {
+   "id": 6,
+   "label": "clock",
+   "thing": true,
+   "score": 0.573649,
+   "area_px": 2486
+  },
+  {
+   "id": 7,
+   "label": "wall-wood",
+   "thing": false,
+   "score": 0.973913,
+   "area_px": 237886
+  },
+  {
+   "id": 8,
+   "label": "shelf",
+   "thing": false,
+   "score": 0.898174,
+   "area_px": 13247
+  },
+  {
+   "id": 9,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.723172,
+   "area_px": 48307
+  },
+  {
+   "id": 10,
+   "label": "cup",
+   "thing": true,
+   "score": 0.964925,
+   "area_px": 3123
+  },
+  {
+   "id": 11,
+   "label": "window-other",
+   "thing": false,
+   "score": 0.749797,
+   "area_px": 94520
+  }
+ ]
+}

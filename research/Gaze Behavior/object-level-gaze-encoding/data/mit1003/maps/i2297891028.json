@@ -1,0 +1,99 @@
+{
+ "stimulus": "i2297891028",
+ "height": 683,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 20730
+  },
+  {
+   "id": 1,
+   "label": "orange",
+   "thing": true,
+   "score": 0.930328,
+   "area_px": 14283
+  },
+  {
+   "id": 2,
+   "label": "orange",
+   "thing": true,
+   "score": 0.897335,
+   "area_px": 22256
+  },
+  {
+   "id": 3,
+   "label": "orange",
+   "thing": true,
+   "score": 0.909818,
+   "area_px": 8115
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.996566,
+   "area_px": 84341
+  },
+  {
+   "id": 5,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.945462,
+   "area_px": 278275
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.976401,
+   "area_px": 82539
+  },
+  {
+   "id": 7,
+   "label": "orange",
+   "thing": true,
+   "score": 0.965752,
+   "area_px": 50751
+  },
+  {
+   "id": 8,
+   "label": "orange",
+   "thing": true,
+   "score": 0.935297,
+   "area_px": 9925
+  },
+  {
+   "id": 9,
+   "label": "orange",
+   "thing": true,
+   "score": 0.852779,
+   "area_px": 6482
+  },
+  {
+   "id": 10,
+   "label": "orange",
+   "thing": true,
+   "score": 0.938716,
+   "area_px": 48223
+  },
+  {
+   "id": 11,
+   "label": "orange",
+   "thing": true,
+   "score": 0.8338,
+   "area_px": 11455
+  },
+  {
+   "id": 12,
+   "label": "orange",
+   "thing": true,
+   "score": 0.980894,
+   "area_px": 62017
+  }
+ ]
+}

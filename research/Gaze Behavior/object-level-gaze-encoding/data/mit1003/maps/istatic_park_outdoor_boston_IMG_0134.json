@@ -1,0 +1,92 @@
+{
+ "stimulus": "istatic_park_outdoor_boston_IMG_0134",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 4036
+  },
+  {
+   "id": 1,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.887589,
+   "area_px": 438
+  },
+  {
+   "id": 2,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.994718,
+   "area_px": 266969
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.854268,
+   "area_px": 455
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.99563,
+   "area_px": 1020
+  },
+  {
+   "id": 5,
+   "label": "dirt-merged",
+   "thing": false,
+   "score": 0.889711,
+   "area_px": 13500
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.891523,
+   "area_px": 117
+  },
+  {
+   "id": 7,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.984783,
+   "area_px": 5602
+  },
+  {
+   "id": 8,
+   "label": "bench",
+   "thing": true,
+   "score": 0.850987,
+   "area_px": 264
+  },
+  {
+   "id": 9,
+   "label": "bench",
+   "thing": true,
+   "score": 0.992753,
+   "area_px": 927
+  },
+  {
+   "id": 10,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.998152,
+   "area_px": 23737
+  },
+  {
+   "id": 11,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.999353,
+   "area_px": 469367
+  }
+ ]
+}

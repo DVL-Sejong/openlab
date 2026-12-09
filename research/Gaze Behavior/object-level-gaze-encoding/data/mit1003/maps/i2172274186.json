@@ -1,0 +1,78 @@
+{
+ "stimulus": "i2172274186",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 40769
+  },
+  {
+   "id": 1,
+   "label": "cup",
+   "thing": true,
+   "score": 0.954376,
+   "area_px": 2467
+  },
+  {
+   "id": 2,
+   "label": "cup",
+   "thing": true,
+   "score": 0.621534,
+   "area_px": 5679
+  },
+  {
+   "id": 3,
+   "label": "cup",
+   "thing": true,
+   "score": 0.898649,
+   "area_px": 1485
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.753618,
+   "area_px": 46672
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.999754,
+   "area_px": 552353
+  },
+  {
+   "id": 6,
+   "label": "floor-wood",
+   "thing": false,
+   "score": 0.739161,
+   "area_px": 12657
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.950296,
+   "area_px": 8768
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.783802,
+   "area_px": 114947
+  },
+  {
+   "id": 9,
+   "label": "spoon",
+   "thing": true,
+   "score": 0.992265,
+   "area_px": 635
+  }
+ ]
+}

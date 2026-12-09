@@ -1,0 +1,99 @@
+{
+ "stimulus": "i1272119743",
+ "height": 1024,
+ "width": 768,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 11219
+  },
+  {
+   "id": 1,
+   "label": "car",
+   "thing": true,
+   "score": 0.991131,
+   "area_px": 2861
+  },
+  {
+   "id": 2,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.953339,
+   "area_px": 1403
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.999876,
+   "area_px": 74069
+  },
+  {
+   "id": 4,
+   "label": "flower",
+   "thing": false,
+   "score": 0.905367,
+   "area_px": 5840
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.999257,
+   "area_px": 85669
+  },
+  {
+   "id": 6,
+   "label": "road",
+   "thing": false,
+   "score": 0.991652,
+   "area_px": 158214
+  },
+  {
+   "id": 7,
+   "label": "car",
+   "thing": true,
+   "score": 0.997291,
+   "area_px": 6778
+  },
+  {
+   "id": 8,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.882949,
+   "area_px": 11781
+  },
+  {
+   "id": 9,
+   "label": "house",
+   "thing": false,
+   "score": 0.99108,
+   "area_px": 35740
+  },
+  {
+   "id": 10,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.998595,
+   "area_px": 92218
+  },
+  {
+   "id": 11,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.99919,
+   "area_px": 57873
+  },
+  {
+   "id": 12,
+   "label": "motorcycle",
+   "thing": true,
+   "score": 0.996066,
+   "area_px": 242767
+  }
+ ]
+}

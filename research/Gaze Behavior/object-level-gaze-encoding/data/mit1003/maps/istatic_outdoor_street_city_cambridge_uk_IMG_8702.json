@@ -1,0 +1,232 @@
+{
+ "stimulus": "istatic_outdoor_street_city_cambridge_uk_IMG_8702",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 35663
+  },
+  {
+   "id": 1,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.977667,
+   "area_px": 3695
+  },
+  {
+   "id": 2,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.98399,
+   "area_px": 3327
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.817765,
+   "area_px": 942
+  },
+  {
+   "id": 4,
+   "label": "car",
+   "thing": true,
+   "score": 0.566258,
+   "area_px": 155
+  },
+  {
+   "id": 5,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.975101,
+   "area_px": 2950
+  },
+  {
+   "id": 6,
+   "label": "car",
+   "thing": true,
+   "score": 0.990806,
+   "area_px": 2146
+  },
+  {
+   "id": 7,
+   "label": "car",
+   "thing": true,
+   "score": 0.995159,
+   "area_px": 380
+  },
+  {
+   "id": 8,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.970129,
+   "area_px": 215577
+  },
+  {
+   "id": 9,
+   "label": "car",
+   "thing": true,
+   "score": 0.895752,
+   "area_px": 415
+  },
+  {
+   "id": 10,
+   "label": "person",
+   "thing": true,
+   "score": 0.999284,
+   "area_px": 1763
+  },
+  {
+   "id": 11,
+   "label": "car",
+   "thing": true,
+   "score": 0.998726,
+   "area_px": 4485
+  },
+  {
+   "id": 12,
+   "label": "wall-brick",
+   "thing": false,
+   "score": 0.829648,
+   "area_px": 5892
+  },
+  {
+   "id": 13,
+   "label": "car",
+   "thing": true,
+   "score": 0.783241,
+   "area_px": 171
+  },
+  {
+   "id": 14,
+   "label": "person",
+   "thing": true,
+   "score": 0.988335,
+   "area_px": 378
+  },
+  {
+   "id": 15,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.993333,
+   "area_px": 1279
+  },
+  {
+   "id": 16,
+   "label": "road",
+   "thing": false,
+   "score": 0.997251,
+   "area_px": 110577
+  },
+  {
+   "id": 17,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.818196,
+   "area_px": 6143
+  },
+  {
+   "id": 18,
+   "label": "car",
+   "thing": true,
+   "score": 0.95214,
+   "area_px": 198
+  },
+  {
+   "id": 19,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.986204,
+   "area_px": 53913
+  },
+  {
+   "id": 20,
+   "label": "car",
+   "thing": true,
+   "score": 0.969972,
+   "area_px": 455
+  },
+  {
+   "id": 21,
+   "label": "car",
+   "thing": true,
+   "score": 0.994018,
+   "area_px": 920
+  },
+  {
+   "id": 22,
+   "label": "car",
+   "thing": true,
+   "score": 0.997648,
+   "area_px": 2403
+  },
+  {
+   "id": 23,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.529285,
+   "area_px": 2667
+  },
+  {
+   "id": 24,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999206,
+   "area_px": 112202
+  },
+  {
+   "id": 25,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.989256,
+   "area_px": 8158
+  },
+  {
+   "id": 26,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.996742,
+   "area_px": 2907
+  },
+  {
+   "id": 27,
+   "label": "car",
+   "thing": true,
+   "score": 0.982776,
+   "area_px": 273
+  },
+  {
+   "id": 28,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.875157,
+   "area_px": 1118
+  },
+  {
+   "id": 29,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.999184,
+   "area_px": 201615
+  },
+  {
+   "id": 30,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.989802,
+   "area_px": 3201
+  },
+  {
+   "id": 31,
+   "label": "car",
+   "thing": true,
+   "score": 0.974175,
+   "area_px": 464
+  }
+ ]
+}

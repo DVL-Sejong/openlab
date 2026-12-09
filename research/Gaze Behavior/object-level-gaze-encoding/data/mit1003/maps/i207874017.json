@@ -1,0 +1,78 @@
+{
+ "stimulus": "i207874017",
+ "height": 769,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 15828
+  },
+  {
+   "id": 1,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.975621,
+   "area_px": 65605
+  },
+  {
+   "id": 2,
+   "label": "door-stuff",
+   "thing": false,
+   "score": 0.991503,
+   "area_px": 5542
+  },
+  {
+   "id": 3,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.887301,
+   "area_px": 218624
+  },
+  {
+   "id": 4,
+   "label": "rock-merged",
+   "thing": false,
+   "score": 0.95683,
+   "area_px": 78567
+  },
+  {
+   "id": 5,
+   "label": "house",
+   "thing": false,
+   "score": 0.943046,
+   "area_px": 137368
+  },
+  {
+   "id": 6,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.960537,
+   "area_px": 48100
+  },
+  {
+   "id": 7,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999581,
+   "area_px": 63671
+  },
+  {
+   "id": 8,
+   "label": "roof",
+   "thing": false,
+   "score": 0.911631,
+   "area_px": 23320
+  },
+  {
+   "id": 9,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.997911,
+   "area_px": 130831
+  }
+ ]
+}

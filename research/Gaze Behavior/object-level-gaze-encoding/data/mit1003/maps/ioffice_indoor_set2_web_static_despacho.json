@@ -1,0 +1,113 @@
+{
+ "stimulus": "ioffice_indoor_set2_web_static_despacho",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 43631
+  },
+  {
+   "id": 1,
+   "label": "book",
+   "thing": true,
+   "score": 0.835213,
+   "area_px": 3360
+  },
+  {
+   "id": 2,
+   "label": "chair",
+   "thing": true,
+   "score": 0.993445,
+   "area_px": 62200
+  },
+  {
+   "id": 3,
+   "label": "floor-wood",
+   "thing": false,
+   "score": 0.995284,
+   "area_px": 93466
+  },
+  {
+   "id": 4,
+   "label": "book",
+   "thing": true,
+   "score": 0.548091,
+   "area_px": 2879
+  },
+  {
+   "id": 5,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.990472,
+   "area_px": 144119
+  },
+  {
+   "id": 6,
+   "label": "chair",
+   "thing": true,
+   "score": 0.998289,
+   "area_px": 25176
+  },
+  {
+   "id": 7,
+   "label": "mirror-stuff",
+   "thing": false,
+   "score": 0.677532,
+   "area_px": 7385
+  },
+  {
+   "id": 8,
+   "label": "book",
+   "thing": true,
+   "score": 0.627689,
+   "area_px": 746
+  },
+  {
+   "id": 9,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.997171,
+   "area_px": 218007
+  },
+  {
+   "id": 10,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.996935,
+   "area_px": 1826
+  },
+  {
+   "id": 11,
+   "label": "book",
+   "thing": true,
+   "score": 0.798699,
+   "area_px": 969
+  },
+  {
+   "id": 12,
+   "label": "curtain",
+   "thing": false,
+   "score": 0.994233,
+   "area_px": 113382
+  },
+  {
+   "id": 13,
+   "label": "light",
+   "thing": false,
+   "score": 0.990189,
+   "area_px": 58186
+  },
+  {
+   "id": 14,
+   "label": "paper-merged",
+   "thing": false,
+   "score": 0.954399,
+   "area_px": 11100
+  }
+ ]
+}

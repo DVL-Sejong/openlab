@@ -1,0 +1,134 @@
+{
+ "stimulus": "i2237760217",
+ "height": 684,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 125788
+  },
+  {
+   "id": 1,
+   "label": "car",
+   "thing": true,
+   "score": 0.987874,
+   "area_px": 54201
+  },
+  {
+   "id": 2,
+   "label": "car",
+   "thing": true,
+   "score": 0.94653,
+   "area_px": 853
+  },
+  {
+   "id": 3,
+   "label": "car",
+   "thing": true,
+   "score": 0.991908,
+   "area_px": 39828
+  },
+  {
+   "id": 4,
+   "label": "car",
+   "thing": true,
+   "score": 0.94828,
+   "area_px": 67580
+  },
+  {
+   "id": 5,
+   "label": "car",
+   "thing": true,
+   "score": 0.979956,
+   "area_px": 6944
+  },
+  {
+   "id": 6,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.989898,
+   "area_px": 36169
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.999884,
+   "area_px": 47581
+  },
+  {
+   "id": 8,
+   "label": "car",
+   "thing": true,
+   "score": 0.822254,
+   "area_px": 2102
+  },
+  {
+   "id": 9,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.972116,
+   "area_px": 1442
+  },
+  {
+   "id": 10,
+   "label": "road",
+   "thing": false,
+   "score": 0.993756,
+   "area_px": 184729
+  },
+  {
+   "id": 11,
+   "label": "car",
+   "thing": true,
+   "score": 0.773782,
+   "area_px": 2029
+  },
+  {
+   "id": 12,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.898524,
+   "area_px": 42450
+  },
+  {
+   "id": 13,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.942618,
+   "area_px": 5666
+  },
+  {
+   "id": 14,
+   "label": "car",
+   "thing": true,
+   "score": 0.949919,
+   "area_px": 10600
+  },
+  {
+   "id": 15,
+   "label": "car",
+   "thing": true,
+   "score": 0.993281,
+   "area_px": 14029
+  },
+  {
+   "id": 16,
+   "label": "car",
+   "thing": true,
+   "score": 0.991879,
+   "area_px": 49932
+  },
+  {
+   "id": 17,
+   "label": "car",
+   "thing": true,
+   "score": 0.865849,
+   "area_px": 8493
+  }
+ ]
+}

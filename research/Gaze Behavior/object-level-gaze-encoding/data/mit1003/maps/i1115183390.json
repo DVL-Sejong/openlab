@@ -1,0 +1,127 @@
+{
+ "stimulus": "i1115183390",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 82331
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.997666,
+   "area_px": 5790
+  },
+  {
+   "id": 2,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.996051,
+   "area_px": 384228
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.989532,
+   "area_px": 623
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.99673,
+   "area_px": 698
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.995604,
+   "area_px": 1028
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.809336,
+   "area_px": 115
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.998932,
+   "area_px": 6804
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.997713,
+   "area_px": 977
+  },
+  {
+   "id": 9,
+   "label": "sports ball",
+   "thing": true,
+   "score": 0.997939,
+   "area_px": 10530
+  },
+  {
+   "id": 10,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.978838,
+   "area_px": 119325
+  },
+  {
+   "id": 11,
+   "label": "stairs",
+   "thing": false,
+   "score": 0.989738,
+   "area_px": 85586
+  },
+  {
+   "id": 12,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.921658,
+   "area_px": 11382
+  },
+  {
+   "id": 13,
+   "label": "person",
+   "thing": true,
+   "score": 0.99819,
+   "area_px": 778
+  },
+  {
+   "id": 14,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999051,
+   "area_px": 68724
+  },
+  {
+   "id": 15,
+   "label": "person",
+   "thing": true,
+   "score": 0.956693,
+   "area_px": 266
+  },
+  {
+   "id": 16,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.99505,
+   "area_px": 7247
+  }
+ ]
+}

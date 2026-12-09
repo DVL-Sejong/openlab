@@ -1,0 +1,71 @@
+{
+ "stimulus": "i2089736919",
+ "height": 683,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 19011
+  },
+  {
+   "id": 1,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.989305,
+   "area_px": 61437
+  },
+  {
+   "id": 2,
+   "label": "platform",
+   "thing": false,
+   "score": 0.959535,
+   "area_px": 52370
+  },
+  {
+   "id": 3,
+   "label": "ceiling-merged",
+   "thing": false,
+   "score": 0.973731,
+   "area_px": 335519
+  },
+  {
+   "id": 4,
+   "label": "train",
+   "thing": true,
+   "score": 0.998638,
+   "area_px": 170182
+  },
+  {
+   "id": 5,
+   "label": "bench",
+   "thing": true,
+   "score": 0.857238,
+   "area_px": 524
+  },
+  {
+   "id": 6,
+   "label": "traffic light",
+   "thing": true,
+   "score": 0.843706,
+   "area_px": 861
+  },
+  {
+   "id": 7,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.996392,
+   "area_px": 17081
+  },
+  {
+   "id": 8,
+   "label": "railroad",
+   "thing": false,
+   "score": 0.973025,
+   "area_px": 42407
+  }
+ ]
+}

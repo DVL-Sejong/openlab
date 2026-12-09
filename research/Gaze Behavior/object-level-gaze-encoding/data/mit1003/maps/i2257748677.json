@@ -1,0 +1,253 @@
+{
+ "stimulus": "i2257748677",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 69899
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.899388,
+   "area_px": 1546
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.886145,
+   "area_px": 1416
+  },
+  {
+   "id": 3,
+   "label": "boat",
+   "thing": true,
+   "score": 0.683335,
+   "area_px": 227
+  },
+  {
+   "id": 4,
+   "label": "bench",
+   "thing": true,
+   "score": 0.994872,
+   "area_px": 3032
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.879875,
+   "area_px": 1130
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.529578,
+   "area_px": 932
+  },
+  {
+   "id": 7,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.962428,
+   "area_px": 58294
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.99065,
+   "area_px": 1974
+  },
+  {
+   "id": 9,
+   "label": "boat",
+   "thing": true,
+   "score": 0.88817,
+   "area_px": 320
+  },
+  {
+   "id": 10,
+   "label": "person",
+   "thing": true,
+   "score": 0.952347,
+   "area_px": 1138
+  },
+  {
+   "id": 11,
+   "label": "person",
+   "thing": true,
+   "score": 0.999086,
+   "area_px": 22337
+  },
+  {
+   "id": 12,
+   "label": "person",
+   "thing": true,
+   "score": 0.962735,
+   "area_px": 8452
+  },
+  {
+   "id": 13,
+   "label": "person",
+   "thing": true,
+   "score": 0.992096,
+   "area_px": 35472
+  },
+  {
+   "id": 14,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.98811,
+   "area_px": 2887
+  },
+  {
+   "id": 15,
+   "label": "floor-wood",
+   "thing": false,
+   "score": 0.954933,
+   "area_px": 198174
+  },
+  {
+   "id": 16,
+   "label": "sea",
+   "thing": false,
+   "score": 0.974954,
+   "area_px": 8452
+  },
+  {
+   "id": 17,
+   "label": "platform",
+   "thing": false,
+   "score": 0.973932,
+   "area_px": 8287
+  },
+  {
+   "id": 18,
+   "label": "person",
+   "thing": true,
+   "score": 0.993843,
+   "area_px": 11998
+  },
+  {
+   "id": 19,
+   "label": "person",
+   "thing": true,
+   "score": 0.955778,
+   "area_px": 1760
+  },
+  {
+   "id": 20,
+   "label": "person",
+   "thing": true,
+   "score": 0.995181,
+   "area_px": 52523
+  },
+  {
+   "id": 21,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.991989,
+   "area_px": 2218
+  },
+  {
+   "id": 22,
+   "label": "boat",
+   "thing": true,
+   "score": 0.873438,
+   "area_px": 398
+  },
+  {
+   "id": 23,
+   "label": "person",
+   "thing": true,
+   "score": 0.951823,
+   "area_px": 2415
+  },
+  {
+   "id": 24,
+   "label": "person",
+   "thing": true,
+   "score": 0.926292,
+   "area_px": 3000
+  },
+  {
+   "id": 25,
+   "label": "boat",
+   "thing": true,
+   "score": 0.680656,
+   "area_px": 350
+  },
+  {
+   "id": 26,
+   "label": "person",
+   "thing": true,
+   "score": 0.966286,
+   "area_px": 2643
+  },
+  {
+   "id": 27,
+   "label": "boat",
+   "thing": true,
+   "score": 0.874009,
+   "area_px": 236
+  },
+  {
+   "id": 28,
+   "label": "person",
+   "thing": true,
+   "score": 0.954776,
+   "area_px": 981
+  },
+  {
+   "id": 29,
+   "label": "person",
+   "thing": true,
+   "score": 0.926773,
+   "area_px": 1242
+  },
+  {
+   "id": 30,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999662,
+   "area_px": 276557
+  },
+  {
+   "id": 31,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.994234,
+   "area_px": 3625
+  },
+  {
+   "id": 32,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.838389,
+   "area_px": 1360
+  },
+  {
+   "id": 33,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.852081,
+   "area_px": 856
+  },
+  {
+   "id": 34,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.512665,
+   "area_px": 301
+  }
+ ]
+}

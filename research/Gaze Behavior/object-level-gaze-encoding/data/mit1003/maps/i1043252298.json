@@ -1,0 +1,99 @@
+{
+ "stimulus": "i1043252298",
+ "height": 683,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 376393
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.770119,
+   "area_px": 14891
+  },
+  {
+   "id": 2,
+   "label": "book",
+   "thing": true,
+   "score": 0.643501,
+   "area_px": 12106
+  },
+  {
+   "id": 3,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.738149,
+   "area_px": 8708
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.910554,
+   "area_px": 21778
+  },
+  {
+   "id": 5,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.778675,
+   "area_px": 35573
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.969688,
+   "area_px": 58320
+  },
+  {
+   "id": 7,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.852893,
+   "area_px": 135496
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.7256,
+   "area_px": 10274
+  },
+  {
+   "id": 9,
+   "label": "person",
+   "thing": true,
+   "score": 0.826638,
+   "area_px": 1745
+  },
+  {
+   "id": 10,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.980351,
+   "area_px": 6799
+  },
+  {
+   "id": 11,
+   "label": "pillow",
+   "thing": false,
+   "score": 0.609215,
+   "area_px": 10259
+  },
+  {
+   "id": 12,
+   "label": "window-other",
+   "thing": false,
+   "score": 0.845604,
+   "area_px": 7050
+  }
+ ]
+}

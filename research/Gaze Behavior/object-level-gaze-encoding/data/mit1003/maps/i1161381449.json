@@ -1,0 +1,50 @@
+{
+ "stimulus": "i1161381449",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 1670
+  },
+  {
+   "id": 1,
+   "label": "towel",
+   "thing": false,
+   "score": 0.975012,
+   "area_px": 154541
+  },
+  {
+   "id": 2,
+   "label": "floor-other-merged",
+   "thing": false,
+   "score": 0.99685,
+   "area_px": 412527
+  },
+  {
+   "id": 3,
+   "label": "toilet",
+   "thing": true,
+   "score": 0.992335,
+   "area_px": 16484
+  },
+  {
+   "id": 4,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.727811,
+   "area_px": 1842
+  },
+  {
+   "id": 5,
+   "label": "cat",
+   "thing": true,
+   "score": 0.999085,
+   "area_px": 199368
+  }
+ ]
+}

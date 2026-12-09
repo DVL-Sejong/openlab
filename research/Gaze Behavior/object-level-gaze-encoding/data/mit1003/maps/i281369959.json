@@ -1,0 +1,106 @@
+{
+ "stimulus": "i281369959",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 45798
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.997432,
+   "area_px": 21477
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.895008,
+   "area_px": 9024
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.892871,
+   "area_px": 1169
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.999778,
+   "area_px": 30033
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.999547,
+   "area_px": 24575
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.999836,
+   "area_px": 111538
+  },
+  {
+   "id": 7,
+   "label": "wall-brick",
+   "thing": false,
+   "score": 0.994899,
+   "area_px": 265003
+  },
+  {
+   "id": 8,
+   "label": "ceiling-merged",
+   "thing": false,
+   "score": 0.99004,
+   "area_px": 74055
+  },
+  {
+   "id": 9,
+   "label": "floor-other-merged",
+   "thing": false,
+   "score": 0.960531,
+   "area_px": 61042
+  },
+  {
+   "id": 10,
+   "label": "door-stuff",
+   "thing": false,
+   "score": 0.966241,
+   "area_px": 25258
+  },
+  {
+   "id": 11,
+   "label": "person",
+   "thing": true,
+   "score": 0.997973,
+   "area_px": 73513
+  },
+  {
+   "id": 12,
+   "label": "person",
+   "thing": true,
+   "score": 0.997895,
+   "area_px": 38099
+  },
+  {
+   "id": 13,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.914545,
+   "area_px": 5848
+  }
+ ]
+}

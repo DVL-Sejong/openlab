@@ -1,0 +1,120 @@
+{
+ "stimulus": "istatic_barcelona_street_city_outdoor_2005_img_0303",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 29707
+  },
+  {
+   "id": 1,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.977083,
+   "area_px": 5669
+  },
+  {
+   "id": 2,
+   "label": "car",
+   "thing": true,
+   "score": 0.990749,
+   "area_px": 67787
+  },
+  {
+   "id": 3,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.993313,
+   "area_px": 273123
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.909923,
+   "area_px": 1787
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.997872,
+   "area_px": 2015
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.995574,
+   "area_px": 780
+  },
+  {
+   "id": 7,
+   "label": "road",
+   "thing": false,
+   "score": 0.996455,
+   "area_px": 186899
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.980086,
+   "area_px": 6253
+  },
+  {
+   "id": 9,
+   "label": "stop sign",
+   "thing": true,
+   "score": 0.818509,
+   "area_px": 2661
+  },
+  {
+   "id": 10,
+   "label": "person",
+   "thing": true,
+   "score": 0.966133,
+   "area_px": 2003
+  },
+  {
+   "id": 11,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.989949,
+   "area_px": 36304
+  },
+  {
+   "id": 12,
+   "label": "motorcycle",
+   "thing": true,
+   "score": 0.997904,
+   "area_px": 9213
+  },
+  {
+   "id": 13,
+   "label": "window-other",
+   "thing": false,
+   "score": 0.931651,
+   "area_px": 41888
+  },
+  {
+   "id": 14,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.998469,
+   "area_px": 97460
+  },
+  {
+   "id": 15,
+   "label": "banner",
+   "thing": false,
+   "score": 0.789288,
+   "area_px": 22883
+  }
+ ]
+}

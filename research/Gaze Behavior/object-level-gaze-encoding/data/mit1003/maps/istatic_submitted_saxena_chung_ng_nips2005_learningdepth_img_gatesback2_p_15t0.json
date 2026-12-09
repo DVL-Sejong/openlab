@@ -1,0 +1,57 @@
+{
+ "stimulus": "istatic_submitted_saxena_chung_ng_nips2005_learningdepth_img_gatesback2_p_15t0",
+ "height": 1024,
+ "width": 768,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 12426
+  },
+  {
+   "id": 1,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.993926,
+   "area_px": 115136
+  },
+  {
+   "id": 2,
+   "label": "dirt-merged",
+   "thing": false,
+   "score": 0.898403,
+   "area_px": 164296
+  },
+  {
+   "id": 3,
+   "label": "car",
+   "thing": true,
+   "score": 0.991978,
+   "area_px": 522
+  },
+  {
+   "id": 4,
+   "label": "car",
+   "thing": true,
+   "score": 0.985013,
+   "area_px": 492
+  },
+  {
+   "id": 5,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999099,
+   "area_px": 29434
+  },
+  {
+   "id": 6,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.998728,
+   "area_px": 464126
+  }
+ ]
+}

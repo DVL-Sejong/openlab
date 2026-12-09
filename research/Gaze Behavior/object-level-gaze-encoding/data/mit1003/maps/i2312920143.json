@@ -1,0 +1,85 @@
+{
+ "stimulus": "i2312920143",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 48491
+  },
+  {
+   "id": 1,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.915911,
+   "area_px": 249567
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.993822,
+   "area_px": 1572
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.998551,
+   "area_px": 2136
+  },
+  {
+   "id": 4,
+   "label": "wall-tile",
+   "thing": false,
+   "score": 0.936837,
+   "area_px": 114426
+  },
+  {
+   "id": 5,
+   "label": "ceiling-merged",
+   "thing": false,
+   "score": 0.856585,
+   "area_px": 32549
+  },
+  {
+   "id": 6,
+   "label": "door-stuff",
+   "thing": false,
+   "score": 0.892695,
+   "area_px": 66266
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.998882,
+   "area_px": 2357
+  },
+  {
+   "id": 8,
+   "label": "road",
+   "thing": false,
+   "score": 0.991831,
+   "area_px": 76404
+  },
+  {
+   "id": 9,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.990385,
+   "area_px": 44956
+  },
+  {
+   "id": 10,
+   "label": "light",
+   "thing": false,
+   "score": 0.897948,
+   "area_px": 147708
+  }
+ ]
+}

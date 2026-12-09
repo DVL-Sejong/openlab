@@ -1,0 +1,71 @@
+{
+ "stimulus": "i1198772915",
+ "height": 683,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 77509
+  },
+  {
+   "id": 1,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.996771,
+   "area_px": 308771
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.999923,
+   "area_px": 56265
+  },
+  {
+   "id": 3,
+   "label": "bench",
+   "thing": true,
+   "score": 0.981779,
+   "area_px": 69773
+  },
+  {
+   "id": 4,
+   "label": "wall-wood",
+   "thing": false,
+   "score": 0.958064,
+   "area_px": 15808
+  },
+  {
+   "id": 5,
+   "label": "baseball bat",
+   "thing": true,
+   "score": 0.590695,
+   "area_px": 2361
+  },
+  {
+   "id": 6,
+   "label": "bench",
+   "thing": true,
+   "score": 0.997352,
+   "area_px": 27977
+  },
+  {
+   "id": 7,
+   "label": "bowl",
+   "thing": true,
+   "score": 0.826667,
+   "area_px": 1895
+  },
+  {
+   "id": 8,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.992061,
+   "area_px": 139033
+  }
+ ]
+}

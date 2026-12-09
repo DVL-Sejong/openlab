@@ -1,0 +1,43 @@
+{
+ "stimulus": "i2260969243",
+ "height": 801,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 899
+  },
+  {
+   "id": 1,
+   "label": "floor-other-merged",
+   "thing": false,
+   "score": 0.991927,
+   "area_px": 63478
+  },
+  {
+   "id": 2,
+   "label": "door-stuff",
+   "thing": false,
+   "score": 0.962785,
+   "area_px": 442108
+  },
+  {
+   "id": 3,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.991422,
+   "area_px": 78944
+  },
+  {
+   "id": 4,
+   "label": "wall-wood",
+   "thing": false,
+   "score": 0.98217,
+   "area_px": 234795
+  }
+ ]
+}

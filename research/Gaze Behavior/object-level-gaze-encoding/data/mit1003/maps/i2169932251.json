@@ -1,0 +1,106 @@
+{
+ "stimulus": "i2169932251",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 52351
+  },
+  {
+   "id": 1,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.875033,
+   "area_px": 2488
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.990922,
+   "area_px": 7532
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.999816,
+   "area_px": 126464
+  },
+  {
+   "id": 4,
+   "label": "food-other-merged",
+   "thing": false,
+   "score": 0.762461,
+   "area_px": 4091
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.999833,
+   "area_px": 164169
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.999585,
+   "area_px": 178570
+  },
+  {
+   "id": 7,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.971832,
+   "area_px": 57074
+  },
+  {
+   "id": 8,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.998516,
+   "area_px": 19579
+  },
+  {
+   "id": 9,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.997349,
+   "area_px": 64019
+  },
+  {
+   "id": 10,
+   "label": "window-other",
+   "thing": false,
+   "score": 0.658862,
+   "area_px": 100495
+  },
+  {
+   "id": 11,
+   "label": "floor-other-merged",
+   "thing": false,
+   "score": 0.598995,
+   "area_px": 881
+  },
+  {
+   "id": 12,
+   "label": "light",
+   "thing": false,
+   "score": 0.824992,
+   "area_px": 4930
+  },
+  {
+   "id": 13,
+   "label": "paper-merged",
+   "thing": false,
+   "score": 0.769084,
+   "area_px": 3789
+  }
+ ]
+}

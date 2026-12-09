@@ -1,0 +1,57 @@
+{
+ "stimulus": "i1464437389",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 148640
+  },
+  {
+   "id": 1,
+   "label": "train",
+   "thing": true,
+   "score": 0.998584,
+   "area_px": 127685
+  },
+  {
+   "id": 2,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.894722,
+   "area_px": 3675
+  },
+  {
+   "id": 3,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.965634,
+   "area_px": 151023
+  },
+  {
+   "id": 4,
+   "label": "car",
+   "thing": true,
+   "score": 0.995183,
+   "area_px": 991
+  },
+  {
+   "id": 5,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.998929,
+   "area_px": 205463
+  },
+  {
+   "id": 6,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.999377,
+   "area_px": 148955
+  }
+ ]
+}

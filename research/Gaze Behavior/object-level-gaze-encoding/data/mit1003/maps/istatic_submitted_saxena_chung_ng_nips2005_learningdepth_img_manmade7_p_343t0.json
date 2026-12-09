@@ -1,0 +1,169 @@
+{
+ "stimulus": "istatic_submitted_saxena_chung_ng_nips2005_learningdepth_img_manmade7_p_343t0",
+ "height": 1024,
+ "width": 768,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 24596
+  },
+  {
+   "id": 1,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.728362,
+   "area_px": 306
+  },
+  {
+   "id": 2,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.970349,
+   "area_px": 482
+  },
+  {
+   "id": 3,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.983462,
+   "area_px": 585
+  },
+  {
+   "id": 4,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.967962,
+   "area_px": 258870
+  },
+  {
+   "id": 5,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.994811,
+   "area_px": 83456
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.97082,
+   "area_px": 500
+  },
+  {
+   "id": 7,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.987,
+   "area_px": 705
+  },
+  {
+   "id": 8,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.948394,
+   "area_px": 715
+  },
+  {
+   "id": 9,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.964482,
+   "area_px": 654
+  },
+  {
+   "id": 10,
+   "label": "road",
+   "thing": false,
+   "score": 0.991353,
+   "area_px": 22359
+  },
+  {
+   "id": 11,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.940809,
+   "area_px": 261
+  },
+  {
+   "id": 12,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.989419,
+   "area_px": 83947
+  },
+  {
+   "id": 13,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.967541,
+   "area_px": 323
+  },
+  {
+   "id": 14,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.942071,
+   "area_px": 168288
+  },
+  {
+   "id": 15,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.984939,
+   "area_px": 543
+  },
+  {
+   "id": 16,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.955562,
+   "area_px": 471
+  },
+  {
+   "id": 17,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.998719,
+   "area_px": 95111
+  },
+  {
+   "id": 18,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.9814,
+   "area_px": 464
+  },
+  {
+   "id": 19,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.992859,
+   "area_px": 728
+  },
+  {
+   "id": 20,
+   "label": "roof",
+   "thing": false,
+   "score": 0.955891,
+   "area_px": 17451
+  },
+  {
+   "id": 21,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.991461,
+   "area_px": 25194
+  },
+  {
+   "id": 22,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.933884,
+   "area_px": 423
+  }
+ ]
+}

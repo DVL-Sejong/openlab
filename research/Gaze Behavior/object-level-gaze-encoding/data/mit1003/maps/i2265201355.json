@@ -1,0 +1,36 @@
+{
+ "stimulus": "i2265201355",
+ "height": 616,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 475
+  },
+  {
+   "id": 1,
+   "label": "bird",
+   "thing": true,
+   "score": 0.997697,
+   "area_px": 11916
+  },
+  {
+   "id": 2,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999165,
+   "area_px": 488048
+  },
+  {
+   "id": 3,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.988751,
+   "area_px": 130345
+  }
+ ]
+}

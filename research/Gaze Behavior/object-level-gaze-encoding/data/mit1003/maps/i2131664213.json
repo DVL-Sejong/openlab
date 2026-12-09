@@ -1,0 +1,127 @@
+{
+ "stimulus": "i2131664213",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 162146
+  },
+  {
+   "id": 1,
+   "label": "microwave",
+   "thing": true,
+   "score": 0.704299,
+   "area_px": 1624
+  },
+  {
+   "id": 2,
+   "label": "tv",
+   "thing": true,
+   "score": 0.99547,
+   "area_px": 82325
+  },
+  {
+   "id": 3,
+   "label": "vase",
+   "thing": true,
+   "score": 0.939724,
+   "area_px": 1436
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.999905,
+   "area_px": 116565
+  },
+  {
+   "id": 5,
+   "label": "wall-brick",
+   "thing": false,
+   "score": 0.973797,
+   "area_px": 26683
+  },
+  {
+   "id": 6,
+   "label": "floor-other-merged",
+   "thing": false,
+   "score": 0.99349,
+   "area_px": 12845
+  },
+  {
+   "id": 7,
+   "label": "door-stuff",
+   "thing": false,
+   "score": 0.8021,
+   "area_px": 38188
+  },
+  {
+   "id": 8,
+   "label": "remote",
+   "thing": true,
+   "score": 0.998297,
+   "area_px": 1598
+  },
+  {
+   "id": 9,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.990817,
+   "area_px": 329115
+  },
+  {
+   "id": 10,
+   "label": "wine glass",
+   "thing": true,
+   "score": 0.968155,
+   "area_px": 616
+  },
+  {
+   "id": 11,
+   "label": "cabinet-merged",
+   "thing": false,
+   "score": 0.988927,
+   "area_px": 3838
+  },
+  {
+   "id": 12,
+   "label": "cup",
+   "thing": true,
+   "score": 0.768788,
+   "area_px": 1283
+  },
+  {
+   "id": 13,
+   "label": "wine glass",
+   "thing": true,
+   "score": 0.993581,
+   "area_px": 879
+  },
+  {
+   "id": 14,
+   "label": "cup",
+   "thing": true,
+   "score": 0.977722,
+   "area_px": 530
+  },
+  {
+   "id": 15,
+   "label": "light",
+   "thing": false,
+   "score": 0.964558,
+   "area_px": 4839
+  },
+  {
+   "id": 16,
+   "label": "paper-merged",
+   "thing": false,
+   "score": 0.774957,
+   "area_px": 1922
+  }
+ ]
+}

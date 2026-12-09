@@ -1,0 +1,57 @@
+{
+ "stimulus": "i2294898365",
+ "height": 589,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 3111
+  },
+  {
+   "id": 1,
+   "label": "skis",
+   "thing": true,
+   "score": 0.956139,
+   "area_px": 1058
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.999907,
+   "area_px": 39607
+  },
+  {
+   "id": 3,
+   "label": "skis",
+   "thing": true,
+   "score": 0.990358,
+   "area_px": 2480
+  },
+  {
+   "id": 4,
+   "label": "snow",
+   "thing": false,
+   "score": 0.999196,
+   "area_px": 210725
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.999629,
+   "area_px": 33712
+  },
+  {
+   "id": 6,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.99913,
+   "area_px": 312443
+  }
+ ]
+}

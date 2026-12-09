@@ -1,0 +1,120 @@
+{
+ "stimulus": "i2172895099",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 113535
+  },
+  {
+   "id": 1,
+   "label": "apple",
+   "thing": true,
+   "score": 0.703775,
+   "area_px": 1551
+  },
+  {
+   "id": 2,
+   "label": "bowl",
+   "thing": true,
+   "score": 0.998935,
+   "area_px": 17173
+  },
+  {
+   "id": 3,
+   "label": "apple",
+   "thing": true,
+   "score": 0.872619,
+   "area_px": 2219
+  },
+  {
+   "id": 4,
+   "label": "apple",
+   "thing": true,
+   "score": 0.93676,
+   "area_px": 2704
+  },
+  {
+   "id": 5,
+   "label": "apple",
+   "thing": true,
+   "score": 0.958975,
+   "area_px": 18877
+  },
+  {
+   "id": 6,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.974323,
+   "area_px": 524693
+  },
+  {
+   "id": 7,
+   "label": "bowl",
+   "thing": true,
+   "score": 0.974914,
+   "area_px": 9699
+  },
+  {
+   "id": 8,
+   "label": "apple",
+   "thing": true,
+   "score": 0.834569,
+   "area_px": 1143
+  },
+  {
+   "id": 9,
+   "label": "apple",
+   "thing": true,
+   "score": 0.69354,
+   "area_px": 2269
+  },
+  {
+   "id": 10,
+   "label": "bowl",
+   "thing": true,
+   "score": 0.998006,
+   "area_px": 50913
+  },
+  {
+   "id": 11,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.803269,
+   "area_px": 8386
+  },
+  {
+   "id": 12,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.598051,
+   "area_px": 4099
+  },
+  {
+   "id": 13,
+   "label": "spoon",
+   "thing": true,
+   "score": 0.786742,
+   "area_px": 2192
+  },
+  {
+   "id": 14,
+   "label": "bowl",
+   "thing": true,
+   "score": 0.998828,
+   "area_px": 22803
+  },
+  {
+   "id": 15,
+   "label": "apple",
+   "thing": true,
+   "score": 0.929205,
+   "area_px": 4176
+  }
+ ]
+}

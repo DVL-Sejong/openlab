@@ -1,0 +1,225 @@
+{
+ "stimulus": "i2273330095",
+ "height": 683,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 26182
+  },
+  {
+   "id": 1,
+   "label": "bird",
+   "thing": true,
+   "score": 0.940848,
+   "area_px": 9776
+  },
+  {
+   "id": 2,
+   "label": "bird",
+   "thing": true,
+   "score": 0.865026,
+   "area_px": 13181
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.97119,
+   "area_px": 14427
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.928432,
+   "area_px": 22220
+  },
+  {
+   "id": 5,
+   "label": "bird",
+   "thing": true,
+   "score": 0.808617,
+   "area_px": 11730
+  },
+  {
+   "id": 6,
+   "label": "bird",
+   "thing": true,
+   "score": 0.984424,
+   "area_px": 70549
+  },
+  {
+   "id": 7,
+   "label": "bird",
+   "thing": true,
+   "score": 0.978724,
+   "area_px": 45760
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.522292,
+   "area_px": 1465
+  },
+  {
+   "id": 9,
+   "label": "person",
+   "thing": true,
+   "score": 0.996038,
+   "area_px": 5635
+  },
+  {
+   "id": 10,
+   "label": "person",
+   "thing": true,
+   "score": 0.861883,
+   "area_px": 12000
+  },
+  {
+   "id": 11,
+   "label": "cell phone",
+   "thing": true,
+   "score": 0.833307,
+   "area_px": 229
+  },
+  {
+   "id": 12,
+   "label": "person",
+   "thing": true,
+   "score": 0.985507,
+   "area_px": 15206
+  },
+  {
+   "id": 13,
+   "label": "person",
+   "thing": true,
+   "score": 0.998511,
+   "area_px": 24815
+  },
+  {
+   "id": 14,
+   "label": "bird",
+   "thing": true,
+   "score": 0.940954,
+   "area_px": 72659
+  },
+  {
+   "id": 15,
+   "label": "person",
+   "thing": true,
+   "score": 0.971373,
+   "area_px": 18174
+  },
+  {
+   "id": 16,
+   "label": "person",
+   "thing": true,
+   "score": 0.952344,
+   "area_px": 3671
+  },
+  {
+   "id": 17,
+   "label": "snow",
+   "thing": false,
+   "score": 0.99718,
+   "area_px": 176326
+  },
+  {
+   "id": 18,
+   "label": "person",
+   "thing": true,
+   "score": 0.997961,
+   "area_px": 11334
+  },
+  {
+   "id": 19,
+   "label": "bird",
+   "thing": true,
+   "score": 0.988163,
+   "area_px": 61211
+  },
+  {
+   "id": 20,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.965368,
+   "area_px": 6531
+  },
+  {
+   "id": 21,
+   "label": "person",
+   "thing": true,
+   "score": 0.994305,
+   "area_px": 4759
+  },
+  {
+   "id": 22,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.533147,
+   "area_px": 1313
+  },
+  {
+   "id": 23,
+   "label": "cell phone",
+   "thing": true,
+   "score": 0.995545,
+   "area_px": 1002
+  },
+  {
+   "id": 24,
+   "label": "person",
+   "thing": true,
+   "score": 0.987718,
+   "area_px": 11103
+  },
+  {
+   "id": 25,
+   "label": "person",
+   "thing": true,
+   "score": 0.846393,
+   "area_px": 11592
+  },
+  {
+   "id": 26,
+   "label": "person",
+   "thing": true,
+   "score": 0.558964,
+   "area_px": 4023
+  },
+  {
+   "id": 27,
+   "label": "person",
+   "thing": true,
+   "score": 0.854944,
+   "area_px": 12169
+  },
+  {
+   "id": 28,
+   "label": "person",
+   "thing": true,
+   "score": 0.997171,
+   "area_px": 19738
+  },
+  {
+   "id": 29,
+   "label": "person",
+   "thing": true,
+   "score": 0.966057,
+   "area_px": 5542
+  },
+  {
+   "id": 30,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.643132,
+   "area_px": 5070
+  }
+ ]
+}

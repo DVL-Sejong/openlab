@@ -1,0 +1,50 @@
+{
+ "stimulus": "i1870142757",
+ "height": 1024,
+ "width": 682,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 6146
+  },
+  {
+   "id": 1,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.991561,
+   "area_px": 82828
+  },
+  {
+   "id": 2,
+   "label": "clock",
+   "thing": true,
+   "score": 0.999147,
+   "area_px": 6512
+  },
+  {
+   "id": 3,
+   "label": "house",
+   "thing": false,
+   "score": 0.911472,
+   "area_px": 29294
+  },
+  {
+   "id": 4,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999639,
+   "area_px": 270530
+  },
+  {
+   "id": 5,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.997604,
+   "area_px": 303058
+  }
+ ]
+}

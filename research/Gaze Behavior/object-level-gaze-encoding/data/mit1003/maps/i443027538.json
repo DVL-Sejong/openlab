@@ -1,0 +1,71 @@
+{
+ "stimulus": "i443027538",
+ "height": 683,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 13935
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.998543,
+   "area_px": 33748
+  },
+  {
+   "id": 2,
+   "label": "chair",
+   "thing": true,
+   "score": 0.966736,
+   "area_px": 12706
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.999855,
+   "area_px": 155353
+  },
+  {
+   "id": 4,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.858105,
+   "area_px": 33655
+  },
+  {
+   "id": 5,
+   "label": "door-stuff",
+   "thing": false,
+   "score": 0.908622,
+   "area_px": 39591
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.999688,
+   "area_px": 188827
+  },
+  {
+   "id": 7,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.988714,
+   "area_px": 220838
+  },
+  {
+   "id": 8,
+   "label": "cell phone",
+   "thing": true,
+   "score": 0.81828,
+   "area_px": 739
+  }
+ ]
+}

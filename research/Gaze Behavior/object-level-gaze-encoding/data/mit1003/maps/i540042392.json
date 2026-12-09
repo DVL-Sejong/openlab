@@ -1,0 +1,22 @@
+{
+ "stimulus": "i540042392",
+ "height": 1024,
+ "width": 768,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 485465
+  },
+  {
+   "id": 1,
+   "label": "wall-wood",
+   "thing": false,
+   "score": 0.957013,
+   "area_px": 300967
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "stimulus": "i19023164",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 365263
+  },
+  {
+   "id": 1,
+   "label": "backpack",
+   "thing": true,
+   "score": 0.880379,
+   "area_px": 6790
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.837567,
+   "area_px": 31446
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.826442,
+   "area_px": 21206
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.880554,
+   "area_px": 36359
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.694907,
+   "area_px": 17731
+  },
+  {
+   "id": 6,
+   "label": "horse",
+   "thing": true,
+   "score": 0.999561,
+   "area_px": 84958
+  },
+  {
+   "id": 7,
+   "label": "backpack",
+   "thing": true,
+   "score": 0.861158,
+   "area_px": 5908
+  },
+  {
+   "id": 8,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.827239,
+   "area_px": 176631
+  },
+  {
+   "id": 9,
+   "label": "wall-wood",
+   "thing": false,
+   "score": 0.732891,
+   "area_px": 1083
+  },
+  {
+   "id": 10,
+   "label": "person",
+   "thing": true,
+   "score": 0.569108,
+   "area_px": 612
+  },
+  {
+   "id": 11,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.989383,
+   "area_px": 29104
+  },
+  {
+   "id": 12,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.993441,
+   "area_px": 9341
+  }
+ ]
+}

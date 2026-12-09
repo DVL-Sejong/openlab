@@ -1,0 +1,43 @@
+{
+ "stimulus": "i2278549502",
+ "height": 681,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 188917
+  },
+  {
+   "id": 1,
+   "label": "airplane",
+   "thing": true,
+   "score": 0.845396,
+   "area_px": 37
+  },
+  {
+   "id": 2,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999819,
+   "area_px": 409974
+  },
+  {
+   "id": 3,
+   "label": "mountain-merged",
+   "thing": false,
+   "score": 0.988991,
+   "area_px": 73051
+  },
+  {
+   "id": 4,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.654131,
+   "area_px": 25365
+  }
+ ]
+}

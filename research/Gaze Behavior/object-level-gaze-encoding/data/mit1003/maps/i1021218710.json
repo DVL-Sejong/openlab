@@ -1,0 +1,113 @@
+{
+ "stimulus": "i1021218710",
+ "height": 685,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 108625
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.985696,
+   "area_px": 13897
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.700039,
+   "area_px": 171
+  },
+  {
+   "id": 3,
+   "label": "banner",
+   "thing": false,
+   "score": 0.966453,
+   "area_px": 196619
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.994599,
+   "area_px": 40445
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.998802,
+   "area_px": 40739
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.99738,
+   "area_px": 30794
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.999561,
+   "area_px": 67853
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.999487,
+   "area_px": 58688
+  },
+  {
+   "id": 9,
+   "label": "person",
+   "thing": true,
+   "score": 0.996693,
+   "area_px": 6802
+  },
+  {
+   "id": 10,
+   "label": "cell phone",
+   "thing": true,
+   "score": 0.807733,
+   "area_px": 686
+  },
+  {
+   "id": 11,
+   "label": "person",
+   "thing": true,
+   "score": 0.996572,
+   "area_px": 9313
+  },
+  {
+   "id": 12,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.998706,
+   "area_px": 2660
+  },
+  {
+   "id": 13,
+   "label": "cell phone",
+   "thing": true,
+   "score": 0.974031,
+   "area_px": 579
+  },
+  {
+   "id": 14,
+   "label": "curtain",
+   "thing": false,
+   "score": 0.962471,
+   "area_px": 123569
+  }
+ ]
+}

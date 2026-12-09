@@ -1,0 +1,15 @@
+{
+ "stimulus": "i2127986969",
+ "height": 657,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 1,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999342,
+   "area_px": 672768
+  }
+ ]
+}

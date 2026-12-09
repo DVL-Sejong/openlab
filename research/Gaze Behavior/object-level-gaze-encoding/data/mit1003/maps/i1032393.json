@@ -1,0 +1,57 @@
+{
+ "stimulus": "i1032393",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 227086
+  },
+  {
+   "id": 1,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.97962,
+   "area_px": 9792
+  },
+  {
+   "id": 2,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.912587,
+   "area_px": 238094
+  },
+  {
+   "id": 3,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.946148,
+   "area_px": 19269
+  },
+  {
+   "id": 4,
+   "label": "wall-stone",
+   "thing": false,
+   "score": 0.989079,
+   "area_px": 101789
+  },
+  {
+   "id": 5,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.873317,
+   "area_px": 7748
+  },
+  {
+   "id": 6,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.950925,
+   "area_px": 182654
+  }
+ ]
+}

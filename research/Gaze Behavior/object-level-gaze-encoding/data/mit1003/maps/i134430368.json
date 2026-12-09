@@ -1,0 +1,148 @@
+{
+ "stimulus": "i134430368",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 81468
+  },
+  {
+   "id": 1,
+   "label": "chair",
+   "thing": true,
+   "score": 0.998822,
+   "area_px": 9385
+  },
+  {
+   "id": 2,
+   "label": "chair",
+   "thing": true,
+   "score": 0.99786,
+   "area_px": 11252
+  },
+  {
+   "id": 3,
+   "label": "chair",
+   "thing": true,
+   "score": 0.674196,
+   "area_px": 52562
+  },
+  {
+   "id": 4,
+   "label": "tie",
+   "thing": true,
+   "score": 0.990952,
+   "area_px": 1701
+  },
+  {
+   "id": 5,
+   "label": "banner",
+   "thing": false,
+   "score": 0.97596,
+   "area_px": 161502
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.999889,
+   "area_px": 47535
+  },
+  {
+   "id": 7,
+   "label": "chair",
+   "thing": true,
+   "score": 0.77223,
+   "area_px": 74595
+  },
+  {
+   "id": 8,
+   "label": "ceiling-merged",
+   "thing": false,
+   "score": 0.83815,
+   "area_px": 23885
+  },
+  {
+   "id": 9,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.718239,
+   "area_px": 9383
+  },
+  {
+   "id": 10,
+   "label": "door-stuff",
+   "thing": false,
+   "score": 0.994691,
+   "area_px": 37764
+  },
+  {
+   "id": 11,
+   "label": "laptop",
+   "thing": true,
+   "score": 0.992487,
+   "area_px": 2441
+  },
+  {
+   "id": 12,
+   "label": "rug-merged",
+   "thing": false,
+   "score": 0.967598,
+   "area_px": 67202
+  },
+  {
+   "id": 13,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.794619,
+   "area_px": 20218
+  },
+  {
+   "id": 14,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.993898,
+   "area_px": 74586
+  },
+  {
+   "id": 15,
+   "label": "laptop",
+   "thing": true,
+   "score": 0.989165,
+   "area_px": 6029
+  },
+  {
+   "id": 16,
+   "label": "bowl",
+   "thing": true,
+   "score": 0.968978,
+   "area_px": 721
+  },
+  {
+   "id": 17,
+   "label": "suitcase",
+   "thing": true,
+   "score": 0.914968,
+   "area_px": 3906
+  },
+  {
+   "id": 18,
+   "label": "curtain",
+   "thing": false,
+   "score": 0.996568,
+   "area_px": 94594
+  },
+  {
+   "id": 19,
+   "label": "book",
+   "thing": true,
+   "score": 0.908547,
+   "area_px": 5703
+  }
+ ]
+}

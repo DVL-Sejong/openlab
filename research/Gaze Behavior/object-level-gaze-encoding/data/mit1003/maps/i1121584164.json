@@ -1,0 +1,22 @@
+{
+ "stimulus": "i1121584164",
+ "height": 1024,
+ "width": 768,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 533518
+  },
+  {
+   "id": 1,
+   "label": "laptop",
+   "thing": true,
+   "score": 0.977824,
+   "area_px": 252914
+  }
+ ]
+}

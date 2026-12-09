@@ -1,0 +1,85 @@
+{
+ "stimulus": "istatic_outdoor_mallorca_spain_IMG_8527",
+ "height": 1024,
+ "width": 768,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 12465
+  },
+  {
+   "id": 1,
+   "label": "car",
+   "thing": true,
+   "score": 0.911817,
+   "area_px": 298
+  },
+  {
+   "id": 2,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.990475,
+   "area_px": 408549
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.999462,
+   "area_px": 6414
+  },
+  {
+   "id": 4,
+   "label": "car",
+   "thing": true,
+   "score": 0.980868,
+   "area_px": 4514
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.912817,
+   "area_px": 751
+  },
+  {
+   "id": 6,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.991729,
+   "area_px": 113144
+  },
+  {
+   "id": 7,
+   "label": "car",
+   "thing": true,
+   "score": 0.798412,
+   "area_px": 755
+  },
+  {
+   "id": 8,
+   "label": "car",
+   "thing": true,
+   "score": 0.960342,
+   "area_px": 8023
+  },
+  {
+   "id": 9,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.998593,
+   "area_px": 57122
+  },
+  {
+   "id": 10,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.999008,
+   "area_px": 174397
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "stimulus": "i2264112311",
+ "height": 680,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 39710
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.832026,
+   "area_px": 1332
+  },
+  {
+   "id": 2,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.861762,
+   "area_px": 19900
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.995144,
+   "area_px": 14994
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.99974,
+   "area_px": 222835
+  },
+  {
+   "id": 5,
+   "label": "ceiling-merged",
+   "thing": false,
+   "score": 0.994063,
+   "area_px": 47426
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.999104,
+   "area_px": 77727
+  },
+  {
+   "id": 7,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.993427,
+   "area_px": 264653
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.939133,
+   "area_px": 3076
+  },
+  {
+   "id": 9,
+   "label": "light",
+   "thing": false,
+   "score": 0.976139,
+   "area_px": 4667
+  }
+ ]
+}

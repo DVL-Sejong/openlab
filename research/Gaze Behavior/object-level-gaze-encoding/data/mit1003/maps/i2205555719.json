@@ -1,0 +1,85 @@
+{
+ "stimulus": "i2205555719",
+ "height": 1024,
+ "width": 692,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 32414
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.991116,
+   "area_px": 1713
+  },
+  {
+   "id": 2,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.989395,
+   "area_px": 177789
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.999336,
+   "area_px": 2252
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.999915,
+   "area_px": 70443
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.998799,
+   "area_px": 9807
+  },
+  {
+   "id": 6,
+   "label": "road",
+   "thing": false,
+   "score": 0.990041,
+   "area_px": 161729
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.974644,
+   "area_px": 5408
+  },
+  {
+   "id": 8,
+   "label": "horse",
+   "thing": true,
+   "score": 0.999545,
+   "area_px": 214263
+  },
+  {
+   "id": 9,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.947168,
+   "area_px": 3268
+  },
+  {
+   "id": 10,
+   "label": "horse",
+   "thing": true,
+   "score": 0.997469,
+   "area_px": 29522
+  }
+ ]
+}

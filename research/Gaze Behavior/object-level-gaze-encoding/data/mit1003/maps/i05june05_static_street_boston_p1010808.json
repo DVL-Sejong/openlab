@@ -1,0 +1,295 @@
+{
+ "stimulus": "i05june05_static_street_boston_p1010808",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 53528
+  },
+  {
+   "id": 1,
+   "label": "bench",
+   "thing": true,
+   "score": 0.929503,
+   "area_px": 1108
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.985167,
+   "area_px": 940
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.998141,
+   "area_px": 4082
+  },
+  {
+   "id": 4,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.966807,
+   "area_px": 614
+  },
+  {
+   "id": 5,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.998264,
+   "area_px": 8249
+  },
+  {
+   "id": 6,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.55672,
+   "area_px": 264
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.947212,
+   "area_px": 1116
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.996722,
+   "area_px": 3156
+  },
+  {
+   "id": 9,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.598922,
+   "area_px": 627
+  },
+  {
+   "id": 10,
+   "label": "bench",
+   "thing": true,
+   "score": 0.828259,
+   "area_px": 1982
+  },
+  {
+   "id": 11,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.807962,
+   "area_px": 1314
+  },
+  {
+   "id": 12,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.876692,
+   "area_px": 15602
+  },
+  {
+   "id": 13,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.95917,
+   "area_px": 1609
+  },
+  {
+   "id": 14,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.561343,
+   "area_px": 190
+  },
+  {
+   "id": 15,
+   "label": "person",
+   "thing": true,
+   "score": 0.981812,
+   "area_px": 3023
+  },
+  {
+   "id": 16,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.55456,
+   "area_px": 302
+  },
+  {
+   "id": 17,
+   "label": "person",
+   "thing": true,
+   "score": 0.996948,
+   "area_px": 2642
+  },
+  {
+   "id": 18,
+   "label": "person",
+   "thing": true,
+   "score": 0.976766,
+   "area_px": 10947
+  },
+  {
+   "id": 19,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.937218,
+   "area_px": 4928
+  },
+  {
+   "id": 20,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.635164,
+   "area_px": 1404
+  },
+  {
+   "id": 21,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.96236,
+   "area_px": 1131
+  },
+  {
+   "id": 22,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.746504,
+   "area_px": 461
+  },
+  {
+   "id": 23,
+   "label": "gravel",
+   "thing": false,
+   "score": 0.967504,
+   "area_px": 48456
+  },
+  {
+   "id": 24,
+   "label": "person",
+   "thing": true,
+   "score": 0.997959,
+   "area_px": 7277
+  },
+  {
+   "id": 25,
+   "label": "person",
+   "thing": true,
+   "score": 0.998188,
+   "area_px": 4613
+  },
+  {
+   "id": 26,
+   "label": "person",
+   "thing": true,
+   "score": 0.905544,
+   "area_px": 283
+  },
+  {
+   "id": 27,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.976275,
+   "area_px": 100516
+  },
+  {
+   "id": 28,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.971876,
+   "area_px": 2108
+  },
+  {
+   "id": 29,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.958263,
+   "area_px": 221
+  },
+  {
+   "id": 30,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.966685,
+   "area_px": 1255
+  },
+  {
+   "id": 31,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.845641,
+   "area_px": 330
+  },
+  {
+   "id": 32,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.536236,
+   "area_px": 159
+  },
+  {
+   "id": 33,
+   "label": "person",
+   "thing": true,
+   "score": 0.975077,
+   "area_px": 1684
+  },
+  {
+   "id": 34,
+   "label": "bench",
+   "thing": true,
+   "score": 0.834021,
+   "area_px": 698
+  },
+  {
+   "id": 35,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.97098,
+   "area_px": 85120
+  },
+  {
+   "id": 36,
+   "label": "bench",
+   "thing": true,
+   "score": 0.686355,
+   "area_px": 456
+  },
+  {
+   "id": 37,
+   "label": "bench",
+   "thing": true,
+   "score": 0.943943,
+   "area_px": 1465
+  },
+  {
+   "id": 38,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.951732,
+   "area_px": 425
+  },
+  {
+   "id": 39,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.940792,
+   "area_px": 112
+  },
+  {
+   "id": 40,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.99923,
+   "area_px": 412035
+  }
+ ]
+}

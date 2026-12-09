@@ -1,0 +1,78 @@
+{
+ "stimulus": "i2190511227",
+ "height": 936,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 32809
+  },
+  {
+   "id": 1,
+   "label": "carrot",
+   "thing": true,
+   "score": 0.955299,
+   "area_px": 3873
+  },
+  {
+   "id": 2,
+   "label": "bowl",
+   "thing": true,
+   "score": 0.959463,
+   "area_px": 887879
+  },
+  {
+   "id": 3,
+   "label": "carrot",
+   "thing": true,
+   "score": 0.967025,
+   "area_px": 3971
+  },
+  {
+   "id": 4,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.789795,
+   "area_px": 6717
+  },
+  {
+   "id": 5,
+   "label": "carrot",
+   "thing": true,
+   "score": 0.885211,
+   "area_px": 3968
+  },
+  {
+   "id": 6,
+   "label": "carrot",
+   "thing": true,
+   "score": 0.969588,
+   "area_px": 4145
+  },
+  {
+   "id": 7,
+   "label": "carrot",
+   "thing": true,
+   "score": 0.9435,
+   "area_px": 8160
+  },
+  {
+   "id": 8,
+   "label": "carrot",
+   "thing": true,
+   "score": 0.951938,
+   "area_px": 2677
+  },
+  {
+   "id": 9,
+   "label": "carrot",
+   "thing": true,
+   "score": 0.966159,
+   "area_px": 4265
+  }
+ ]
+}

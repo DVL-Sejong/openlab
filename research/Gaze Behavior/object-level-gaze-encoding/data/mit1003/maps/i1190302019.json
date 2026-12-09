@@ -1,0 +1,29 @@
+{
+ "stimulus": "i1190302019",
+ "height": 1024,
+ "width": 766,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 2479
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.999783,
+   "area_px": 97516
+  },
+  {
+   "id": 2,
+   "label": "snow",
+   "thing": false,
+   "score": 0.861896,
+   "area_px": 684389
+  }
+ ]
+}

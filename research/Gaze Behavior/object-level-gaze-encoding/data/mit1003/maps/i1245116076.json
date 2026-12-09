@@ -1,0 +1,106 @@
+{
+ "stimulus": "i1245116076",
+ "height": 576,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 31646
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.502645,
+   "area_px": 61649
+  },
+  {
+   "id": 2,
+   "label": "bench",
+   "thing": true,
+   "score": 0.592861,
+   "area_px": 2085
+  },
+  {
+   "id": 3,
+   "label": "suitcase",
+   "thing": true,
+   "score": 0.997152,
+   "area_px": 26298
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.999478,
+   "area_px": 366059
+  },
+  {
+   "id": 5,
+   "label": "cardboard",
+   "thing": false,
+   "score": 0.993647,
+   "area_px": 10790
+  },
+  {
+   "id": 6,
+   "label": "floor-other-merged",
+   "thing": false,
+   "score": 0.924179,
+   "area_px": 19832
+  },
+  {
+   "id": 7,
+   "label": "door-stuff",
+   "thing": false,
+   "score": 0.722627,
+   "area_px": 6232
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.963456,
+   "area_px": 1020
+  },
+  {
+   "id": 9,
+   "label": "cell phone",
+   "thing": true,
+   "score": 0.741506,
+   "area_px": 342
+  },
+  {
+   "id": 10,
+   "label": "person",
+   "thing": true,
+   "score": 0.988471,
+   "area_px": 16245
+  },
+  {
+   "id": 11,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.679048,
+   "area_px": 5699
+  },
+  {
+   "id": 12,
+   "label": "window-other",
+   "thing": false,
+   "score": 0.984733,
+   "area_px": 20134
+  },
+  {
+   "id": 13,
+   "label": "book",
+   "thing": true,
+   "score": 0.869555,
+   "area_px": 21793
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "stimulus": "i1426605399",
+ "height": 1024,
+ "width": 768,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 16914
+  },
+  {
+   "id": 1,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.872644,
+   "area_px": 2936
+  },
+  {
+   "id": 2,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.9737,
+   "area_px": 28669
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.999929,
+   "area_px": 64088
+  },
+  {
+   "id": 4,
+   "label": "river",
+   "thing": false,
+   "score": 0.961513,
+   "area_px": 65061
+  },
+  {
+   "id": 5,
+   "label": "boat",
+   "thing": true,
+   "score": 0.953873,
+   "area_px": 45881
+  },
+  {
+   "id": 6,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.97848,
+   "area_px": 143450
+  },
+  {
+   "id": 7,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.679939,
+   "area_px": 1197
+  },
+  {
+   "id": 8,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.999234,
+   "area_px": 33122
+  },
+  {
+   "id": 9,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.953356,
+   "area_px": 42245
+  },
+  {
+   "id": 10,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999519,
+   "area_px": 169538
+  },
+  {
+   "id": 11,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.99597,
+   "area_px": 6011
+  },
+  {
+   "id": 12,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.999299,
+   "area_px": 167320
+  }
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "stimulus": "i2309143405",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 65748
+  },
+  {
+   "id": 1,
+   "label": "book",
+   "thing": true,
+   "score": 0.795605,
+   "area_px": 300
+  },
+  {
+   "id": 2,
+   "label": "book",
+   "thing": true,
+   "score": 0.871761,
+   "area_px": 448
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.99129,
+   "area_px": 8635
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.999906,
+   "area_px": 110157
+  },
+  {
+   "id": 5,
+   "label": "floor-wood",
+   "thing": false,
+   "score": 0.995619,
+   "area_px": 188414
+  },
+  {
+   "id": 6,
+   "label": "frisbee",
+   "thing": true,
+   "score": 0.933414,
+   "area_px": 1993
+  },
+  {
+   "id": 7,
+   "label": "cardboard",
+   "thing": false,
+   "score": 0.732331,
+   "area_px": 4828
+  },
+  {
+   "id": 8,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.947383,
+   "area_px": 19587
+  },
+  {
+   "id": 9,
+   "label": "door-stuff",
+   "thing": false,
+   "score": 0.907628,
+   "area_px": 13352
+  },
+  {
+   "id": 10,
+   "label": "book",
+   "thing": true,
+   "score": 0.898662,
+   "area_px": 559
+  },
+  {
+   "id": 11,
+   "label": "couch",
+   "thing": true,
+   "score": 0.982585,
+   "area_px": 45874
+  },
+  {
+   "id": 12,
+   "label": "rug-merged",
+   "thing": false,
+   "score": 0.99337,
+   "area_px": 29741
+  },
+  {
+   "id": 13,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.995149,
+   "area_px": 210471
+  },
+  {
+   "id": 14,
+   "label": "chair",
+   "thing": true,
+   "score": 0.723063,
+   "area_px": 2172
+  },
+  {
+   "id": 15,
+   "label": "book",
+   "thing": true,
+   "score": 0.808241,
+   "area_px": 331
+  },
+  {
+   "id": 16,
+   "label": "book",
+   "thing": true,
+   "score": 0.771733,
+   "area_px": 830
+  },
+  {
+   "id": 17,
+   "label": "book",
+   "thing": true,
+   "score": 0.907867,
+   "area_px": 474
+  },
+  {
+   "id": 18,
+   "label": "couch",
+   "thing": true,
+   "score": 0.54296,
+   "area_px": 4772
+  },
+  {
+   "id": 19,
+   "label": "window-other",
+   "thing": false,
+   "score": 0.805673,
+   "area_px": 63511
+  },
+  {
+   "id": 20,
+   "label": "light",
+   "thing": false,
+   "score": 0.982153,
+   "area_px": 4624
+  },
+  {
+   "id": 21,
+   "label": "blanket",
+   "thing": false,
+   "score": 0.599167,
+   "area_px": 9611
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "stimulus": "istatic_outdoor_airport_IMG_1469",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 27572
+  },
+  {
+   "id": 1,
+   "label": "truck",
+   "thing": true,
+   "score": 0.958535,
+   "area_px": 5028
+  },
+  {
+   "id": 2,
+   "label": "truck",
+   "thing": true,
+   "score": 0.974772,
+   "area_px": 5789
+  },
+  {
+   "id": 3,
+   "label": "airplane",
+   "thing": true,
+   "score": 0.999826,
+   "area_px": 81866
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.993472,
+   "area_px": 1282
+  },
+  {
+   "id": 5,
+   "label": "truck",
+   "thing": true,
+   "score": 0.808762,
+   "area_px": 7694
+  },
+  {
+   "id": 6,
+   "label": "snow",
+   "thing": false,
+   "score": 0.844948,
+   "area_px": 18915
+  },
+  {
+   "id": 7,
+   "label": "airplane",
+   "thing": true,
+   "score": 0.997481,
+   "area_px": 17680
+  },
+  {
+   "id": 8,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.634173,
+   "area_px": 14580
+  },
+  {
+   "id": 9,
+   "label": "airplane",
+   "thing": true,
+   "score": 0.976344,
+   "area_px": 791
+  },
+  {
+   "id": 10,
+   "label": "airplane",
+   "thing": true,
+   "score": 0.988513,
+   "area_px": 7736
+  },
+  {
+   "id": 11,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999385,
+   "area_px": 591111
+  },
+  {
+   "id": 12,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.62135,
+   "area_px": 6388
+  }
+ ]
+}

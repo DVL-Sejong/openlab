@@ -1,0 +1,43 @@
+{
+ "stimulus": "i1199505141",
+ "height": 683,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 1489
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.99987,
+   "area_px": 12333
+  },
+  {
+   "id": 2,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.999157,
+   "area_px": 21147
+  },
+  {
+   "id": 3,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.887693,
+   "area_px": 386103
+  },
+  {
+   "id": 4,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.998656,
+   "area_px": 278320
+  }
+ ]
+}

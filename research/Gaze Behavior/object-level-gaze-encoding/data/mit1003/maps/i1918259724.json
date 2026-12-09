@@ -1,0 +1,22 @@
+{
+ "stimulus": "i1918259724",
+ "height": 817,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 404533
+  },
+  {
+   "id": 1,
+   "label": "food-other-merged",
+   "thing": false,
+   "score": 0.971115,
+   "area_px": 432075
+  }
+ ]
+}

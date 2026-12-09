@@ -1,0 +1,106 @@
+{
+ "stimulus": "i1089044309",
+ "height": 753,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 15174
+  },
+  {
+   "id": 1,
+   "label": "car",
+   "thing": true,
+   "score": 0.993055,
+   "area_px": 201028
+  },
+  {
+   "id": 2,
+   "label": "car",
+   "thing": true,
+   "score": 0.98617,
+   "area_px": 808
+  },
+  {
+   "id": 3,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.996015,
+   "area_px": 15080
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.999905,
+   "area_px": 13276
+  },
+  {
+   "id": 5,
+   "label": "car",
+   "thing": true,
+   "score": 0.996786,
+   "area_px": 1799
+  },
+  {
+   "id": 6,
+   "label": "road",
+   "thing": false,
+   "score": 0.998469,
+   "area_px": 193642
+  },
+  {
+   "id": 7,
+   "label": "car",
+   "thing": true,
+   "score": 0.8969,
+   "area_px": 704
+  },
+  {
+   "id": 8,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.937818,
+   "area_px": 6417
+  },
+  {
+   "id": 9,
+   "label": "house",
+   "thing": false,
+   "score": 0.960692,
+   "area_px": 146406
+  },
+  {
+   "id": 10,
+   "label": "car",
+   "thing": true,
+   "score": 0.999561,
+   "area_px": 4283
+  },
+  {
+   "id": 11,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.997221,
+   "area_px": 7990
+  },
+  {
+   "id": 12,
+   "label": "roof",
+   "thing": false,
+   "score": 0.951555,
+   "area_px": 64404
+  },
+  {
+   "id": 13,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.999396,
+   "area_px": 100061
+  }
+ ]
+}

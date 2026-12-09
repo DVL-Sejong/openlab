@@ -1,0 +1,43 @@
+{
+ "stimulus": "istatic_submitted_saxena_chung_ng_nips2005_learningdepth_img_manmade5_p_139t0",
+ "height": 1024,
+ "width": 768,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 431
+  },
+  {
+   "id": 1,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.947205,
+   "area_px": 468953
+  },
+  {
+   "id": 2,
+   "label": "dirt-merged",
+   "thing": false,
+   "score": 0.763748,
+   "area_px": 70967
+  },
+  {
+   "id": 3,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.953254,
+   "area_px": 5134
+  },
+  {
+   "id": 4,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.993037,
+   "area_px": 240947
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "stimulus": "i450075962",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 4623
+  },
+  {
+   "id": 1,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.998434,
+   "area_px": 14988
+  },
+  {
+   "id": 2,
+   "label": "river",
+   "thing": false,
+   "score": 0.97398,
+   "area_px": 228518
+  },
+  {
+   "id": 3,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.866801,
+   "area_px": 5792
+  },
+  {
+   "id": 4,
+   "label": "house",
+   "thing": false,
+   "score": 0.96285,
+   "area_px": 7754
+  },
+  {
+   "id": 5,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.998362,
+   "area_px": 310381
+  },
+  {
+   "id": 6,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.998917,
+   "area_px": 214376
+  }
+ ]
+}

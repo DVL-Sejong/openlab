@@ -1,0 +1,43 @@
+{
+ "stimulus": "i2305344695",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 78675
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.999463,
+   "area_px": 45458
+  },
+  {
+   "id": 2,
+   "label": "car",
+   "thing": true,
+   "score": 0.96602,
+   "area_px": 41673
+  },
+  {
+   "id": 3,
+   "label": "rock-merged",
+   "thing": false,
+   "score": 0.987617,
+   "area_px": 576353
+  },
+  {
+   "id": 4,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.869208,
+   "area_px": 44273
+  }
+ ]
+}

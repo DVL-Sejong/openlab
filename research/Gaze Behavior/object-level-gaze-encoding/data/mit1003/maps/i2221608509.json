@@ -1,0 +1,57 @@
+{
+ "stimulus": "i2221608509",
+ "height": 1024,
+ "width": 768,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 11223
+  },
+  {
+   "id": 1,
+   "label": "wall-tile",
+   "thing": false,
+   "score": 0.970896,
+   "area_px": 9025
+  },
+  {
+   "id": 2,
+   "label": "floor-other-merged",
+   "thing": false,
+   "score": 0.996899,
+   "area_px": 33073
+  },
+  {
+   "id": 3,
+   "label": "door-stuff",
+   "thing": false,
+   "score": 0.98874,
+   "area_px": 452916
+  },
+  {
+   "id": 4,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.983838,
+   "area_px": 227146
+  },
+  {
+   "id": 5,
+   "label": "wall-wood",
+   "thing": false,
+   "score": 0.899179,
+   "area_px": 31678
+  },
+  {
+   "id": 6,
+   "label": "paper-merged",
+   "thing": false,
+   "score": 0.936176,
+   "area_px": 21371
+  }
+ ]
+}

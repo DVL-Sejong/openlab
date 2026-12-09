@@ -1,0 +1,43 @@
+{
+ "stimulus": "i1248920013",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 19562
+  },
+  {
+   "id": 1,
+   "label": "flower",
+   "thing": false,
+   "score": 0.98671,
+   "area_px": 330815
+  },
+  {
+   "id": 2,
+   "label": "vase",
+   "thing": true,
+   "score": 0.963001,
+   "area_px": 170000
+  },
+  {
+   "id": 3,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.998293,
+   "area_px": 252387
+  },
+  {
+   "id": 4,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.826399,
+   "area_px": 13668
+  }
+ ]
+}

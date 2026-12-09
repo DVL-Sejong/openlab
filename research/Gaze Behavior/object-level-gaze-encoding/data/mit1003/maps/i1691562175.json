@@ -1,0 +1,134 @@
+{
+ "stimulus": "i1691562175",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 136369
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.870666,
+   "area_px": 410
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.740204,
+   "area_px": 277
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.841465,
+   "area_px": 175
+  },
+  {
+   "id": 4,
+   "label": "water-other",
+   "thing": false,
+   "score": 0.953051,
+   "area_px": 78890
+  },
+  {
+   "id": 5,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.96675,
+   "area_px": 15284
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.957916,
+   "area_px": 528
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.718233,
+   "area_px": 6972
+  },
+  {
+   "id": 8,
+   "label": "wall-brick",
+   "thing": false,
+   "score": 0.986175,
+   "area_px": 53529
+  },
+  {
+   "id": 9,
+   "label": "person",
+   "thing": true,
+   "score": 0.939471,
+   "area_px": 690
+  },
+  {
+   "id": 10,
+   "label": "dirt-merged",
+   "thing": false,
+   "score": 0.985523,
+   "area_px": 381671
+  },
+  {
+   "id": 11,
+   "label": "person",
+   "thing": true,
+   "score": 0.85434,
+   "area_px": 513
+  },
+  {
+   "id": 12,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.951192,
+   "area_px": 18767
+  },
+  {
+   "id": 13,
+   "label": "person",
+   "thing": true,
+   "score": 0.795865,
+   "area_px": 248
+  },
+  {
+   "id": 14,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.990125,
+   "area_px": 79009
+  },
+  {
+   "id": 15,
+   "label": "person",
+   "thing": true,
+   "score": 0.722338,
+   "area_px": 299
+  },
+  {
+   "id": 16,
+   "label": "person",
+   "thing": true,
+   "score": 0.955162,
+   "area_px": 351
+  },
+  {
+   "id": 17,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.99276,
+   "area_px": 12450
+  }
+ ]
+}

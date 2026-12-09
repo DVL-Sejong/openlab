@@ -1,0 +1,71 @@
+{
+ "stimulus": "i2175491001",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 5194
+  },
+  {
+   "id": 1,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.927282,
+   "area_px": 8628
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.999913,
+   "area_px": 30232
+  },
+  {
+   "id": 3,
+   "label": "bridge",
+   "thing": false,
+   "score": 0.865853,
+   "area_px": 128509
+  },
+  {
+   "id": 4,
+   "label": "car",
+   "thing": true,
+   "score": 0.938899,
+   "area_px": 605
+  },
+  {
+   "id": 5,
+   "label": "rock-merged",
+   "thing": false,
+   "score": 0.958229,
+   "area_px": 30125
+  },
+  {
+   "id": 6,
+   "label": "car",
+   "thing": true,
+   "score": 0.777289,
+   "area_px": 277
+  },
+  {
+   "id": 7,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.953041,
+   "area_px": 209719
+  },
+  {
+   "id": 8,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.995173,
+   "area_px": 373143
+  }
+ ]
+}

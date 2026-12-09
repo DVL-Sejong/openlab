@@ -1,0 +1,43 @@
+{
+ "stimulus": "i2196095208",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 35751
+  },
+  {
+   "id": 1,
+   "label": "car",
+   "thing": true,
+   "score": 0.769027,
+   "area_px": 566708
+  },
+  {
+   "id": 2,
+   "label": "road",
+   "thing": false,
+   "score": 0.980286,
+   "area_px": 60015
+  },
+  {
+   "id": 3,
+   "label": "car",
+   "thing": true,
+   "score": 0.999538,
+   "area_px": 94319
+  },
+  {
+   "id": 4,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.926619,
+   "area_px": 29639
+  }
+ ]
+}

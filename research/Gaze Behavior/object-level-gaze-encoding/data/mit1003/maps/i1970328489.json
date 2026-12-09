@@ -1,0 +1,57 @@
+{
+ "stimulus": "i1970328489",
+ "height": 576,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 6560
+  },
+  {
+   "id": 1,
+   "label": "boat",
+   "thing": true,
+   "score": 0.984082,
+   "area_px": 188730
+  },
+  {
+   "id": 2,
+   "label": "sea",
+   "thing": false,
+   "score": 0.997719,
+   "area_px": 91214
+  },
+  {
+   "id": 3,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.795037,
+   "area_px": 1439
+  },
+  {
+   "id": 4,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999406,
+   "area_px": 253396
+  },
+  {
+   "id": 5,
+   "label": "bench",
+   "thing": true,
+   "score": 0.596322,
+   "area_px": 6641
+  },
+  {
+   "id": 6,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.996426,
+   "area_px": 41844
+  }
+ ]
+}

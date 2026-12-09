@@ -1,0 +1,120 @@
+{
+ "stimulus": "i1116123355",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 109416
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.884354,
+   "area_px": 284
+  },
+  {
+   "id": 2,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.832251,
+   "area_px": 2016
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.972598,
+   "area_px": 877
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.999852,
+   "area_px": 337232
+  },
+  {
+   "id": 5,
+   "label": "ceiling-merged",
+   "thing": false,
+   "score": 0.991738,
+   "area_px": 76826
+  },
+  {
+   "id": 6,
+   "label": "floor-other-merged",
+   "thing": false,
+   "score": 0.695531,
+   "area_px": 93825
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.946033,
+   "area_px": 2111
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.999696,
+   "area_px": 67359
+  },
+  {
+   "id": 9,
+   "label": "tv",
+   "thing": true,
+   "score": 0.871973,
+   "area_px": 49430
+  },
+  {
+   "id": 10,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.801653,
+   "area_px": 2090
+  },
+  {
+   "id": 11,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.991605,
+   "area_px": 35014
+  },
+  {
+   "id": 12,
+   "label": "person",
+   "thing": true,
+   "score": 0.97796,
+   "area_px": 413
+  },
+  {
+   "id": 13,
+   "label": "tv",
+   "thing": true,
+   "score": 0.99214,
+   "area_px": 2446
+  },
+  {
+   "id": 14,
+   "label": "tv",
+   "thing": true,
+   "score": 0.98996,
+   "area_px": 6275
+  },
+  {
+   "id": 15,
+   "label": "tv",
+   "thing": true,
+   "score": 0.947854,
+   "area_px": 818
+  }
+ ]
+}

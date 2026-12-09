@@ -1,0 +1,99 @@
+{
+ "stimulus": "i1158217360",
+ "height": 1024,
+ "width": 768,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 491761
+  },
+  {
+   "id": 1,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.996973,
+   "area_px": 2784
+  },
+  {
+   "id": 2,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.689145,
+   "area_px": 4142
+  },
+  {
+   "id": 3,
+   "label": "wall-brick",
+   "thing": false,
+   "score": 0.988286,
+   "area_px": 15611
+  },
+  {
+   "id": 4,
+   "label": "ceiling-merged",
+   "thing": false,
+   "score": 0.91567,
+   "area_px": 45628
+  },
+  {
+   "id": 5,
+   "label": "floor-other-merged",
+   "thing": false,
+   "score": 0.967976,
+   "area_px": 109359
+  },
+  {
+   "id": 6,
+   "label": "door-stuff",
+   "thing": false,
+   "score": 0.95771,
+   "area_px": 31082
+  },
+  {
+   "id": 7,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.997562,
+   "area_px": 8124
+  },
+  {
+   "id": 8,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.998522,
+   "area_px": 31185
+  },
+  {
+   "id": 9,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.997227,
+   "area_px": 12691
+  },
+  {
+   "id": 10,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.964122,
+   "area_px": 581
+  },
+  {
+   "id": 11,
+   "label": "roof",
+   "thing": false,
+   "score": 0.868516,
+   "area_px": 29527
+  },
+  {
+   "id": 12,
+   "label": "rug-merged",
+   "thing": false,
+   "score": 0.976528,
+   "area_px": 3957
+  }
+ ]
+}

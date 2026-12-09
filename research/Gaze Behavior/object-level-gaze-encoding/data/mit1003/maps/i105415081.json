@@ -1,0 +1,225 @@
+{
+ "stimulus": "i105415081",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 52847
+  },
+  {
+   "id": 1,
+   "label": "chair",
+   "thing": true,
+   "score": 0.984167,
+   "area_px": 16042
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.705893,
+   "area_px": 8545
+  },
+  {
+   "id": 3,
+   "label": "chair",
+   "thing": true,
+   "score": 0.964293,
+   "area_px": 53653
+  },
+  {
+   "id": 4,
+   "label": "couch",
+   "thing": true,
+   "score": 0.986547,
+   "area_px": 41068
+  },
+  {
+   "id": 5,
+   "label": "chair",
+   "thing": true,
+   "score": 0.643571,
+   "area_px": 686
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.999893,
+   "area_px": 196449
+  },
+  {
+   "id": 7,
+   "label": "chair",
+   "thing": true,
+   "score": 0.977626,
+   "area_px": 13377
+  },
+  {
+   "id": 8,
+   "label": "chair",
+   "thing": true,
+   "score": 0.955603,
+   "area_px": 1470
+  },
+  {
+   "id": 9,
+   "label": "chair",
+   "thing": true,
+   "score": 0.756906,
+   "area_px": 511
+  },
+  {
+   "id": 10,
+   "label": "person",
+   "thing": true,
+   "score": 0.999727,
+   "area_px": 180808
+  },
+  {
+   "id": 11,
+   "label": "cup",
+   "thing": true,
+   "score": 0.937951,
+   "area_px": 1863
+  },
+  {
+   "id": 12,
+   "label": "couch",
+   "thing": true,
+   "score": 0.88267,
+   "area_px": 6865
+  },
+  {
+   "id": 13,
+   "label": "chair",
+   "thing": true,
+   "score": 0.96613,
+   "area_px": 8770
+  },
+  {
+   "id": 14,
+   "label": "chair",
+   "thing": true,
+   "score": 0.876921,
+   "area_px": 688
+  },
+  {
+   "id": 15,
+   "label": "rug-merged",
+   "thing": false,
+   "score": 0.99369,
+   "area_px": 59511
+  },
+  {
+   "id": 16,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.989016,
+   "area_px": 21037
+  },
+  {
+   "id": 17,
+   "label": "chair",
+   "thing": true,
+   "score": 0.90761,
+   "area_px": 4287
+  },
+  {
+   "id": 18,
+   "label": "chair",
+   "thing": true,
+   "score": 0.577295,
+   "area_px": 6176
+  },
+  {
+   "id": 19,
+   "label": "chair",
+   "thing": true,
+   "score": 0.574285,
+   "area_px": 626
+  },
+  {
+   "id": 20,
+   "label": "chair",
+   "thing": true,
+   "score": 0.694686,
+   "area_px": 846
+  },
+  {
+   "id": 21,
+   "label": "chair",
+   "thing": true,
+   "score": 0.797727,
+   "area_px": 6164
+  },
+  {
+   "id": 22,
+   "label": "chair",
+   "thing": true,
+   "score": 0.976009,
+   "area_px": 8422
+  },
+  {
+   "id": 23,
+   "label": "chair",
+   "thing": true,
+   "score": 0.753948,
+   "area_px": 976
+  },
+  {
+   "id": 24,
+   "label": "chair",
+   "thing": true,
+   "score": 0.813387,
+   "area_px": 179
+  },
+  {
+   "id": 25,
+   "label": "chair",
+   "thing": true,
+   "score": 0.820408,
+   "area_px": 971
+  },
+  {
+   "id": 26,
+   "label": "window-other",
+   "thing": false,
+   "score": 0.98054,
+   "area_px": 5396
+  },
+  {
+   "id": 27,
+   "label": "chair",
+   "thing": true,
+   "score": 0.985294,
+   "area_px": 27948
+  },
+  {
+   "id": 28,
+   "label": "paper-merged",
+   "thing": false,
+   "score": 0.916525,
+   "area_px": 33977
+  },
+  {
+   "id": 29,
+   "label": "couch",
+   "thing": true,
+   "score": 0.938261,
+   "area_px": 14567
+  },
+  {
+   "id": 30,
+   "label": "book",
+   "thing": true,
+   "score": 0.915725,
+   "area_px": 11707
+  }
+ ]
+}

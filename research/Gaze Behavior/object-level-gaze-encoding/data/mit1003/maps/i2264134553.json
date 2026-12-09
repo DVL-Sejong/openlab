@@ -1,0 +1,113 @@
+{
+ "stimulus": "i2264134553",
+ "height": 680,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 94628
+  },
+  {
+   "id": 1,
+   "label": "cup",
+   "thing": true,
+   "score": 0.924577,
+   "area_px": 1062
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.883296,
+   "area_px": 3348
+  },
+  {
+   "id": 3,
+   "label": "cup",
+   "thing": true,
+   "score": 0.921179,
+   "area_px": 849
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.999886,
+   "area_px": 159972
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.998417,
+   "area_px": 53138
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.995421,
+   "area_px": 35875
+  },
+  {
+   "id": 7,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.566815,
+   "area_px": 8949
+  },
+  {
+   "id": 8,
+   "label": "cup",
+   "thing": true,
+   "score": 0.800234,
+   "area_px": 2344
+  },
+  {
+   "id": 9,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.995869,
+   "area_px": 183189
+  },
+  {
+   "id": 10,
+   "label": "cell phone",
+   "thing": true,
+   "score": 0.97159,
+   "area_px": 1963
+  },
+  {
+   "id": 11,
+   "label": "shelf",
+   "thing": false,
+   "score": 0.892371,
+   "area_px": 8158
+  },
+  {
+   "id": 12,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.908672,
+   "area_px": 990
+  },
+  {
+   "id": 13,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.996422,
+   "area_px": 16724
+  },
+  {
+   "id": 14,
+   "label": "paper-merged",
+   "thing": false,
+   "score": 0.818305,
+   "area_px": 125131
+  }
+ ]
+}

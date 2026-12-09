@@ -1,0 +1,190 @@
+{
+ "stimulus": "istatic_boston_street_april_p1010184",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 12535
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.982944,
+   "area_px": 568
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.988963,
+   "area_px": 895
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.92994,
+   "area_px": 262
+  },
+  {
+   "id": 4,
+   "label": "car",
+   "thing": true,
+   "score": 0.99934,
+   "area_px": 19331
+  },
+  {
+   "id": 5,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.983332,
+   "area_px": 403668
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.988443,
+   "area_px": 858
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.999487,
+   "area_px": 1463
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.998839,
+   "area_px": 1481
+  },
+  {
+   "id": 9,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.896062,
+   "area_px": 167
+  },
+  {
+   "id": 10,
+   "label": "person",
+   "thing": true,
+   "score": 0.998674,
+   "area_px": 1334
+  },
+  {
+   "id": 11,
+   "label": "person",
+   "thing": true,
+   "score": 0.996721,
+   "area_px": 1542
+  },
+  {
+   "id": 12,
+   "label": "road",
+   "thing": false,
+   "score": 0.99597,
+   "area_px": 246942
+  },
+  {
+   "id": 13,
+   "label": "person",
+   "thing": true,
+   "score": 0.998316,
+   "area_px": 1967
+  },
+  {
+   "id": 14,
+   "label": "car",
+   "thing": true,
+   "score": 0.978214,
+   "area_px": 26205
+  },
+  {
+   "id": 15,
+   "label": "person",
+   "thing": true,
+   "score": 0.914446,
+   "area_px": 55
+  },
+  {
+   "id": 16,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.986461,
+   "area_px": 12103
+  },
+  {
+   "id": 17,
+   "label": "backpack",
+   "thing": true,
+   "score": 0.520423,
+   "area_px": 107
+  },
+  {
+   "id": 18,
+   "label": "person",
+   "thing": true,
+   "score": 0.991506,
+   "area_px": 1574
+  },
+  {
+   "id": 19,
+   "label": "person",
+   "thing": true,
+   "score": 0.994886,
+   "area_px": 1622
+  },
+  {
+   "id": 20,
+   "label": "backpack",
+   "thing": true,
+   "score": 0.983394,
+   "area_px": 371
+  },
+  {
+   "id": 21,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.988674,
+   "area_px": 3413
+  },
+  {
+   "id": 22,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.991626,
+   "area_px": 2191
+  },
+  {
+   "id": 23,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.976226,
+   "area_px": 210
+  },
+  {
+   "id": 24,
+   "label": "window-other",
+   "thing": false,
+   "score": 0.964643,
+   "area_px": 43298
+  },
+  {
+   "id": 25,
+   "label": "light",
+   "thing": false,
+   "score": 0.923765,
+   "area_px": 2270
+  }
+ ]
+}

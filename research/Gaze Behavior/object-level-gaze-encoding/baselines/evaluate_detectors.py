@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Score the fixation events written by run_detector.py against the reference transition sequence.
+"""Score the fixation events written by run_detector.py against the reference sequence.
 
     python3 baselines/evaluate_detectors.py visual_search
     python3 baselines/evaluate_detectors.py visual_search --detectors remodnav uneye

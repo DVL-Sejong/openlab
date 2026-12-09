@@ -1,0 +1,43 @@
+{
+ "stimulus": "i1131209719",
+ "height": 634,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 109114
+  },
+  {
+   "id": 1,
+   "label": "house",
+   "thing": false,
+   "score": 0.963577,
+   "area_px": 75934
+  },
+  {
+   "id": 2,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.875294,
+   "area_px": 4820
+  },
+  {
+   "id": 3,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.927852,
+   "area_px": 456126
+  },
+  {
+   "id": 4,
+   "label": "light",
+   "thing": false,
+   "score": 0.951471,
+   "area_px": 3222
+  }
+ ]
+}

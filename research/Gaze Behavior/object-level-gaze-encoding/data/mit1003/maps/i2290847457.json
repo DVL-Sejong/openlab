@@ -1,0 +1,141 @@
+{
+ "stimulus": "i2290847457",
+ "height": 681,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 23497
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.999136,
+   "area_px": 13700
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.992251,
+   "area_px": 6306
+  },
+  {
+   "id": 3,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.547412,
+   "area_px": 8076
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.866903,
+   "area_px": 965
+  },
+  {
+   "id": 5,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.894648,
+   "area_px": 6724
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.99959,
+   "area_px": 11608
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.998801,
+   "area_px": 20292
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.999491,
+   "area_px": 37893
+  },
+  {
+   "id": 9,
+   "label": "person",
+   "thing": true,
+   "score": 0.998423,
+   "area_px": 29387
+  },
+  {
+   "id": 10,
+   "label": "person",
+   "thing": true,
+   "score": 0.999542,
+   "area_px": 15350
+  },
+  {
+   "id": 11,
+   "label": "backpack",
+   "thing": true,
+   "score": 0.999181,
+   "area_px": 3132
+  },
+  {
+   "id": 12,
+   "label": "backpack",
+   "thing": true,
+   "score": 0.926764,
+   "area_px": 507
+  },
+  {
+   "id": 13,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.968279,
+   "area_px": 221043
+  },
+  {
+   "id": 14,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.971604,
+   "area_px": 2135
+  },
+  {
+   "id": 15,
+   "label": "tie",
+   "thing": true,
+   "score": 0.969608,
+   "area_px": 427
+  },
+  {
+   "id": 16,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.988646,
+   "area_px": 38769
+  },
+  {
+   "id": 17,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999431,
+   "area_px": 32972
+  },
+  {
+   "id": 18,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.998815,
+   "area_px": 224561
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "stimulus": "i163744793",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 10713
+  },
+  {
+   "id": 1,
+   "label": "chair",
+   "thing": true,
+   "score": 0.98502,
+   "area_px": 33626
+  },
+  {
+   "id": 2,
+   "label": "chair",
+   "thing": true,
+   "score": 0.701709,
+   "area_px": 185215
+  },
+  {
+   "id": 3,
+   "label": "bird",
+   "thing": true,
+   "score": 0.999843,
+   "area_px": 12832
+  },
+  {
+   "id": 4,
+   "label": "rug-merged",
+   "thing": false,
+   "score": 0.992944,
+   "area_px": 398938
+  },
+  {
+   "id": 5,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.894087,
+   "area_px": 87353
+  },
+  {
+   "id": 6,
+   "label": "cabinet-merged",
+   "thing": false,
+   "score": 0.708546,
+   "area_px": 8457
+  },
+  {
+   "id": 7,
+   "label": "dog",
+   "thing": true,
+   "score": 0.723073,
+   "area_px": 9576
+  },
+  {
+   "id": 8,
+   "label": "paper-merged",
+   "thing": false,
+   "score": 0.919483,
+   "area_px": 39722
+  }
+ ]
+}

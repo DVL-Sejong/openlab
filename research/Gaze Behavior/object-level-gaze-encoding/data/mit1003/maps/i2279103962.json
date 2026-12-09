@@ -1,0 +1,36 @@
+{
+ "stimulus": "i2279103962",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 747107
+  },
+  {
+   "id": 1,
+   "label": "book",
+   "thing": true,
+   "score": 0.77884,
+   "area_px": 10764
+  },
+  {
+   "id": 2,
+   "label": "blanket",
+   "thing": false,
+   "score": 0.68254,
+   "area_px": 3974
+  },
+  {
+   "id": 3,
+   "label": "paper-merged",
+   "thing": false,
+   "score": 0.971394,
+   "area_px": 24587
+  }
+ ]
+}

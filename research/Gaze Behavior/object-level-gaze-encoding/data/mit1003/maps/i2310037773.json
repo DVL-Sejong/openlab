@@ -1,0 +1,36 @@
+{
+ "stimulus": "i2310037773",
+ "height": 1024,
+ "width": 680,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 558006
+  },
+  {
+   "id": 1,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.952005,
+   "area_px": 44056
+  },
+  {
+   "id": 2,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.980015,
+   "area_px": 19942
+  },
+  {
+   "id": 3,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.998745,
+   "area_px": 74316
+  }
+ ]
+}

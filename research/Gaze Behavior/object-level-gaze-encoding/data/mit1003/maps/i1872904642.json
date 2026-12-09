@@ -1,0 +1,141 @@
+{
+ "stimulus": "i1872904642",
+ "height": 681,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 56639
+  },
+  {
+   "id": 1,
+   "label": "sink",
+   "thing": true,
+   "score": 0.909385,
+   "area_px": 960
+  },
+  {
+   "id": 2,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.608673,
+   "area_px": 278
+  },
+  {
+   "id": 3,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.981215,
+   "area_px": 498
+  },
+  {
+   "id": 4,
+   "label": "wall-tile",
+   "thing": false,
+   "score": 0.879979,
+   "area_px": 40517
+  },
+  {
+   "id": 5,
+   "label": "ceiling-merged",
+   "thing": false,
+   "score": 0.996057,
+   "area_px": 107872
+  },
+  {
+   "id": 6,
+   "label": "floor-other-merged",
+   "thing": false,
+   "score": 0.988451,
+   "area_px": 119435
+  },
+  {
+   "id": 7,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.717215,
+   "area_px": 227
+  },
+  {
+   "id": 8,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.5324,
+   "area_px": 264
+  },
+  {
+   "id": 9,
+   "label": "counter",
+   "thing": false,
+   "score": 0.966198,
+   "area_px": 11847
+  },
+  {
+   "id": 10,
+   "label": "refrigerator",
+   "thing": true,
+   "score": 0.929696,
+   "area_px": 23521
+  },
+  {
+   "id": 11,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.986875,
+   "area_px": 434
+  },
+  {
+   "id": 12,
+   "label": "sink",
+   "thing": true,
+   "score": 0.927816,
+   "area_px": 851
+  },
+  {
+   "id": 13,
+   "label": "wall-wood",
+   "thing": false,
+   "score": 0.992529,
+   "area_px": 229933
+  },
+  {
+   "id": 14,
+   "label": "mirror-stuff",
+   "thing": false,
+   "score": 0.875762,
+   "area_px": 40360
+  },
+  {
+   "id": 15,
+   "label": "cabinet-merged",
+   "thing": false,
+   "score": 0.992071,
+   "area_px": 61640
+  },
+  {
+   "id": 16,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.99122,
+   "area_px": 398
+  },
+  {
+   "id": 17,
+   "label": "cup",
+   "thing": true,
+   "score": 0.957507,
+   "area_px": 350
+  },
+  {
+   "id": 18,
+   "label": "paper-merged",
+   "thing": false,
+   "score": 0.660502,
+   "area_px": 1320
+  }
+ ]
+}

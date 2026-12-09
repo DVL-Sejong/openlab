@@ -1,0 +1,50 @@
+{
+ "stimulus": "i2243369152",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 14254
+  },
+  {
+   "id": 1,
+   "label": "airplane",
+   "thing": true,
+   "score": 0.968821,
+   "area_px": 3482
+  },
+  {
+   "id": 2,
+   "label": "ceiling-merged",
+   "thing": false,
+   "score": 0.99084,
+   "area_px": 383066
+  },
+  {
+   "id": 3,
+   "label": "airplane",
+   "thing": true,
+   "score": 0.999182,
+   "area_px": 231964
+  },
+  {
+   "id": 4,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.994785,
+   "area_px": 152241
+  },
+  {
+   "id": 5,
+   "label": "tv",
+   "thing": true,
+   "score": 0.869576,
+   "area_px": 1425
+  }
+ ]
+}

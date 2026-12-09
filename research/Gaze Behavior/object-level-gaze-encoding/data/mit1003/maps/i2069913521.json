@@ -1,0 +1,127 @@
+{
+ "stimulus": "i2069913521",
+ "height": 1024,
+ "width": 768,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 68388
+  },
+  {
+   "id": 1,
+   "label": "cup",
+   "thing": true,
+   "score": 0.849642,
+   "area_px": 311
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.999926,
+   "area_px": 157233
+  },
+  {
+   "id": 3,
+   "label": "couch",
+   "thing": true,
+   "score": 0.955408,
+   "area_px": 17377
+  },
+  {
+   "id": 4,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.973997,
+   "area_px": 34929
+  },
+  {
+   "id": 5,
+   "label": "ceiling-merged",
+   "thing": false,
+   "score": 0.995412,
+   "area_px": 117205
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.999387,
+   "area_px": 240270
+  },
+  {
+   "id": 7,
+   "label": "remote",
+   "thing": true,
+   "score": 0.997986,
+   "area_px": 1376
+  },
+  {
+   "id": 8,
+   "label": "remote",
+   "thing": true,
+   "score": 0.949315,
+   "area_px": 694
+  },
+  {
+   "id": 9,
+   "label": "rug-merged",
+   "thing": false,
+   "score": 0.989331,
+   "area_px": 27681
+  },
+  {
+   "id": 10,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.993693,
+   "area_px": 81210
+  },
+  {
+   "id": 11,
+   "label": "wall-wood",
+   "thing": false,
+   "score": 0.831813,
+   "area_px": 9609
+  },
+  {
+   "id": 12,
+   "label": "cabinet-merged",
+   "thing": false,
+   "score": 0.99266,
+   "area_px": 20944
+  },
+  {
+   "id": 13,
+   "label": "wine glass",
+   "thing": true,
+   "score": 0.988162,
+   "area_px": 1421
+  },
+  {
+   "id": 14,
+   "label": "remote",
+   "thing": true,
+   "score": 0.999007,
+   "area_px": 1666
+  },
+  {
+   "id": 15,
+   "label": "light",
+   "thing": false,
+   "score": 0.967137,
+   "area_px": 2368
+  },
+  {
+   "id": 16,
+   "label": "paper-merged",
+   "thing": false,
+   "score": 0.906357,
+   "area_px": 3750
+  }
+ ]
+}

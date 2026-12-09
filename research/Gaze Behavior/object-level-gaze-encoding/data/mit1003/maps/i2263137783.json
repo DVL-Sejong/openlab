@@ -1,0 +1,155 @@
+{
+ "stimulus": "i2263137783",
+ "height": 683,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 229009
+  },
+  {
+   "id": 1,
+   "label": "bowl",
+   "thing": true,
+   "score": 0.949813,
+   "area_px": 8992
+  },
+  {
+   "id": 2,
+   "label": "bowl",
+   "thing": true,
+   "score": 0.916569,
+   "area_px": 4157
+  },
+  {
+   "id": 3,
+   "label": "fruit",
+   "thing": false,
+   "score": 0.777987,
+   "area_px": 25083
+  },
+  {
+   "id": 4,
+   "label": "bowl",
+   "thing": true,
+   "score": 0.992793,
+   "area_px": 27126
+  },
+  {
+   "id": 5,
+   "label": "bowl",
+   "thing": true,
+   "score": 0.988485,
+   "area_px": 43167
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.999877,
+   "area_px": 75497
+  },
+  {
+   "id": 7,
+   "label": "bowl",
+   "thing": true,
+   "score": 0.689862,
+   "area_px": 6715
+  },
+  {
+   "id": 8,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.926653,
+   "area_px": 8910
+  },
+  {
+   "id": 9,
+   "label": "carrot",
+   "thing": true,
+   "score": 0.99068,
+   "area_px": 101674
+  },
+  {
+   "id": 10,
+   "label": "spoon",
+   "thing": true,
+   "score": 0.950771,
+   "area_px": 2599
+  },
+  {
+   "id": 11,
+   "label": "wall-wood",
+   "thing": false,
+   "score": 0.868875,
+   "area_px": 24150
+  },
+  {
+   "id": 12,
+   "label": "carrot",
+   "thing": true,
+   "score": 0.945834,
+   "area_px": 862
+  },
+  {
+   "id": 13,
+   "label": "carrot",
+   "thing": true,
+   "score": 0.834484,
+   "area_px": 645
+  },
+  {
+   "id": 14,
+   "label": "bowl",
+   "thing": true,
+   "score": 0.99039,
+   "area_px": 10069
+  },
+  {
+   "id": 15,
+   "label": "apple",
+   "thing": true,
+   "score": 0.914989,
+   "area_px": 1460
+  },
+  {
+   "id": 16,
+   "label": "bowl",
+   "thing": true,
+   "score": 0.965852,
+   "area_px": 13385
+  },
+  {
+   "id": 17,
+   "label": "food-other-merged",
+   "thing": false,
+   "score": 0.815712,
+   "area_px": 81835
+  },
+  {
+   "id": 18,
+   "label": "carrot",
+   "thing": true,
+   "score": 0.952943,
+   "area_px": 7550
+  },
+  {
+   "id": 19,
+   "label": "window-other",
+   "thing": false,
+   "score": 0.945685,
+   "area_px": 24691
+  },
+  {
+   "id": 20,
+   "label": "spoon",
+   "thing": true,
+   "score": 0.732909,
+   "area_px": 1816
+  }
+ ]
+}

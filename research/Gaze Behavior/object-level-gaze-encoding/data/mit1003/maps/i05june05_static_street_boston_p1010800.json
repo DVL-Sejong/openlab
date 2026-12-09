@@ -1,0 +1,134 @@
+{
+ "stimulus": "i05june05_static_street_boston_p1010800",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 39035
+  },
+  {
+   "id": 1,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.974525,
+   "area_px": 220095
+  },
+  {
+   "id": 2,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.98887,
+   "area_px": 13425
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.993089,
+   "area_px": 381
+  },
+  {
+   "id": 4,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.937591,
+   "area_px": 312
+  },
+  {
+   "id": 5,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.993426,
+   "area_px": 1426
+  },
+  {
+   "id": 6,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.996529,
+   "area_px": 994
+  },
+  {
+   "id": 7,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.994515,
+   "area_px": 149250
+  },
+  {
+   "id": 8,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.998134,
+   "area_px": 2192
+  },
+  {
+   "id": 9,
+   "label": "stairs",
+   "thing": false,
+   "score": 0.987272,
+   "area_px": 142391
+  },
+  {
+   "id": 10,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.829796,
+   "area_px": 15621
+  },
+  {
+   "id": 11,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.994361,
+   "area_px": 2954
+  },
+  {
+   "id": 12,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.990304,
+   "area_px": 1366
+  },
+  {
+   "id": 13,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.81622,
+   "area_px": 19879
+  },
+  {
+   "id": 14,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.997555,
+   "area_px": 19364
+  },
+  {
+   "id": 15,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.9135,
+   "area_px": 813
+  },
+  {
+   "id": 16,
+   "label": "window-other",
+   "thing": false,
+   "score": 0.949104,
+   "area_px": 84459
+  },
+  {
+   "id": 17,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.999327,
+   "area_px": 72475
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "stimulus": "i1257775141",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 58736
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.971609,
+   "area_px": 3428
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.704835,
+   "area_px": 1286
+  },
+  {
+   "id": 3,
+   "label": "train",
+   "thing": true,
+   "score": 0.992115,
+   "area_px": 126246
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.984896,
+   "area_px": 4295
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.994823,
+   "area_px": 2535
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.998742,
+   "area_px": 28074
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.971044,
+   "area_px": 2402
+  },
+  {
+   "id": 8,
+   "label": "platform",
+   "thing": false,
+   "score": 0.944086,
+   "area_px": 128932
+  },
+  {
+   "id": 9,
+   "label": "ceiling-merged",
+   "thing": false,
+   "score": 0.894222,
+   "area_px": 183650
+  },
+  {
+   "id": 10,
+   "label": "person",
+   "thing": true,
+   "score": 0.970789,
+   "area_px": 3055
+  },
+  {
+   "id": 11,
+   "label": "person",
+   "thing": true,
+   "score": 0.999058,
+   "area_px": 53088
+  },
+  {
+   "id": 12,
+   "label": "person",
+   "thing": true,
+   "score": 0.997159,
+   "area_px": 8300
+  },
+  {
+   "id": 13,
+   "label": "person",
+   "thing": true,
+   "score": 0.937214,
+   "area_px": 10023
+  },
+  {
+   "id": 14,
+   "label": "person",
+   "thing": true,
+   "score": 0.915289,
+   "area_px": 2383
+  },
+  {
+   "id": 15,
+   "label": "person",
+   "thing": true,
+   "score": 0.937149,
+   "area_px": 3071
+  },
+  {
+   "id": 16,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.940154,
+   "area_px": 87638
+  },
+  {
+   "id": 17,
+   "label": "person",
+   "thing": true,
+   "score": 0.931919,
+   "area_px": 6271
+  },
+  {
+   "id": 18,
+   "label": "person",
+   "thing": true,
+   "score": 0.892017,
+   "area_px": 3646
+  },
+  {
+   "id": 19,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.952935,
+   "area_px": 31050
+  },
+  {
+   "id": 20,
+   "label": "railroad",
+   "thing": false,
+   "score": 0.930499,
+   "area_px": 38323
+  }
+ ]
+}

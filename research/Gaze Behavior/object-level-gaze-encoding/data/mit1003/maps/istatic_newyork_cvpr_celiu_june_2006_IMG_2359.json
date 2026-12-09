@@ -1,0 +1,43 @@
+{
+ "stimulus": "istatic_newyork_cvpr_celiu_june_2006_IMG_2359",
+ "height": 683,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 451851
+  },
+  {
+   "id": 1,
+   "label": "floor-wood",
+   "thing": false,
+   "score": 0.996299,
+   "area_px": 88163
+  },
+  {
+   "id": 2,
+   "label": "ceiling-merged",
+   "thing": false,
+   "score": 0.991174,
+   "area_px": 40978
+  },
+  {
+   "id": 3,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.983904,
+   "area_px": 114627
+  },
+  {
+   "id": 4,
+   "label": "light",
+   "thing": false,
+   "score": 0.957794,
+   "area_px": 3773
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "stimulus": "i2263796362",
+ "height": 1024,
+ "width": 683,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 45897
+  },
+  {
+   "id": 1,
+   "label": "snow",
+   "thing": false,
+   "score": 0.817381,
+   "area_px": 153116
+  },
+  {
+   "id": 2,
+   "label": "house",
+   "thing": false,
+   "score": 0.992008,
+   "area_px": 230976
+  },
+  {
+   "id": 3,
+   "label": "roof",
+   "thing": false,
+   "score": 0.883969,
+   "area_px": 38926
+  },
+  {
+   "id": 4,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.997611,
+   "area_px": 227983
+  },
+  {
+   "id": 5,
+   "label": "light",
+   "thing": false,
+   "score": 0.97213,
+   "area_px": 2494
+  }
+ ]
+}

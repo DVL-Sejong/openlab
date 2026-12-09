@@ -1,0 +1,176 @@
+{
+ "stimulus": "i05june05_static_street_boston_p1010885",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 15245
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.876589,
+   "area_px": 304
+  },
+  {
+   "id": 2,
+   "label": "chair",
+   "thing": true,
+   "score": 0.760464,
+   "area_px": 194
+  },
+  {
+   "id": 3,
+   "label": "boat",
+   "thing": true,
+   "score": 0.991238,
+   "area_px": 2751
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.984705,
+   "area_px": 311
+  },
+  {
+   "id": 5,
+   "label": "bridge",
+   "thing": false,
+   "score": 0.985389,
+   "area_px": 30847
+  },
+  {
+   "id": 6,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.947656,
+   "area_px": 1061
+  },
+  {
+   "id": 7,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.984388,
+   "area_px": 14278
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.985251,
+   "area_px": 411
+  },
+  {
+   "id": 9,
+   "label": "person",
+   "thing": true,
+   "score": 0.991112,
+   "area_px": 518
+  },
+  {
+   "id": 10,
+   "label": "person",
+   "thing": true,
+   "score": 0.998888,
+   "area_px": 1706
+  },
+  {
+   "id": 11,
+   "label": "person",
+   "thing": true,
+   "score": 0.971288,
+   "area_px": 463
+  },
+  {
+   "id": 12,
+   "label": "person",
+   "thing": true,
+   "score": 0.992247,
+   "area_px": 458
+  },
+  {
+   "id": 13,
+   "label": "river",
+   "thing": false,
+   "score": 0.96765,
+   "area_px": 293546
+  },
+  {
+   "id": 14,
+   "label": "person",
+   "thing": true,
+   "score": 0.99328,
+   "area_px": 1361
+  },
+  {
+   "id": 15,
+   "label": "person",
+   "thing": true,
+   "score": 0.9317,
+   "area_px": 247
+  },
+  {
+   "id": 16,
+   "label": "person",
+   "thing": true,
+   "score": 0.94407,
+   "area_px": 189
+  },
+  {
+   "id": 17,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.953014,
+   "area_px": 10447
+  },
+  {
+   "id": 18,
+   "label": "person",
+   "thing": true,
+   "score": 0.938611,
+   "area_px": 188
+  },
+  {
+   "id": 19,
+   "label": "person",
+   "thing": true,
+   "score": 0.991298,
+   "area_px": 441
+  },
+  {
+   "id": 20,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999584,
+   "area_px": 169019
+  },
+  {
+   "id": 21,
+   "label": "person",
+   "thing": true,
+   "score": 0.884187,
+   "area_px": 202
+  },
+  {
+   "id": 22,
+   "label": "person",
+   "thing": true,
+   "score": 0.98157,
+   "area_px": 610
+  },
+  {
+   "id": 23,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.999312,
+   "area_px": 241635
+  }
+ ]
+}

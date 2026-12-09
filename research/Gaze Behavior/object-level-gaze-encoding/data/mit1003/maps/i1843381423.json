@@ -1,0 +1,78 @@
+{
+ "stimulus": "i1843381423",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 327130
+  },
+  {
+   "id": 1,
+   "label": "cup",
+   "thing": true,
+   "score": 0.824809,
+   "area_px": 8246
+  },
+  {
+   "id": 2,
+   "label": "knife",
+   "thing": true,
+   "score": 0.999274,
+   "area_px": 12010
+  },
+  {
+   "id": 3,
+   "label": "fork",
+   "thing": true,
+   "score": 0.995975,
+   "area_px": 2535
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.977143,
+   "area_px": 83186
+  },
+  {
+   "id": 5,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.900816,
+   "area_px": 250401
+  },
+  {
+   "id": 6,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.999405,
+   "area_px": 90418
+  },
+  {
+   "id": 7,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.928222,
+   "area_px": 5077
+  },
+  {
+   "id": 8,
+   "label": "bowl",
+   "thing": true,
+   "score": 0.851132,
+   "area_px": 1746
+  },
+  {
+   "id": 9,
+   "label": "broccoli",
+   "thing": true,
+   "score": 0.986533,
+   "area_px": 5683
+  }
+ ]
+}

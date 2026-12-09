@@ -1,0 +1,78 @@
+{
+ "stimulus": "i2305300253",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 33323
+  },
+  {
+   "id": 1,
+   "label": "sports ball",
+   "thing": true,
+   "score": 0.987689,
+   "area_px": 311
+  },
+  {
+   "id": 2,
+   "label": "sports ball",
+   "thing": true,
+   "score": 0.995573,
+   "area_px": 516
+  },
+  {
+   "id": 3,
+   "label": "sports ball",
+   "thing": true,
+   "score": 0.997021,
+   "area_px": 1020
+  },
+  {
+   "id": 4,
+   "label": "sports ball",
+   "thing": true,
+   "score": 0.996585,
+   "area_px": 1028
+  },
+  {
+   "id": 5,
+   "label": "sports ball",
+   "thing": true,
+   "score": 0.991001,
+   "area_px": 184
+  },
+  {
+   "id": 6,
+   "label": "sports ball",
+   "thing": true,
+   "score": 0.998164,
+   "area_px": 221
+  },
+  {
+   "id": 7,
+   "label": "rock-merged",
+   "thing": false,
+   "score": 0.956562,
+   "area_px": 748975
+  },
+  {
+   "id": 8,
+   "label": "sports ball",
+   "thing": true,
+   "score": 0.990448,
+   "area_px": 296
+  },
+  {
+   "id": 9,
+   "label": "sports ball",
+   "thing": true,
+   "score": 0.997545,
+   "area_px": 558
+  }
+ ]
+}

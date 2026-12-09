@@ -1,0 +1,162 @@
+{
+ "stimulus": "i1426598345",
+ "height": 1024,
+ "width": 768,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 69587
+  },
+  {
+   "id": 1,
+   "label": "car",
+   "thing": true,
+   "score": 0.99597,
+   "area_px": 1741
+  },
+  {
+   "id": 2,
+   "label": "car",
+   "thing": true,
+   "score": 0.999101,
+   "area_px": 18467
+  },
+  {
+   "id": 3,
+   "label": "car",
+   "thing": true,
+   "score": 0.977934,
+   "area_px": 387
+  },
+  {
+   "id": 4,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.839545,
+   "area_px": 169
+  },
+  {
+   "id": 5,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.972782,
+   "area_px": 188726
+  },
+  {
+   "id": 6,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.997473,
+   "area_px": 15504
+  },
+  {
+   "id": 7,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.902846,
+   "area_px": 2379
+  },
+  {
+   "id": 8,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.815497,
+   "area_px": 125554
+  },
+  {
+   "id": 9,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.956169,
+   "area_px": 3173
+  },
+  {
+   "id": 10,
+   "label": "road",
+   "thing": false,
+   "score": 0.991438,
+   "area_px": 96043
+  },
+  {
+   "id": 11,
+   "label": "car",
+   "thing": true,
+   "score": 0.87727,
+   "area_px": 13140
+  },
+  {
+   "id": 12,
+   "label": "car",
+   "thing": true,
+   "score": 0.826444,
+   "area_px": 279
+  },
+  {
+   "id": 13,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.986367,
+   "area_px": 62143
+  },
+  {
+   "id": 14,
+   "label": "clock",
+   "thing": true,
+   "score": 0.948805,
+   "area_px": 227
+  },
+  {
+   "id": 15,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.903768,
+   "area_px": 332
+  },
+  {
+   "id": 16,
+   "label": "car",
+   "thing": true,
+   "score": 0.981382,
+   "area_px": 469
+  },
+  {
+   "id": 17,
+   "label": "car",
+   "thing": true,
+   "score": 0.984105,
+   "area_px": 716
+  },
+  {
+   "id": 18,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999266,
+   "area_px": 177788
+  },
+  {
+   "id": 19,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.978459,
+   "area_px": 423
+  },
+  {
+   "id": 20,
+   "label": "car",
+   "thing": true,
+   "score": 0.919161,
+   "area_px": 496
+  },
+  {
+   "id": 21,
+   "label": "roof",
+   "thing": false,
+   "score": 0.874159,
+   "area_px": 8689
+  }
+ ]
+}

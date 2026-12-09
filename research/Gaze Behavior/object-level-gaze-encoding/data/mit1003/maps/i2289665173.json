@@ -1,0 +1,113 @@
+{
+ "stimulus": "i2289665173",
+ "height": 1024,
+ "width": 768,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 4917
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.761104,
+   "area_px": 101
+  },
+  {
+   "id": 2,
+   "label": "car",
+   "thing": true,
+   "score": 0.999706,
+   "area_px": 45277
+  },
+  {
+   "id": 3,
+   "label": "bridge",
+   "thing": false,
+   "score": 0.989399,
+   "area_px": 29366
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.888395,
+   "area_px": 156
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.804722,
+   "area_px": 127
+  },
+  {
+   "id": 6,
+   "label": "road",
+   "thing": false,
+   "score": 0.988286,
+   "area_px": 167244
+  },
+  {
+   "id": 7,
+   "label": "bus",
+   "thing": true,
+   "score": 0.999439,
+   "area_px": 27876
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.867773,
+   "area_px": 123
+  },
+  {
+   "id": 9,
+   "label": "truck",
+   "thing": true,
+   "score": 0.971811,
+   "area_px": 11518
+  },
+  {
+   "id": 10,
+   "label": "car",
+   "thing": true,
+   "score": 0.992612,
+   "area_px": 866
+  },
+  {
+   "id": 11,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.958462,
+   "area_px": 73013
+  },
+  {
+   "id": 12,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.99955,
+   "area_px": 421661
+  },
+  {
+   "id": 13,
+   "label": "car",
+   "thing": true,
+   "score": 0.99969,
+   "area_px": 2368
+  },
+  {
+   "id": 14,
+   "label": "mountain-merged",
+   "thing": false,
+   "score": 0.930874,
+   "area_px": 1819
+  }
+ ]
+}

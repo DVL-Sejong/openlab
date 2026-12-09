@@ -1,0 +1,57 @@
+{
+ "stimulus": "istatic_outdoor_street_city_cambridge_uk_IMG_8893",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 11049
+  },
+  {
+   "id": 1,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.930613,
+   "area_px": 648826
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.999773,
+   "area_px": 2654
+  },
+  {
+   "id": 3,
+   "label": "road",
+   "thing": false,
+   "score": 0.97123,
+   "area_px": 20396
+  },
+  {
+   "id": 4,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.993564,
+   "area_px": 39788
+  },
+  {
+   "id": 5,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.937379,
+   "area_px": 180
+  },
+  {
+   "id": 6,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.996977,
+   "area_px": 63539
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "stimulus": "i1503092014",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 179749
+  },
+  {
+   "id": 1,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.994624,
+   "area_px": 44996
+  },
+  {
+   "id": 2,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.905526,
+   "area_px": 561687
+  }
+ ]
+}

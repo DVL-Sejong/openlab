@@ -1,0 +1,197 @@
+{
+ "stimulus": "istatic_barcelona_street_city_outdoor_2005_img_0553",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 11048
+  },
+  {
+   "id": 1,
+   "label": "traffic light",
+   "thing": true,
+   "score": 0.992066,
+   "area_px": 538
+  },
+  {
+   "id": 2,
+   "label": "car",
+   "thing": true,
+   "score": 0.987757,
+   "area_px": 1922
+  },
+  {
+   "id": 3,
+   "label": "car",
+   "thing": true,
+   "score": 0.998599,
+   "area_px": 43429
+  },
+  {
+   "id": 4,
+   "label": "traffic light",
+   "thing": true,
+   "score": 0.996737,
+   "area_px": 488
+  },
+  {
+   "id": 5,
+   "label": "car",
+   "thing": true,
+   "score": 0.990588,
+   "area_px": 4031
+  },
+  {
+   "id": 6,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.991936,
+   "area_px": 203980
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.947603,
+   "area_px": 151
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.998234,
+   "area_px": 518
+  },
+  {
+   "id": 9,
+   "label": "car",
+   "thing": true,
+   "score": 0.996176,
+   "area_px": 4979
+  },
+  {
+   "id": 10,
+   "label": "traffic light",
+   "thing": true,
+   "score": 0.885009,
+   "area_px": 974
+  },
+  {
+   "id": 11,
+   "label": "person",
+   "thing": true,
+   "score": 0.997952,
+   "area_px": 811
+  },
+  {
+   "id": 12,
+   "label": "road",
+   "thing": false,
+   "score": 0.993878,
+   "area_px": 301302
+  },
+  {
+   "id": 13,
+   "label": "person",
+   "thing": true,
+   "score": 0.861857,
+   "area_px": 134
+  },
+  {
+   "id": 14,
+   "label": "car",
+   "thing": true,
+   "score": 0.999019,
+   "area_px": 6923
+  },
+  {
+   "id": 15,
+   "label": "traffic light",
+   "thing": true,
+   "score": 0.953538,
+   "area_px": 159
+  },
+  {
+   "id": 16,
+   "label": "traffic light",
+   "thing": true,
+   "score": 0.89748,
+   "area_px": 342
+  },
+  {
+   "id": 17,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.985997,
+   "area_px": 15506
+  },
+  {
+   "id": 18,
+   "label": "car",
+   "thing": true,
+   "score": 0.99789,
+   "area_px": 5674
+  },
+  {
+   "id": 19,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.959199,
+   "area_px": 5641
+  },
+  {
+   "id": 20,
+   "label": "traffic light",
+   "thing": true,
+   "score": 0.995771,
+   "area_px": 1246
+  },
+  {
+   "id": 21,
+   "label": "traffic light",
+   "thing": true,
+   "score": 0.959092,
+   "area_px": 481
+  },
+  {
+   "id": 22,
+   "label": "traffic light",
+   "thing": true,
+   "score": 0.958073,
+   "area_px": 161
+  },
+  {
+   "id": 23,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.998996,
+   "area_px": 27253
+  },
+  {
+   "id": 24,
+   "label": "traffic light",
+   "thing": true,
+   "score": 0.992903,
+   "area_px": 934
+  },
+  {
+   "id": 25,
+   "label": "traffic light",
+   "thing": true,
+   "score": 0.970221,
+   "area_px": 304
+  },
+  {
+   "id": 26,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.999382,
+   "area_px": 147503
+  }
+ ]
+}

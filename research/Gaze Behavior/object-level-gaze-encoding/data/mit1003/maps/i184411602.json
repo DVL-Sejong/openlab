@@ -1,0 +1,57 @@
+{
+ "stimulus": "i184411602",
+ "height": 1024,
+ "width": 719,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 207879
+  },
+  {
+   "id": 1,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.995491,
+   "area_px": 48258
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.999911,
+   "area_px": 144423
+  },
+  {
+   "id": 3,
+   "label": "road",
+   "thing": false,
+   "score": 0.973523,
+   "area_px": 238165
+  },
+  {
+   "id": 4,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.709851,
+   "area_px": 1575
+  },
+  {
+   "id": 5,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.978275,
+   "area_px": 3361
+  },
+  {
+   "id": 6,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.998741,
+   "area_px": 92595
+  }
+ ]
+}

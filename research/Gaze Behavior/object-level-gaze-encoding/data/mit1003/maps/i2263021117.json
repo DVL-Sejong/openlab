@@ -1,0 +1,218 @@
+{
+ "stimulus": "i2263021117",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 143413
+  },
+  {
+   "id": 1,
+   "label": "cup",
+   "thing": true,
+   "score": 0.968991,
+   "area_px": 8050
+  },
+  {
+   "id": 2,
+   "label": "cup",
+   "thing": true,
+   "score": 0.756677,
+   "area_px": 16492
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.864251,
+   "area_px": 8123
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.986778,
+   "area_px": 6468
+  },
+  {
+   "id": 5,
+   "label": "cup",
+   "thing": true,
+   "score": 0.86849,
+   "area_px": 2618
+  },
+  {
+   "id": 6,
+   "label": "cup",
+   "thing": true,
+   "score": 0.908237,
+   "area_px": 6305
+  },
+  {
+   "id": 7,
+   "label": "cup",
+   "thing": true,
+   "score": 0.77662,
+   "area_px": 16441
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.990936,
+   "area_px": 6249
+  },
+  {
+   "id": 9,
+   "label": "banner",
+   "thing": false,
+   "score": 0.843288,
+   "area_px": 26896
+  },
+  {
+   "id": 10,
+   "label": "person",
+   "thing": true,
+   "score": 0.999387,
+   "area_px": 53887
+  },
+  {
+   "id": 11,
+   "label": "person",
+   "thing": true,
+   "score": 0.996702,
+   "area_px": 13710
+  },
+  {
+   "id": 12,
+   "label": "person",
+   "thing": true,
+   "score": 0.999301,
+   "area_px": 115067
+  },
+  {
+   "id": 13,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.875324,
+   "area_px": 24810
+  },
+  {
+   "id": 14,
+   "label": "cup",
+   "thing": true,
+   "score": 0.765542,
+   "area_px": 17109
+  },
+  {
+   "id": 15,
+   "label": "ceiling-merged",
+   "thing": false,
+   "score": 0.982798,
+   "area_px": 44259
+  },
+  {
+   "id": 16,
+   "label": "person",
+   "thing": true,
+   "score": 0.999803,
+   "area_px": 122880
+  },
+  {
+   "id": 17,
+   "label": "cup",
+   "thing": true,
+   "score": 0.925532,
+   "area_px": 3061
+  },
+  {
+   "id": 18,
+   "label": "cup",
+   "thing": true,
+   "score": 0.747218,
+   "area_px": 14281
+  },
+  {
+   "id": 19,
+   "label": "cup",
+   "thing": true,
+   "score": 0.835801,
+   "area_px": 11689
+  },
+  {
+   "id": 20,
+   "label": "person",
+   "thing": true,
+   "score": 0.995267,
+   "area_px": 9270
+  },
+  {
+   "id": 21,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.987109,
+   "area_px": 50622
+  },
+  {
+   "id": 22,
+   "label": "cup",
+   "thing": true,
+   "score": 0.958719,
+   "area_px": 2413
+  },
+  {
+   "id": 23,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.980392,
+   "area_px": 17060
+  },
+  {
+   "id": 24,
+   "label": "cup",
+   "thing": true,
+   "score": 0.960138,
+   "area_px": 3053
+  },
+  {
+   "id": 25,
+   "label": "person",
+   "thing": true,
+   "score": 0.607723,
+   "area_px": 2557
+  },
+  {
+   "id": 26,
+   "label": "cup",
+   "thing": true,
+   "score": 0.915393,
+   "area_px": 19772
+  },
+  {
+   "id": 27,
+   "label": "cup",
+   "thing": true,
+   "score": 0.948455,
+   "area_px": 13784
+  },
+  {
+   "id": 28,
+   "label": "cup",
+   "thing": true,
+   "score": 0.971228,
+   "area_px": 2321
+  },
+  {
+   "id": 29,
+   "label": "light",
+   "thing": false,
+   "score": 0.986431,
+   "area_px": 3772
+  }
+ ]
+}

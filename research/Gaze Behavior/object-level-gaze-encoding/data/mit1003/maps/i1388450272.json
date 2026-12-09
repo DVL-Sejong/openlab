@@ -1,0 +1,50 @@
+{
+ "stimulus": "i1388450272",
+ "height": 767,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 369261
+  },
+  {
+   "id": 1,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.985512,
+   "area_px": 267316
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.720271,
+   "area_px": 9630
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.710548,
+   "area_px": 24995
+  },
+  {
+   "id": 4,
+   "label": "floor-other-merged",
+   "thing": false,
+   "score": 0.655136,
+   "area_px": 43386
+  },
+  {
+   "id": 5,
+   "label": "vase",
+   "thing": true,
+   "score": 0.673788,
+   "area_px": 70820
+  }
+ ]
+}

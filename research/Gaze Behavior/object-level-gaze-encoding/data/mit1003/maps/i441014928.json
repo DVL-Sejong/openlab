@@ -1,0 +1,183 @@
+{
+ "stimulus": "i441014928",
+ "height": 682,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 118827
+  },
+  {
+   "id": 1,
+   "label": "boat",
+   "thing": true,
+   "score": 0.944059,
+   "area_px": 8123
+  },
+  {
+   "id": 2,
+   "label": "boat",
+   "thing": true,
+   "score": 0.793461,
+   "area_px": 12787
+  },
+  {
+   "id": 3,
+   "label": "boat",
+   "thing": true,
+   "score": 0.772353,
+   "area_px": 6244
+  },
+  {
+   "id": 4,
+   "label": "boat",
+   "thing": true,
+   "score": 0.995102,
+   "area_px": 24111
+  },
+  {
+   "id": 5,
+   "label": "boat",
+   "thing": true,
+   "score": 0.90574,
+   "area_px": 1338
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.997115,
+   "area_px": 1531
+  },
+  {
+   "id": 7,
+   "label": "boat",
+   "thing": true,
+   "score": 0.964075,
+   "area_px": 151723
+  },
+  {
+   "id": 8,
+   "label": "floor-wood",
+   "thing": false,
+   "score": 0.761146,
+   "area_px": 4879
+  },
+  {
+   "id": 9,
+   "label": "sea",
+   "thing": false,
+   "score": 0.974277,
+   "area_px": 212598
+  },
+  {
+   "id": 10,
+   "label": "platform",
+   "thing": false,
+   "score": 0.795931,
+   "area_px": 12257
+  },
+  {
+   "id": 11,
+   "label": "boat",
+   "thing": true,
+   "score": 0.872705,
+   "area_px": 10467
+  },
+  {
+   "id": 12,
+   "label": "boat",
+   "thing": true,
+   "score": 0.966852,
+   "area_px": 5481
+  },
+  {
+   "id": 13,
+   "label": "boat",
+   "thing": true,
+   "score": 0.965064,
+   "area_px": 3912
+  },
+  {
+   "id": 14,
+   "label": "boat",
+   "thing": true,
+   "score": 0.920038,
+   "area_px": 5688
+  },
+  {
+   "id": 15,
+   "label": "boat",
+   "thing": true,
+   "score": 0.985135,
+   "area_px": 15898
+  },
+  {
+   "id": 16,
+   "label": "boat",
+   "thing": true,
+   "score": 0.975668,
+   "area_px": 4480
+  },
+  {
+   "id": 17,
+   "label": "boat",
+   "thing": true,
+   "score": 0.862671,
+   "area_px": 15220
+  },
+  {
+   "id": 18,
+   "label": "boat",
+   "thing": true,
+   "score": 0.97762,
+   "area_px": 6048
+  },
+  {
+   "id": 19,
+   "label": "boat",
+   "thing": true,
+   "score": 0.971305,
+   "area_px": 6283
+  },
+  {
+   "id": 20,
+   "label": "boat",
+   "thing": true,
+   "score": 0.902871,
+   "area_px": 17711
+  },
+  {
+   "id": 21,
+   "label": "boat",
+   "thing": true,
+   "score": 0.935279,
+   "area_px": 2254
+  },
+  {
+   "id": 22,
+   "label": "boat",
+   "thing": true,
+   "score": 0.962092,
+   "area_px": 19459
+  },
+  {
+   "id": 23,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.92093,
+   "area_px": 21386
+  },
+  {
+   "id": 24,
+   "label": "boat",
+   "thing": true,
+   "score": 0.826113,
+   "area_px": 9663
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "stimulus": "i124682633",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 14517
+  },
+  {
+   "id": 1,
+   "label": "road",
+   "thing": false,
+   "score": 0.950472,
+   "area_px": 41827
+  },
+  {
+   "id": 2,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.995967,
+   "area_px": 59905
+  },
+  {
+   "id": 3,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.990318,
+   "area_px": 399190
+  },
+  {
+   "id": 4,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.997505,
+   "area_px": 270993
+  }
+ ]
+}

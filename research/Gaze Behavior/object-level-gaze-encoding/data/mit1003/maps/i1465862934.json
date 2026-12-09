@@ -1,0 +1,85 @@
+{
+ "stimulus": "i1465862934",
+ "height": 681,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 31259
+  },
+  {
+   "id": 1,
+   "label": "floor-wood",
+   "thing": false,
+   "score": 0.912468,
+   "area_px": 108481
+  },
+  {
+   "id": 2,
+   "label": "cardboard",
+   "thing": false,
+   "score": 0.977362,
+   "area_px": 6882
+  },
+  {
+   "id": 3,
+   "label": "ceiling-merged",
+   "thing": false,
+   "score": 0.991776,
+   "area_px": 145079
+  },
+  {
+   "id": 4,
+   "label": "door-stuff",
+   "thing": false,
+   "score": 0.98852,
+   "area_px": 13159
+  },
+  {
+   "id": 5,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.994378,
+   "area_px": 276860
+  },
+  {
+   "id": 6,
+   "label": "cabinet-merged",
+   "thing": false,
+   "score": 0.884359,
+   "area_px": 15864
+  },
+  {
+   "id": 7,
+   "label": "shelf",
+   "thing": false,
+   "score": 0.627943,
+   "area_px": 27310
+  },
+  {
+   "id": 8,
+   "label": "cat",
+   "thing": true,
+   "score": 0.998112,
+   "area_px": 921
+  },
+  {
+   "id": 9,
+   "label": "window-other",
+   "thing": false,
+   "score": 0.937661,
+   "area_px": 67441
+  },
+  {
+   "id": 10,
+   "label": "light",
+   "thing": false,
+   "score": 0.96864,
+   "area_px": 4088
+  }
+ ]
+}

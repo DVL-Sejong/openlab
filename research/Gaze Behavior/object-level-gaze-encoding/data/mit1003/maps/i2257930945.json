@@ -1,0 +1,78 @@
+{
+ "stimulus": "i2257930945",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 89170
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.84346,
+   "area_px": 8486
+  },
+  {
+   "id": 2,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.941363,
+   "area_px": 25487
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.999773,
+   "area_px": 328416
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.938754,
+   "area_px": 39361
+  },
+  {
+   "id": 5,
+   "label": "rug-merged",
+   "thing": false,
+   "score": 0.811093,
+   "area_px": 209788
+  },
+  {
+   "id": 6,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.729002,
+   "area_px": 2061
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.98677,
+   "area_px": 67044
+  },
+  {
+   "id": 8,
+   "label": "dirt-merged",
+   "thing": false,
+   "score": 0.811598,
+   "area_px": 8748
+  },
+  {
+   "id": 9,
+   "label": "chair",
+   "thing": true,
+   "score": 0.975682,
+   "area_px": 7871
+  }
+ ]
+}

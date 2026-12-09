@@ -1,0 +1,64 @@
+{
+ "stimulus": "i1773927318",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 47891
+  },
+  {
+   "id": 1,
+   "label": "backpack",
+   "thing": true,
+   "score": 0.893483,
+   "area_px": 9536
+  },
+  {
+   "id": 2,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.98824,
+   "area_px": 38766
+  },
+  {
+   "id": 3,
+   "label": "floor-wood",
+   "thing": false,
+   "score": 0.823044,
+   "area_px": 17577
+  },
+  {
+   "id": 4,
+   "label": "river",
+   "thing": false,
+   "score": 0.962589,
+   "area_px": 217267
+  },
+  {
+   "id": 5,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.999672,
+   "area_px": 133391
+  },
+  {
+   "id": 6,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.947361,
+   "area_px": 90240
+  },
+  {
+   "id": 7,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999499,
+   "area_px": 231764
+  }
+ ]
+}

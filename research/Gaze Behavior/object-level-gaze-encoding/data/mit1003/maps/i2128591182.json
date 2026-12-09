@@ -1,0 +1,197 @@
+{
+ "stimulus": "i2128591182",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 88235
+  },
+  {
+   "id": 1,
+   "label": "cup",
+   "thing": true,
+   "score": 0.988097,
+   "area_px": 520
+  },
+  {
+   "id": 2,
+   "label": "cup",
+   "thing": true,
+   "score": 0.995148,
+   "area_px": 1276
+  },
+  {
+   "id": 3,
+   "label": "fork",
+   "thing": true,
+   "score": 0.992222,
+   "area_px": 164
+  },
+  {
+   "id": 4,
+   "label": "bowl",
+   "thing": true,
+   "score": 0.997369,
+   "area_px": 4138
+  },
+  {
+   "id": 5,
+   "label": "chair",
+   "thing": true,
+   "score": 0.980041,
+   "area_px": 8119
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.999887,
+   "area_px": 188796
+  },
+  {
+   "id": 7,
+   "label": "chair",
+   "thing": true,
+   "score": 0.970633,
+   "area_px": 2898
+  },
+  {
+   "id": 8,
+   "label": "bowl",
+   "thing": true,
+   "score": 0.995895,
+   "area_px": 1395
+  },
+  {
+   "id": 9,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.539408,
+   "area_px": 548
+  },
+  {
+   "id": 10,
+   "label": "ceiling-merged",
+   "thing": false,
+   "score": 0.986719,
+   "area_px": 88517
+  },
+  {
+   "id": 11,
+   "label": "cup",
+   "thing": true,
+   "score": 0.9396,
+   "area_px": 872
+  },
+  {
+   "id": 12,
+   "label": "cup",
+   "thing": true,
+   "score": 0.944885,
+   "area_px": 605
+  },
+  {
+   "id": 13,
+   "label": "person",
+   "thing": true,
+   "score": 0.999767,
+   "area_px": 84218
+  },
+  {
+   "id": 14,
+   "label": "bowl",
+   "thing": true,
+   "score": 0.997581,
+   "area_px": 1751
+  },
+  {
+   "id": 15,
+   "label": "wine glass",
+   "thing": true,
+   "score": 0.801621,
+   "area_px": 310
+  },
+  {
+   "id": 16,
+   "label": "wine glass",
+   "thing": true,
+   "score": 0.982762,
+   "area_px": 888
+  },
+  {
+   "id": 17,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.968566,
+   "area_px": 22653
+  },
+  {
+   "id": 18,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.995421,
+   "area_px": 266890
+  },
+  {
+   "id": 19,
+   "label": "wall-wood",
+   "thing": false,
+   "score": 0.806622,
+   "area_px": 12025
+  },
+  {
+   "id": 20,
+   "label": "wine glass",
+   "thing": true,
+   "score": 0.902098,
+   "area_px": 610
+  },
+  {
+   "id": 21,
+   "label": "chair",
+   "thing": true,
+   "score": 0.996505,
+   "area_px": 3112
+  },
+  {
+   "id": 22,
+   "label": "wine glass",
+   "thing": true,
+   "score": 0.830292,
+   "area_px": 623
+  },
+  {
+   "id": 23,
+   "label": "cup",
+   "thing": true,
+   "score": 0.992703,
+   "area_px": 778
+  },
+  {
+   "id": 24,
+   "label": "wine glass",
+   "thing": true,
+   "score": 0.992338,
+   "area_px": 2484
+  },
+  {
+   "id": 25,
+   "label": "light",
+   "thing": false,
+   "score": 0.947773,
+   "area_px": 642
+  },
+  {
+   "id": 26,
+   "label": "chair",
+   "thing": true,
+   "score": 0.997626,
+   "area_px": 3365
+  }
+ ]
+}

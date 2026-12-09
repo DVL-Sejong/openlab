@@ -1,0 +1,85 @@
+{
+ "stimulus": "i134585813",
+ "height": 683,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 8844
+  },
+  {
+   "id": 1,
+   "label": "spoon",
+   "thing": true,
+   "score": 0.946551,
+   "area_px": 2543
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.999381,
+   "area_px": 103670
+  },
+  {
+   "id": 3,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.949819,
+   "area_px": 505107
+  },
+  {
+   "id": 4,
+   "label": "bowl",
+   "thing": true,
+   "score": 0.976024,
+   "area_px": 13174
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.648106,
+   "area_px": 9953
+  },
+  {
+   "id": 6,
+   "label": "knife",
+   "thing": true,
+   "score": 0.999224,
+   "area_px": 4822
+  },
+  {
+   "id": 7,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.92715,
+   "area_px": 10218
+  },
+  {
+   "id": 8,
+   "label": "wine glass",
+   "thing": true,
+   "score": 0.991,
+   "area_px": 11796
+  },
+  {
+   "id": 9,
+   "label": "wine glass",
+   "thing": true,
+   "score": 0.997325,
+   "area_px": 26586
+  },
+  {
+   "id": 10,
+   "label": "fork",
+   "thing": true,
+   "score": 0.999116,
+   "area_px": 2679
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "stimulus": "i1431286095",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 2513
+  },
+  {
+   "id": 1,
+   "label": "dirt-merged",
+   "thing": false,
+   "score": 0.96561,
+   "area_px": 216833
+  },
+  {
+   "id": 2,
+   "label": "car",
+   "thing": true,
+   "score": 0.998948,
+   "area_px": 10467
+  },
+  {
+   "id": 3,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999,
+   "area_px": 280930
+  },
+  {
+   "id": 4,
+   "label": "mountain-merged",
+   "thing": false,
+   "score": 0.997923,
+   "area_px": 275689
+  }
+ ]
+}

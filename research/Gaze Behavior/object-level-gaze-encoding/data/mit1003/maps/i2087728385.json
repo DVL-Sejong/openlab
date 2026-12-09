@@ -1,0 +1,99 @@
+{
+ "stimulus": "i2087728385",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 98043
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.888777,
+   "area_px": 287
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.913262,
+   "area_px": 136
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.920337,
+   "area_px": 660
+  },
+  {
+   "id": 4,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.979457,
+   "area_px": 8019
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.971589,
+   "area_px": 366
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.946716,
+   "area_px": 707
+  },
+  {
+   "id": 7,
+   "label": "flower",
+   "thing": false,
+   "score": 0.941219,
+   "area_px": 68402
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.9683,
+   "area_px": 270
+  },
+  {
+   "id": 9,
+   "label": "person",
+   "thing": true,
+   "score": 0.92162,
+   "area_px": 357
+  },
+  {
+   "id": 10,
+   "label": "rock-merged",
+   "thing": false,
+   "score": 0.885448,
+   "area_px": 6324
+  },
+  {
+   "id": 11,
+   "label": "person",
+   "thing": true,
+   "score": 0.613335,
+   "area_px": 238
+  },
+  {
+   "id": 12,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.967507,
+   "area_px": 602623
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "stimulus": "i190198267",
+ "height": 683,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 7831
+  },
+  {
+   "id": 1,
+   "label": "boat",
+   "thing": true,
+   "score": 0.999778,
+   "area_px": 84981
+  },
+  {
+   "id": 2,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.991362,
+   "area_px": 156891
+  },
+  {
+   "id": 3,
+   "label": "boat",
+   "thing": true,
+   "score": 0.995885,
+   "area_px": 9194
+  },
+  {
+   "id": 4,
+   "label": "sea",
+   "thing": false,
+   "score": 0.993056,
+   "area_px": 347907
+  },
+  {
+   "id": 5,
+   "label": "platform",
+   "thing": false,
+   "score": 0.794049,
+   "area_px": 63454
+  },
+  {
+   "id": 6,
+   "label": "boat",
+   "thing": true,
+   "score": 0.996193,
+   "area_px": 4601
+  },
+  {
+   "id": 7,
+   "label": "boat",
+   "thing": true,
+   "score": 0.910196,
+   "area_px": 1299
+  },
+  {
+   "id": 8,
+   "label": "boat",
+   "thing": true,
+   "score": 0.997937,
+   "area_px": 23234
+  }
+ ]
+}

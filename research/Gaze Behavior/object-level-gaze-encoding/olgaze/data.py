@@ -15,6 +15,11 @@ class Recording:
     px_per_deg: float
     theta_px_per_ms: float
     radius_deg: float
+    interval_us: float | None = None
+
+    @property
+    def sample_interval_us(self) -> float:
+        return self.interval_us if self.interval_us is not None else 1_000_000.0 / self.sampling_rate_hz
 
     @property
     def theta_deg_per_s(self) -> float:
@@ -30,17 +35,21 @@ class Recording:
 
 
 RECORDINGS = {
-    'free_viewing': Recording('free_viewing', 30.0, 61.5, 1.845, 0.32),
+    'free_viewing': Recording('free_viewing', 30.0, 61.5, 1.845, 0.32, 30_000.0),
     'visual_search': Recording('visual_search', 240.0, 800.0 / 23.5, 1.480647, 0.13),
+    'mit1003': Recording('mit1003', 240.0, 36.139149420573965, 1.556404748095859, 0.12),
 }
 
 
 def observations(recording: str) -> list[dict]:
     folder = RECORDINGS[recording].folder
     if not (folder / 'observations.csv').is_file():
-        if recording != 'visual_search':
+        if recording == 'visual_search':
+            from .ehinger import prepare
+        elif recording == 'mit1003':
+            from .mit1003 import prepare
+        else:
             raise FileNotFoundError(f'{folder} holds no gaze data')
-        from .ehinger import prepare
         print(f'converting the eye data in {folder} ...', flush=True)
         prepare(folder, folder / 'maps')
     with open(folder / 'observations.csv', newline='') as f:

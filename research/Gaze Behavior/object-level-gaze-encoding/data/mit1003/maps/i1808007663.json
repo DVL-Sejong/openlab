@@ -1,0 +1,36 @@
+{
+ "stimulus": "i1808007663",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 6432
+  },
+  {
+   "id": 1,
+   "label": "river",
+   "thing": false,
+   "score": 0.965817,
+   "area_px": 331637
+  },
+  {
+   "id": 2,
+   "label": "wall-wood",
+   "thing": false,
+   "score": 0.748288,
+   "area_px": 174973
+  },
+  {
+   "id": 3,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.984374,
+   "area_px": 273390
+  }
+ ]
+}

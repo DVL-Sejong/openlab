@@ -1,0 +1,99 @@
+{
+ "stimulus": "i1031604161",
+ "height": 681,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 22062
+  },
+  {
+   "id": 1,
+   "label": "chair",
+   "thing": true,
+   "score": 0.992786,
+   "area_px": 23138
+  },
+  {
+   "id": 2,
+   "label": "pillow",
+   "thing": false,
+   "score": 0.64251,
+   "area_px": 17074
+  },
+  {
+   "id": 3,
+   "label": "chair",
+   "thing": true,
+   "score": 0.994778,
+   "area_px": 38479
+  },
+  {
+   "id": 4,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.987666,
+   "area_px": 59293
+  },
+  {
+   "id": 5,
+   "label": "floor-other-merged",
+   "thing": false,
+   "score": 0.971664,
+   "area_px": 75446
+  },
+  {
+   "id": 6,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.97148,
+   "area_px": 27430
+  },
+  {
+   "id": 7,
+   "label": "wall-wood",
+   "thing": false,
+   "score": 0.996553,
+   "area_px": 172910
+  },
+  {
+   "id": 8,
+   "label": "bench",
+   "thing": true,
+   "score": 0.656171,
+   "area_px": 66543
+  },
+  {
+   "id": 9,
+   "label": "cat",
+   "thing": true,
+   "score": 0.999827,
+   "area_px": 13330
+  },
+  {
+   "id": 10,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.975042,
+   "area_px": 110327
+  },
+  {
+   "id": 11,
+   "label": "window-other",
+   "thing": false,
+   "score": 0.957505,
+   "area_px": 16136
+  },
+  {
+   "id": 12,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.998529,
+   "area_px": 55176
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "stimulus": "i2286398519",
+ "height": 683,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 72213
+  },
+  {
+   "id": 1,
+   "label": "train",
+   "thing": true,
+   "score": 0.999716,
+   "area_px": 224234
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.994444,
+   "area_px": 1180
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.931153,
+   "area_px": 2296
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.999837,
+   "area_px": 13180
+  },
+  {
+   "id": 5,
+   "label": "platform",
+   "thing": false,
+   "score": 0.965534,
+   "area_px": 141929
+  },
+  {
+   "id": 6,
+   "label": "ceiling-merged",
+   "thing": false,
+   "score": 0.929778,
+   "area_px": 13032
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.999859,
+   "area_px": 5592
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.999735,
+   "area_px": 11042
+  },
+  {
+   "id": 9,
+   "label": "cell phone",
+   "thing": true,
+   "score": 0.992909,
+   "area_px": 71
+  },
+  {
+   "id": 10,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.916684,
+   "area_px": 21126
+  },
+  {
+   "id": 11,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.993501,
+   "area_px": 47545
+  },
+  {
+   "id": 12,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.998953,
+   "area_px": 143585
+  },
+  {
+   "id": 13,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.986952,
+   "area_px": 2367
+  }
+ ]
+}

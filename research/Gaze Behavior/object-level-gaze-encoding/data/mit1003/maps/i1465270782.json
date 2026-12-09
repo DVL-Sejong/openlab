@@ -1,0 +1,78 @@
+{
+ "stimulus": "i1465270782",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 196721
+  },
+  {
+   "id": 1,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.583229,
+   "area_px": 2953
+  },
+  {
+   "id": 2,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.821789,
+   "area_px": 63887
+  },
+  {
+   "id": 3,
+   "label": "dirt-merged",
+   "thing": false,
+   "score": 0.975551,
+   "area_px": 149784
+  },
+  {
+   "id": 4,
+   "label": "train",
+   "thing": true,
+   "score": 0.999645,
+   "area_px": 46950
+  },
+  {
+   "id": 5,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999291,
+   "area_px": 112351
+  },
+  {
+   "id": 6,
+   "label": "roof",
+   "thing": false,
+   "score": 0.962693,
+   "area_px": 19960
+  },
+  {
+   "id": 7,
+   "label": "window-other",
+   "thing": false,
+   "score": 0.905327,
+   "area_px": 5858
+  },
+  {
+   "id": 8,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.996362,
+   "area_px": 101452
+  },
+  {
+   "id": 9,
+   "label": "railroad",
+   "thing": false,
+   "score": 0.988372,
+   "area_px": 86516
+  }
+ ]
+}

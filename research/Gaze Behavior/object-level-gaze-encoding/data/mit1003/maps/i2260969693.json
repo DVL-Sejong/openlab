@@ -1,0 +1,43 @@
+{
+ "stimulus": "i2260969693",
+ "height": 838,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 232517
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.999908,
+   "area_px": 216664
+  },
+  {
+   "id": 2,
+   "label": "door-stuff",
+   "thing": false,
+   "score": 0.777287,
+   "area_px": 62323
+  },
+  {
+   "id": 3,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.966758,
+   "area_px": 300863
+  },
+  {
+   "id": 4,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.985942,
+   "area_px": 45745
+  }
+ ]
+}

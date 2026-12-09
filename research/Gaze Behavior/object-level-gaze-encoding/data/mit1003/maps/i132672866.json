@@ -1,0 +1,99 @@
+{
+ "stimulus": "i132672866",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 2222
+  },
+  {
+   "id": 1,
+   "label": "truck",
+   "thing": true,
+   "score": 0.901311,
+   "area_px": 875
+  },
+  {
+   "id": 2,
+   "label": "truck",
+   "thing": true,
+   "score": 0.987992,
+   "area_px": 7231
+  },
+  {
+   "id": 3,
+   "label": "car",
+   "thing": true,
+   "score": 0.992383,
+   "area_px": 876
+  },
+  {
+   "id": 4,
+   "label": "car",
+   "thing": true,
+   "score": 0.941564,
+   "area_px": 212
+  },
+  {
+   "id": 5,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.979092,
+   "area_px": 243150
+  },
+  {
+   "id": 6,
+   "label": "truck",
+   "thing": true,
+   "score": 0.977691,
+   "area_px": 13039
+  },
+  {
+   "id": 7,
+   "label": "road",
+   "thing": false,
+   "score": 0.998439,
+   "area_px": 218586
+  },
+  {
+   "id": 8,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.986374,
+   "area_px": 7689
+  },
+  {
+   "id": 9,
+   "label": "car",
+   "thing": true,
+   "score": 0.981676,
+   "area_px": 2167
+  },
+  {
+   "id": 10,
+   "label": "stop sign",
+   "thing": true,
+   "score": 0.883444,
+   "area_px": 191
+  },
+  {
+   "id": 11,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.99907,
+   "area_px": 276114
+  },
+  {
+   "id": 12,
+   "label": "mountain-merged",
+   "thing": false,
+   "score": 0.996126,
+   "area_px": 14080
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "stimulus": "i2131963792",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 67244
+  },
+  {
+   "id": 1,
+   "label": "boat",
+   "thing": true,
+   "score": 0.973541,
+   "area_px": 51411
+  },
+  {
+   "id": 2,
+   "label": "boat",
+   "thing": true,
+   "score": 0.740749,
+   "area_px": 254
+  },
+  {
+   "id": 3,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.976009,
+   "area_px": 11218
+  },
+  {
+   "id": 4,
+   "label": "sea",
+   "thing": false,
+   "score": 0.987506,
+   "area_px": 238410
+  },
+  {
+   "id": 5,
+   "label": "platform",
+   "thing": false,
+   "score": 0.867869,
+   "area_px": 49586
+  },
+  {
+   "id": 6,
+   "label": "boat",
+   "thing": true,
+   "score": 0.922106,
+   "area_px": 830
+  },
+  {
+   "id": 7,
+   "label": "boat",
+   "thing": true,
+   "score": 0.973665,
+   "area_px": 496
+  },
+  {
+   "id": 8,
+   "label": "house",
+   "thing": false,
+   "score": 0.955158,
+   "area_px": 3452
+  },
+  {
+   "id": 9,
+   "label": "boat",
+   "thing": true,
+   "score": 0.997986,
+   "area_px": 5555
+  },
+  {
+   "id": 10,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999201,
+   "area_px": 334305
+  },
+  {
+   "id": 11,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.957451,
+   "area_px": 23671
+  }
+ ]
+}

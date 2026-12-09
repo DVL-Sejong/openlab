@@ -1,0 +1,64 @@
+{
+ "stimulus": "i2166923001",
+ "height": 1024,
+ "width": 768,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 33275
+  },
+  {
+   "id": 1,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.982039,
+   "area_px": 443569
+  },
+  {
+   "id": 2,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.881298,
+   "area_px": 23089
+  },
+  {
+   "id": 3,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.954299,
+   "area_px": 50651
+  },
+  {
+   "id": 4,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.981893,
+   "area_px": 95428
+  },
+  {
+   "id": 5,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.775138,
+   "area_px": 8550
+  },
+  {
+   "id": 6,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.735656,
+   "area_px": 23524
+  },
+  {
+   "id": 7,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.944834,
+   "area_px": 108346
+  }
+ ]
+}

@@ -1,0 +1,253 @@
+{
+ "stimulus": "i2302242348",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 88770
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.989474,
+   "area_px": 848
+  },
+  {
+   "id": 2,
+   "label": "chair",
+   "thing": true,
+   "score": 0.882223,
+   "area_px": 905
+  },
+  {
+   "id": 3,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.975036,
+   "area_px": 2324
+  },
+  {
+   "id": 4,
+   "label": "chair",
+   "thing": true,
+   "score": 0.931686,
+   "area_px": 826
+  },
+  {
+   "id": 5,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.94043,
+   "area_px": 35645
+  },
+  {
+   "id": 6,
+   "label": "umbrella",
+   "thing": true,
+   "score": 0.993573,
+   "area_px": 2018
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.962358,
+   "area_px": 569
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.998586,
+   "area_px": 1546
+  },
+  {
+   "id": 9,
+   "label": "flower",
+   "thing": false,
+   "score": 0.700432,
+   "area_px": 1904
+  },
+  {
+   "id": 10,
+   "label": "water-other",
+   "thing": false,
+   "score": 0.998514,
+   "area_px": 177850
+  },
+  {
+   "id": 11,
+   "label": "bench",
+   "thing": true,
+   "score": 0.631449,
+   "area_px": 1318
+  },
+  {
+   "id": 12,
+   "label": "floor-wood",
+   "thing": false,
+   "score": 0.984342,
+   "area_px": 36695
+  },
+  {
+   "id": 13,
+   "label": "bench",
+   "thing": true,
+   "score": 0.826736,
+   "area_px": 1044
+  },
+  {
+   "id": 14,
+   "label": "platform",
+   "thing": false,
+   "score": 0.944892,
+   "area_px": 18820
+  },
+  {
+   "id": 15,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.72199,
+   "area_px": 148
+  },
+  {
+   "id": 16,
+   "label": "person",
+   "thing": true,
+   "score": 0.999728,
+   "area_px": 21383
+  },
+  {
+   "id": 17,
+   "label": "person",
+   "thing": true,
+   "score": 0.984995,
+   "area_px": 946
+  },
+  {
+   "id": 18,
+   "label": "chair",
+   "thing": true,
+   "score": 0.97304,
+   "area_px": 1554
+  },
+  {
+   "id": 19,
+   "label": "umbrella",
+   "thing": true,
+   "score": 0.993586,
+   "area_px": 2360
+  },
+  {
+   "id": 20,
+   "label": "chair",
+   "thing": true,
+   "score": 0.970573,
+   "area_px": 458
+  },
+  {
+   "id": 21,
+   "label": "chair",
+   "thing": true,
+   "score": 0.984465,
+   "area_px": 1164
+  },
+  {
+   "id": 22,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.845623,
+   "area_px": 43476
+  },
+  {
+   "id": 23,
+   "label": "person",
+   "thing": true,
+   "score": 0.943292,
+   "area_px": 231
+  },
+  {
+   "id": 24,
+   "label": "umbrella",
+   "thing": true,
+   "score": 0.972668,
+   "area_px": 1385
+  },
+  {
+   "id": 25,
+   "label": "umbrella",
+   "thing": true,
+   "score": 0.960033,
+   "area_px": 1052
+  },
+  {
+   "id": 26,
+   "label": "chair",
+   "thing": true,
+   "score": 0.696664,
+   "area_px": 207
+  },
+  {
+   "id": 27,
+   "label": "house",
+   "thing": false,
+   "score": 0.97686,
+   "area_px": 44807
+  },
+  {
+   "id": 28,
+   "label": "bench",
+   "thing": true,
+   "score": 0.583481,
+   "area_px": 850
+  },
+  {
+   "id": 29,
+   "label": "umbrella",
+   "thing": true,
+   "score": 0.991662,
+   "area_px": 4763
+  },
+  {
+   "id": 30,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.946056,
+   "area_px": 9979
+  },
+  {
+   "id": 31,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999158,
+   "area_px": 20784
+  },
+  {
+   "id": 32,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.718746,
+   "area_px": 1896
+  },
+  {
+   "id": 33,
+   "label": "roof",
+   "thing": false,
+   "score": 0.962169,
+   "area_px": 78314
+  },
+  {
+   "id": 34,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.998314,
+   "area_px": 179593
+  }
+ ]
+}

@@ -123,8 +123,8 @@ def _events(spans, fixational) -> list[tuple[int, int, int]]:
 
 def encode_object_level(t_us, x, y, unit_map, radius_px: float, theta: float, min_samples: int = 1,
                         return_labels: bool = False):
-    """Object-level encoding: units are assigned and stabilized first, and fixation events are
-    identified within runs of samples that share a unit."""
+    """The proposed encoder: units are assigned to the samples and stabilized first, and fixation
+    events are identified within runs of samples that share a unit."""
     t, x, y = _as_arrays(t_us, x, y)
     labels = stabilize_labels(x, y, assign_units(x, y, unit_map), radius_px)
     events: list[Fixation] = []
@@ -142,15 +142,15 @@ def encode_coordinate_level(t_us, x, y, unit_map, theta: float, assignment: str 
                             radius_px: float | None = None, min_samples: int = 1) -> list[Fixation]:
     """Coordinate-level encoding: fixation events are identified on all samples, and a unit is
     attached afterwards, either the unit under the centroid ('centroid', I-VT) or the most frequent
-    stabilized label of the event ('majority')."""
-    if assignment not in ('centroid', 'majority'):
-        raise ValueError("assignment must be 'centroid' or 'majority'")
+    stabilized label of the samples of the event ('mode')."""
+    if assignment not in ('centroid', 'mode'):
+        raise ValueError("assignment must be 'centroid' or 'mode'")
     t, x, y = _as_arrays(t_us, x, y)
     unit_map = np.asarray(unit_map)
     labels = None
-    if assignment == 'majority':
+    if assignment == 'mode':
         if radius_px is None:
-            raise ValueError("assignment='majority' needs radius_px")
+            raise ValueError("assignment='mode' needs radius_px")
         labels = stabilize_labels(x, y, assign_units(x, y, unit_map), radius_px)
     events: list[Fixation] = []
     if len(t) < 2:

@@ -1,0 +1,36 @@
+{
+ "stimulus": "i1014163009",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 103676
+  },
+  {
+   "id": 1,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.88447,
+   "area_px": 609102
+  },
+  {
+   "id": 2,
+   "label": "bowl",
+   "thing": true,
+   "score": 0.954184,
+   "area_px": 66888
+  },
+  {
+   "id": 3,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.91788,
+   "area_px": 6766
+  }
+ ]
+}

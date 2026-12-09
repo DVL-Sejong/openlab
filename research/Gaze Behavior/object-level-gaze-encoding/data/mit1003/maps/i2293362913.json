@@ -1,0 +1,50 @@
+{
+ "stimulus": "i2293362913",
+ "height": 685,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 50779
+  },
+  {
+   "id": 1,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.981862,
+   "area_px": 206388
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.999903,
+   "area_px": 87746
+  },
+  {
+   "id": 3,
+   "label": "road",
+   "thing": false,
+   "score": 0.972624,
+   "area_px": 44263
+  },
+  {
+   "id": 4,
+   "label": "book",
+   "thing": true,
+   "score": 0.518399,
+   "area_px": 1578
+  },
+  {
+   "id": 5,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.996935,
+   "area_px": 310686
+  }
+ ]
+}

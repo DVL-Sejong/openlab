@@ -1,0 +1,43 @@
+{
+ "stimulus": "i1164346942",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 129254
+  },
+  {
+   "id": 1,
+   "label": "train",
+   "thing": true,
+   "score": 0.999628,
+   "area_px": 501453
+  },
+  {
+   "id": 2,
+   "label": "train",
+   "thing": true,
+   "score": 0.77167,
+   "area_px": 47212
+  },
+  {
+   "id": 3,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.998956,
+   "area_px": 62966
+  },
+  {
+   "id": 4,
+   "label": "railroad",
+   "thing": false,
+   "score": 0.986657,
+   "area_px": 45547
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "stimulus": "i1251979217",
+ "height": 681,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 31543
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.99861,
+   "area_px": 6529
+  },
+  {
+   "id": 2,
+   "label": "boat",
+   "thing": true,
+   "score": 0.996949,
+   "area_px": 180734
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.998552,
+   "area_px": 7852
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.999865,
+   "area_px": 24856
+  },
+  {
+   "id": 5,
+   "label": "sea",
+   "thing": false,
+   "score": 0.995064,
+   "area_px": 402404
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.99983,
+   "area_px": 13099
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.999764,
+   "area_px": 28223
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.992529,
+   "area_px": 2104
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "stimulus": "istatic_barcelona_street_city_outdoor_2005_img_0587",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 16659
+  },
+  {
+   "id": 1,
+   "label": "car",
+   "thing": true,
+   "score": 0.944966,
+   "area_px": 437
+  },
+  {
+   "id": 2,
+   "label": "car",
+   "thing": true,
+   "score": 0.999162,
+   "area_px": 7855
+  },
+  {
+   "id": 3,
+   "label": "car",
+   "thing": true,
+   "score": 0.999799,
+   "area_px": 18840
+  },
+  {
+   "id": 4,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.976749,
+   "area_px": 149793
+  },
+  {
+   "id": 5,
+   "label": "truck",
+   "thing": true,
+   "score": 0.917599,
+   "area_px": 18444
+  },
+  {
+   "id": 6,
+   "label": "car",
+   "thing": true,
+   "score": 0.947734,
+   "area_px": 30876
+  },
+  {
+   "id": 7,
+   "label": "car",
+   "thing": true,
+   "score": 0.998802,
+   "area_px": 10373
+  },
+  {
+   "id": 8,
+   "label": "road",
+   "thing": false,
+   "score": 0.998031,
+   "area_px": 329147
+  },
+  {
+   "id": 9,
+   "label": "car",
+   "thing": true,
+   "score": 0.999273,
+   "area_px": 2133
+  },
+  {
+   "id": 10,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.997441,
+   "area_px": 10360
+  },
+  {
+   "id": 11,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.999412,
+   "area_px": 191515
+  }
+ ]
+}

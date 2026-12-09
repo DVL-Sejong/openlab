@@ -1,0 +1,43 @@
+{
+ "stimulus": "i2229926082",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 1722
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.999812,
+   "area_px": 22291
+  },
+  {
+   "id": 2,
+   "label": "wall-wood",
+   "thing": false,
+   "score": 0.987984,
+   "area_px": 105922
+  },
+  {
+   "id": 3,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999467,
+   "area_px": 79056
+  },
+  {
+   "id": 4,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.998509,
+   "area_px": 577441
+  }
+ ]
+}

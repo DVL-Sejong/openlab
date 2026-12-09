@@ -1,0 +1,71 @@
+{
+ "stimulus": "i1042209003",
+ "height": 1024,
+ "width": 768,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 15026
+  },
+  {
+   "id": 1,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.995503,
+   "area_px": 82075
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.999939,
+   "area_px": 19163
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.999485,
+   "area_px": 3158
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.999884,
+   "area_px": 8302
+  },
+  {
+   "id": 5,
+   "label": "stairs",
+   "thing": false,
+   "score": 0.989545,
+   "area_px": 102686
+  },
+  {
+   "id": 6,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.961537,
+   "area_px": 217462
+  },
+  {
+   "id": 7,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.998517,
+   "area_px": 337569
+  },
+  {
+   "id": 8,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.995633,
+   "area_px": 991
+  }
+ ]
+}

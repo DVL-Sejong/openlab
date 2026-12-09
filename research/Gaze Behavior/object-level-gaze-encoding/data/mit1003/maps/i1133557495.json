@@ -1,0 +1,15 @@
+{
+ "stimulus": "i1133557495",
+ "height": 1024,
+ "width": 719,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 736256
+  }
+ ]
+}

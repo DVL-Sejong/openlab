@@ -1,0 +1,71 @@
+{
+ "stimulus": "i05june05_static_street_boston_p1010855",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 684
+  },
+  {
+   "id": 1,
+   "label": "boat",
+   "thing": true,
+   "score": 0.993827,
+   "area_px": 4569
+  },
+  {
+   "id": 2,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.997604,
+   "area_px": 120198
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.980005,
+   "area_px": 90
+  },
+  {
+   "id": 4,
+   "label": "sea",
+   "thing": false,
+   "score": 0.985094,
+   "area_px": 365263
+  },
+  {
+   "id": 5,
+   "label": "boat",
+   "thing": true,
+   "score": 0.991248,
+   "area_px": 510
+  },
+  {
+   "id": 6,
+   "label": "boat",
+   "thing": true,
+   "score": 0.984699,
+   "area_px": 665
+  },
+  {
+   "id": 7,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.998797,
+   "area_px": 243413
+  },
+  {
+   "id": 8,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.996555,
+   "area_px": 51040
+  }
+ ]
+}

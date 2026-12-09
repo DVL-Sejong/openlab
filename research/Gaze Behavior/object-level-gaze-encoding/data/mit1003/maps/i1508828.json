@@ -1,0 +1,225 @@
+{
+ "stimulus": "i1508828",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 100698
+  },
+  {
+   "id": 1,
+   "label": "cup",
+   "thing": true,
+   "score": 0.997521,
+   "area_px": 4150
+  },
+  {
+   "id": 2,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.958053,
+   "area_px": 871
+  },
+  {
+   "id": 3,
+   "label": "oven",
+   "thing": true,
+   "score": 0.986518,
+   "area_px": 6246
+  },
+  {
+   "id": 4,
+   "label": "cup",
+   "thing": true,
+   "score": 0.997594,
+   "area_px": 4565
+  },
+  {
+   "id": 5,
+   "label": "bowl",
+   "thing": true,
+   "score": 0.993937,
+   "area_px": 9447
+  },
+  {
+   "id": 6,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.984505,
+   "area_px": 1265
+  },
+  {
+   "id": 7,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.648041,
+   "area_px": 859
+  },
+  {
+   "id": 8,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.990127,
+   "area_px": 2329
+  },
+  {
+   "id": 9,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.907205,
+   "area_px": 1682
+  },
+  {
+   "id": 10,
+   "label": "person",
+   "thing": true,
+   "score": 0.999904,
+   "area_px": 66717
+  },
+  {
+   "id": 11,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.973149,
+   "area_px": 58742
+  },
+  {
+   "id": 12,
+   "label": "chair",
+   "thing": true,
+   "score": 0.998883,
+   "area_px": 17283
+  },
+  {
+   "id": 13,
+   "label": "microwave",
+   "thing": true,
+   "score": 0.998334,
+   "area_px": 23330
+  },
+  {
+   "id": 14,
+   "label": "chair",
+   "thing": true,
+   "score": 0.997499,
+   "area_px": 18371
+  },
+  {
+   "id": 15,
+   "label": "cardboard",
+   "thing": false,
+   "score": 0.621308,
+   "area_px": 4326
+  },
+  {
+   "id": 16,
+   "label": "remote",
+   "thing": true,
+   "score": 0.890783,
+   "area_px": 749
+  },
+  {
+   "id": 17,
+   "label": "sink",
+   "thing": true,
+   "score": 0.995866,
+   "area_px": 8171
+  },
+  {
+   "id": 18,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.962641,
+   "area_px": 1315
+  },
+  {
+   "id": 19,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.963215,
+   "area_px": 455
+  },
+  {
+   "id": 20,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.98974,
+   "area_px": 146430
+  },
+  {
+   "id": 21,
+   "label": "spoon",
+   "thing": true,
+   "score": 0.618097,
+   "area_px": 39
+  },
+  {
+   "id": 22,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.967089,
+   "area_px": 1779
+  },
+  {
+   "id": 23,
+   "label": "cup",
+   "thing": true,
+   "score": 0.789329,
+   "area_px": 1416
+  },
+  {
+   "id": 24,
+   "label": "cabinet-merged",
+   "thing": false,
+   "score": 0.996046,
+   "area_px": 266293
+  },
+  {
+   "id": 25,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.99608,
+   "area_px": 6837
+  },
+  {
+   "id": 26,
+   "label": "bowl",
+   "thing": true,
+   "score": 0.990963,
+   "area_px": 4815
+  },
+  {
+   "id": 27,
+   "label": "counter",
+   "thing": false,
+   "score": 0.950603,
+   "area_px": 11336
+  },
+  {
+   "id": 28,
+   "label": "spoon",
+   "thing": true,
+   "score": 0.530214,
+   "area_px": 146
+  },
+  {
+   "id": 29,
+   "label": "cup",
+   "thing": true,
+   "score": 0.967721,
+   "area_px": 3224
+  },
+  {
+   "id": 30,
+   "label": "chair",
+   "thing": true,
+   "score": 0.99558,
+   "area_px": 12546
+  }
+ ]
+}

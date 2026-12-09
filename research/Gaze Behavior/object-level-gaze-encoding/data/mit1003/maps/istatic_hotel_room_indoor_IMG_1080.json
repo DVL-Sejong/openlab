@@ -1,0 +1,106 @@
+{
+ "stimulus": "istatic_hotel_room_indoor_IMG_1080",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 53231
+  },
+  {
+   "id": 1,
+   "label": "book",
+   "thing": true,
+   "score": 0.966531,
+   "area_px": 2352
+  },
+  {
+   "id": 2,
+   "label": "chair",
+   "thing": true,
+   "score": 0.999498,
+   "area_px": 33145
+  },
+  {
+   "id": 3,
+   "label": "bed",
+   "thing": true,
+   "score": 0.992547,
+   "area_px": 319768
+  },
+  {
+   "id": 4,
+   "label": "cell phone",
+   "thing": true,
+   "score": 0.703886,
+   "area_px": 505
+  },
+  {
+   "id": 5,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.969586,
+   "area_px": 17805
+  },
+  {
+   "id": 6,
+   "label": "floor-other-merged",
+   "thing": false,
+   "score": 0.992569,
+   "area_px": 22306
+  },
+  {
+   "id": 7,
+   "label": "door-stuff",
+   "thing": false,
+   "score": 0.991847,
+   "area_px": 48507
+  },
+  {
+   "id": 8,
+   "label": "laptop",
+   "thing": true,
+   "score": 0.990888,
+   "area_px": 7751
+  },
+  {
+   "id": 9,
+   "label": "blanket",
+   "thing": false,
+   "score": 0.94443,
+   "area_px": 9853
+  },
+  {
+   "id": 10,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.997107,
+   "area_px": 259312
+  },
+  {
+   "id": 11,
+   "label": "book",
+   "thing": true,
+   "score": 0.935314,
+   "area_px": 1347
+  },
+  {
+   "id": 12,
+   "label": "mouse",
+   "thing": true,
+   "score": 0.996673,
+   "area_px": 722
+  },
+  {
+   "id": 13,
+   "label": "light",
+   "thing": false,
+   "score": 0.99292,
+   "area_px": 9828
+  }
+ ]
+}

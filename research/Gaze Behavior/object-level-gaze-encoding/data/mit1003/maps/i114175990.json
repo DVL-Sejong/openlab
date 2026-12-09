@@ -1,0 +1,155 @@
+{
+ "stimulus": "i114175990",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 45872
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.996345,
+   "area_px": 7489
+  },
+  {
+   "id": 2,
+   "label": "banner",
+   "thing": false,
+   "score": 0.957399,
+   "area_px": 70184
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.999647,
+   "area_px": 15268
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.998818,
+   "area_px": 9161
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.999156,
+   "area_px": 11499
+  },
+  {
+   "id": 6,
+   "label": "chair",
+   "thing": true,
+   "score": 0.885165,
+   "area_px": 5325
+  },
+  {
+   "id": 7,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.927543,
+   "area_px": 29419
+  },
+  {
+   "id": 8,
+   "label": "ceiling-merged",
+   "thing": false,
+   "score": 0.981074,
+   "area_px": 222044
+  },
+  {
+   "id": 9,
+   "label": "floor-other-merged",
+   "thing": false,
+   "score": 0.91662,
+   "area_px": 71863
+  },
+  {
+   "id": 10,
+   "label": "person",
+   "thing": true,
+   "score": 0.999743,
+   "area_px": 28491
+  },
+  {
+   "id": 11,
+   "label": "person",
+   "thing": true,
+   "score": 0.99738,
+   "area_px": 7947
+  },
+  {
+   "id": 12,
+   "label": "bench",
+   "thing": true,
+   "score": 0.97612,
+   "area_px": 58750
+  },
+  {
+   "id": 13,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.994638,
+   "area_px": 27902
+  },
+  {
+   "id": 14,
+   "label": "wall-wood",
+   "thing": false,
+   "score": 0.993125,
+   "area_px": 66978
+  },
+  {
+   "id": 15,
+   "label": "person",
+   "thing": true,
+   "score": 0.994186,
+   "area_px": 6688
+  },
+  {
+   "id": 16,
+   "label": "person",
+   "thing": true,
+   "score": 0.509385,
+   "area_px": 445
+  },
+  {
+   "id": 17,
+   "label": "person",
+   "thing": true,
+   "score": 0.998927,
+   "area_px": 8925
+  },
+  {
+   "id": 18,
+   "label": "window-other",
+   "thing": false,
+   "score": 0.976887,
+   "area_px": 14403
+  },
+  {
+   "id": 19,
+   "label": "stairs",
+   "thing": false,
+   "score": 0.526624,
+   "area_px": 2126
+  },
+  {
+   "id": 20,
+   "label": "bench",
+   "thing": true,
+   "score": 0.909073,
+   "area_px": 75653
+  }
+ ]
+}

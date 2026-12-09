@@ -1,0 +1,77 @@
+{
+ "visual_search": {
+  "evaluation_set": 12552,
+  "identical": 0.1374282982791587,
+  "same_set": 0.2997131931166348,
+  "lcs_over_longer": 0.47368421052631576,
+  "encodings": {
+   "proposed": {
+    "observations": 12552,
+    "transitions": 8.0,
+    "with_revisit": 0.8784257488846399
+   },
+   "I-VT": {
+    "observations": 12552,
+    "transitions": 3.0,
+    "with_revisit": 0.49609623964308475
+   }
+  },
+  "stimuli": {
+   "with_dwell": 912,
+   "same_longest_dwell": 0.9375,
+   "with_transition": 912,
+   "same_most_frequent_transition": 0.5252192982456141,
+   "overlap": 0.65390040582633
+  }
+ },
+ "mit1003": {
+  "evaluation_set": 12922,
+  "identical": 0.28919671877418357,
+  "same_set": 0.5563380281690141,
+  "lcs_over_longer": 0.625,
+  "encodings": {
+   "proposed": {
+    "observations": 12922,
+    "transitions": 8.0,
+    "with_revisit": 0.8912707011298561
+   },
+   "I-VT": {
+    "observations": 12922,
+    "transitions": 4.0,
+    "with_revisit": 0.8052932982510447
+   }
+  },
+  "stimuli": {
+   "with_dwell": 1003,
+   "same_longest_dwell": 0.9710867397806581,
+   "with_transition": 931,
+   "same_most_frequent_transition": 0.7046186895810956,
+   "overlap": 0.7597875169864535
+  }
+ },
+ "free_viewing": {
+  "evaluation_set": 784,
+  "identical": 0.047193877551020405,
+  "same_set": 0.2512755102040816,
+  "lcs_over_longer": 0.47213622291021673,
+  "encodings": {
+   "proposed": {
+    "observations": 784,
+    "transitions": 19.0,
+    "with_revisit": 0.9732142857142857
+   },
+   "I-VT": {
+    "observations": 784,
+    "transitions": 9.0,
+    "with_revisit": 0.9247448979591837
+   }
+  },
+  "stimuli": {
+   "with_dwell": 89,
+   "same_longest_dwell": 0.9325842696629213,
+   "with_transition": 88,
+   "same_most_frequent_transition": 0.6704545454545454,
+   "overlap": 0.7014332722336831
+  }
+ }
+}

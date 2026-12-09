@@ -1,0 +1,267 @@
+{
+ "stimulus": "i1351438699",
+ "height": 683,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 89439
+  },
+  {
+   "id": 1,
+   "label": "chair",
+   "thing": true,
+   "score": 0.992069,
+   "area_px": 4103
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.984272,
+   "area_px": 9298
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.966759,
+   "area_px": 1375
+  },
+  {
+   "id": 4,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.776075,
+   "area_px": 241
+  },
+  {
+   "id": 5,
+   "label": "chair",
+   "thing": true,
+   "score": 0.994427,
+   "area_px": 4681
+  },
+  {
+   "id": 6,
+   "label": "skateboard",
+   "thing": true,
+   "score": 0.961055,
+   "area_px": 1372
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.991766,
+   "area_px": 6506
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.997338,
+   "area_px": 9216
+  },
+  {
+   "id": 9,
+   "label": "person",
+   "thing": true,
+   "score": 0.993194,
+   "area_px": 14187
+  },
+  {
+   "id": 10,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.899496,
+   "area_px": 205
+  },
+  {
+   "id": 11,
+   "label": "person",
+   "thing": true,
+   "score": 0.998902,
+   "area_px": 25855
+  },
+  {
+   "id": 12,
+   "label": "person",
+   "thing": true,
+   "score": 0.99951,
+   "area_px": 32464
+  },
+  {
+   "id": 13,
+   "label": "person",
+   "thing": true,
+   "score": 0.672012,
+   "area_px": 5867
+  },
+  {
+   "id": 14,
+   "label": "chair",
+   "thing": true,
+   "score": 0.744156,
+   "area_px": 906
+  },
+  {
+   "id": 15,
+   "label": "floor-wood",
+   "thing": false,
+   "score": 0.983372,
+   "area_px": 167245
+  },
+  {
+   "id": 16,
+   "label": "laptop",
+   "thing": true,
+   "score": 0.976044,
+   "area_px": 870
+  },
+  {
+   "id": 17,
+   "label": "chair",
+   "thing": true,
+   "score": 0.982223,
+   "area_px": 2417
+  },
+  {
+   "id": 18,
+   "label": "person",
+   "thing": true,
+   "score": 0.998687,
+   "area_px": 19715
+  },
+  {
+   "id": 19,
+   "label": "person",
+   "thing": true,
+   "score": 0.550691,
+   "area_px": 3851
+  },
+  {
+   "id": 20,
+   "label": "person",
+   "thing": true,
+   "score": 0.976133,
+   "area_px": 15614
+  },
+  {
+   "id": 21,
+   "label": "chair",
+   "thing": true,
+   "score": 0.994696,
+   "area_px": 4984
+  },
+  {
+   "id": 22,
+   "label": "person",
+   "thing": true,
+   "score": 0.994446,
+   "area_px": 8880
+  },
+  {
+   "id": 23,
+   "label": "stairs",
+   "thing": false,
+   "score": 0.895793,
+   "area_px": 2481
+  },
+  {
+   "id": 24,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.979394,
+   "area_px": 68092
+  },
+  {
+   "id": 25,
+   "label": "person",
+   "thing": true,
+   "score": 0.989256,
+   "area_px": 6625
+  },
+  {
+   "id": 26,
+   "label": "chair",
+   "thing": true,
+   "score": 0.98886,
+   "area_px": 4272
+  },
+  {
+   "id": 27,
+   "label": "skateboard",
+   "thing": true,
+   "score": 0.680368,
+   "area_px": 454
+  },
+  {
+   "id": 28,
+   "label": "person",
+   "thing": true,
+   "score": 0.993355,
+   "area_px": 8217
+  },
+  {
+   "id": 29,
+   "label": "chair",
+   "thing": true,
+   "score": 0.982866,
+   "area_px": 5084
+  },
+  {
+   "id": 30,
+   "label": "person",
+   "thing": true,
+   "score": 0.986401,
+   "area_px": 1748
+  },
+  {
+   "id": 31,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.884414,
+   "area_px": 381
+  },
+  {
+   "id": 32,
+   "label": "curtain",
+   "thing": false,
+   "score": 0.978042,
+   "area_px": 165771
+  },
+  {
+   "id": 33,
+   "label": "skateboard",
+   "thing": true,
+   "score": 0.991236,
+   "area_px": 1458
+  },
+  {
+   "id": 34,
+   "label": "chair",
+   "thing": true,
+   "score": 0.980715,
+   "area_px": 3316
+  },
+  {
+   "id": 35,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.921942,
+   "area_px": 240
+  },
+  {
+   "id": 36,
+   "label": "person",
+   "thing": true,
+   "score": 0.952226,
+   "area_px": 1962
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "stimulus": "i2299690621",
+ "height": 1024,
+ "width": 768,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 71065
+  },
+  {
+   "id": 1,
+   "label": "car",
+   "thing": true,
+   "score": 0.970423,
+   "area_px": 309
+  },
+  {
+   "id": 2,
+   "label": "car",
+   "thing": true,
+   "score": 0.988578,
+   "area_px": 665
+  },
+  {
+   "id": 3,
+   "label": "fire hydrant",
+   "thing": true,
+   "score": 0.999847,
+   "area_px": 18075
+  },
+  {
+   "id": 4,
+   "label": "car",
+   "thing": true,
+   "score": 0.942237,
+   "area_px": 137
+  },
+  {
+   "id": 5,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.992725,
+   "area_px": 230024
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.999939,
+   "area_px": 103969
+  },
+  {
+   "id": 7,
+   "label": "clock",
+   "thing": true,
+   "score": 0.994029,
+   "area_px": 1122
+  },
+  {
+   "id": 8,
+   "label": "car",
+   "thing": true,
+   "score": 0.972527,
+   "area_px": 566
+  },
+  {
+   "id": 9,
+   "label": "road",
+   "thing": false,
+   "score": 0.993196,
+   "area_px": 146582
+  },
+  {
+   "id": 10,
+   "label": "person",
+   "thing": true,
+   "score": 0.920989,
+   "area_px": 385
+  },
+  {
+   "id": 11,
+   "label": "traffic light",
+   "thing": true,
+   "score": 0.962004,
+   "area_px": 139
+  },
+  {
+   "id": 12,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.866381,
+   "area_px": 16619
+  },
+  {
+   "id": 13,
+   "label": "car",
+   "thing": true,
+   "score": 0.869336,
+   "area_px": 87
+  },
+  {
+   "id": 14,
+   "label": "car",
+   "thing": true,
+   "score": 0.975699,
+   "area_px": 605
+  },
+  {
+   "id": 15,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.985849,
+   "area_px": 81346
+  },
+  {
+   "id": 16,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999199,
+   "area_px": 35188
+  },
+  {
+   "id": 17,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.998665,
+   "area_px": 79549
+  }
+ ]
+}

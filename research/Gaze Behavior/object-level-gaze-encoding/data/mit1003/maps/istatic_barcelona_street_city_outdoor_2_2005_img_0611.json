@@ -1,0 +1,134 @@
+{
+ "stimulus": "istatic_barcelona_street_city_outdoor_2_2005_img_0611",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 28250
+  },
+  {
+   "id": 1,
+   "label": "car",
+   "thing": true,
+   "score": 0.848846,
+   "area_px": 454
+  },
+  {
+   "id": 2,
+   "label": "car",
+   "thing": true,
+   "score": 0.983518,
+   "area_px": 1366
+  },
+  {
+   "id": 3,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.992383,
+   "area_px": 1350
+  },
+  {
+   "id": 4,
+   "label": "car",
+   "thing": true,
+   "score": 0.999489,
+   "area_px": 121870
+  },
+  {
+   "id": 5,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.973645,
+   "area_px": 154600
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.990753,
+   "area_px": 999
+  },
+  {
+   "id": 7,
+   "label": "car",
+   "thing": true,
+   "score": 0.997729,
+   "area_px": 43267
+  },
+  {
+   "id": 8,
+   "label": "traffic light",
+   "thing": true,
+   "score": 0.984155,
+   "area_px": 305
+  },
+  {
+   "id": 9,
+   "label": "car",
+   "thing": true,
+   "score": 0.876197,
+   "area_px": 747
+  },
+  {
+   "id": 10,
+   "label": "road",
+   "thing": false,
+   "score": 0.996137,
+   "area_px": 61659
+  },
+  {
+   "id": 11,
+   "label": "car",
+   "thing": true,
+   "score": 0.998487,
+   "area_px": 35961
+  },
+  {
+   "id": 12,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.994777,
+   "area_px": 210091
+  },
+  {
+   "id": 13,
+   "label": "car",
+   "thing": true,
+   "score": 0.965271,
+   "area_px": 27287
+  },
+  {
+   "id": 14,
+   "label": "car",
+   "thing": true,
+   "score": 0.998559,
+   "area_px": 4417
+  },
+  {
+   "id": 15,
+   "label": "motorcycle",
+   "thing": true,
+   "score": 0.927534,
+   "area_px": 454
+  },
+  {
+   "id": 16,
+   "label": "car",
+   "thing": true,
+   "score": 0.876017,
+   "area_px": 588
+  },
+  {
+   "id": 17,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.997785,
+   "area_px": 92767
+  }
+ ]
+}

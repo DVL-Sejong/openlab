@@ -1,0 +1,29 @@
+{
+ "stimulus": "i2257330951",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 3307
+  },
+  {
+   "id": 1,
+   "label": "water-other",
+   "thing": false,
+   "score": 0.870337,
+   "area_px": 754506
+  },
+  {
+   "id": 2,
+   "label": "bird",
+   "thing": true,
+   "score": 0.99953,
+   "area_px": 28619
+  }
+ ]
+}

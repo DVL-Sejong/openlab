@@ -1,0 +1,85 @@
+{
+ "stimulus": "istatic_boston_street_april_p1010067",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 10114
+  },
+  {
+   "id": 1,
+   "label": "car",
+   "thing": true,
+   "score": 0.712644,
+   "area_px": 1472
+  },
+  {
+   "id": 2,
+   "label": "car",
+   "thing": true,
+   "score": 0.999645,
+   "area_px": 72388
+  },
+  {
+   "id": 3,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.994057,
+   "area_px": 573287
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.998269,
+   "area_px": 1477
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.99648,
+   "area_px": 1039
+  },
+  {
+   "id": 6,
+   "label": "road",
+   "thing": false,
+   "score": 0.997087,
+   "area_px": 80991
+  },
+  {
+   "id": 7,
+   "label": "car",
+   "thing": true,
+   "score": 0.999595,
+   "area_px": 36738
+  },
+  {
+   "id": 8,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.988098,
+   "area_px": 6091
+  },
+  {
+   "id": 9,
+   "label": "stop sign",
+   "thing": true,
+   "score": 0.784647,
+   "area_px": 1965
+  },
+  {
+   "id": 10,
+   "label": "stop sign",
+   "thing": true,
+   "score": 0.882858,
+   "area_px": 870
+  }
+ ]
+}

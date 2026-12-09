@@ -1,0 +1,127 @@
+{
+ "stimulus": "i2263931014",
+ "height": 683,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 125761
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.987234,
+   "area_px": 1656
+  },
+  {
+   "id": 2,
+   "label": "bowl",
+   "thing": true,
+   "score": 0.980465,
+   "area_px": 16955
+  },
+  {
+   "id": 3,
+   "label": "apple",
+   "thing": true,
+   "score": 0.934602,
+   "area_px": 103580
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.995238,
+   "area_px": 899
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.982304,
+   "area_px": 5546
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.999895,
+   "area_px": 117712
+  },
+  {
+   "id": 7,
+   "label": "bowl",
+   "thing": true,
+   "score": 0.812585,
+   "area_px": 5010
+  },
+  {
+   "id": 8,
+   "label": "cardboard",
+   "thing": false,
+   "score": 0.937538,
+   "area_px": 6186
+  },
+  {
+   "id": 9,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.743021,
+   "area_px": 51912
+  },
+  {
+   "id": 10,
+   "label": "person",
+   "thing": true,
+   "score": 0.998909,
+   "area_px": 2281
+  },
+  {
+   "id": 11,
+   "label": "person",
+   "thing": true,
+   "score": 0.978881,
+   "area_px": 5272
+  },
+  {
+   "id": 12,
+   "label": "person",
+   "thing": true,
+   "score": 0.984286,
+   "area_px": 1349
+  },
+  {
+   "id": 13,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.677485,
+   "area_px": 65769
+  },
+  {
+   "id": 14,
+   "label": "person",
+   "thing": true,
+   "score": 0.991503,
+   "area_px": 1531
+  },
+  {
+   "id": 15,
+   "label": "food-other-merged",
+   "thing": false,
+   "score": 0.919192,
+   "area_px": 4491
+  },
+  {
+   "id": 16,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.995571,
+   "area_px": 183482
+  }
+ ]
+}

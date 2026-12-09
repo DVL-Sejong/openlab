@@ -1,0 +1,148 @@
+{
+ "stimulus": "istatic_boston_street_april_p1010271",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 4725
+  },
+  {
+   "id": 1,
+   "label": "car",
+   "thing": true,
+   "score": 0.988634,
+   "area_px": 4982
+  },
+  {
+   "id": 2,
+   "label": "car",
+   "thing": true,
+   "score": 0.995238,
+   "area_px": 1780
+  },
+  {
+   "id": 3,
+   "label": "motorcycle",
+   "thing": true,
+   "score": 0.950984,
+   "area_px": 3023
+  },
+  {
+   "id": 4,
+   "label": "car",
+   "thing": true,
+   "score": 0.999055,
+   "area_px": 5548
+  },
+  {
+   "id": 5,
+   "label": "banner",
+   "thing": false,
+   "score": 0.839965,
+   "area_px": 11794
+  },
+  {
+   "id": 6,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.993773,
+   "area_px": 462719
+  },
+  {
+   "id": 7,
+   "label": "traffic light",
+   "thing": true,
+   "score": 0.971105,
+   "area_px": 1216
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.998842,
+   "area_px": 4153
+  },
+  {
+   "id": 9,
+   "label": "car",
+   "thing": true,
+   "score": 0.999412,
+   "area_px": 2840
+  },
+  {
+   "id": 10,
+   "label": "person",
+   "thing": true,
+   "score": 0.996517,
+   "area_px": 524
+  },
+  {
+   "id": 11,
+   "label": "road",
+   "thing": false,
+   "score": 0.997545,
+   "area_px": 250331
+  },
+  {
+   "id": 12,
+   "label": "traffic light",
+   "thing": true,
+   "score": 0.99868,
+   "area_px": 1410
+  },
+  {
+   "id": 13,
+   "label": "traffic light",
+   "thing": true,
+   "score": 0.995471,
+   "area_px": 477
+  },
+  {
+   "id": 14,
+   "label": "traffic light",
+   "thing": true,
+   "score": 0.995158,
+   "area_px": 984
+  },
+  {
+   "id": 15,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.986918,
+   "area_px": 21571
+  },
+  {
+   "id": 16,
+   "label": "traffic light",
+   "thing": true,
+   "score": 0.979005,
+   "area_px": 870
+  },
+  {
+   "id": 17,
+   "label": "car",
+   "thing": true,
+   "score": 0.93953,
+   "area_px": 965
+  },
+  {
+   "id": 18,
+   "label": "traffic light",
+   "thing": true,
+   "score": 0.997187,
+   "area_px": 520
+  },
+  {
+   "id": 19,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.998014,
+   "area_px": 6000
+  }
+ ]
+}

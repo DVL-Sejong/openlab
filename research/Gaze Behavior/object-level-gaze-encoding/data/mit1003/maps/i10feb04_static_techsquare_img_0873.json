@@ -1,0 +1,113 @@
+{
+ "stimulus": "i10feb04_static_techsquare_img_0873",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 23752
+  },
+  {
+   "id": 1,
+   "label": "truck",
+   "thing": true,
+   "score": 0.951142,
+   "area_px": 2459
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.890948,
+   "area_px": 183
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.508903,
+   "area_px": 189
+  },
+  {
+   "id": 4,
+   "label": "truck",
+   "thing": true,
+   "score": 0.997372,
+   "area_px": 94495
+  },
+  {
+   "id": 5,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.97879,
+   "area_px": 18242
+  },
+  {
+   "id": 6,
+   "label": "wall-brick",
+   "thing": false,
+   "score": 0.849241,
+   "area_px": 92507
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.997835,
+   "area_px": 946
+  },
+  {
+   "id": 8,
+   "label": "road",
+   "thing": false,
+   "score": 0.992201,
+   "area_px": 413107
+  },
+  {
+   "id": 9,
+   "label": "person",
+   "thing": true,
+   "score": 0.999339,
+   "area_px": 1422
+  },
+  {
+   "id": 10,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.969265,
+   "area_px": 25689
+  },
+  {
+   "id": 11,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.963539,
+   "area_px": 3566
+  },
+  {
+   "id": 12,
+   "label": "dirt-merged",
+   "thing": false,
+   "score": 0.623866,
+   "area_px": 74513
+  },
+  {
+   "id": 13,
+   "label": "window-other",
+   "thing": false,
+   "score": 0.935325,
+   "area_px": 30382
+  },
+  {
+   "id": 14,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.961494,
+   "area_px": 4980
+  }
+ ]
+}

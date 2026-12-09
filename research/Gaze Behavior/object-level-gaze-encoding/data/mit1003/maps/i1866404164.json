@@ -1,0 +1,85 @@
+{
+ "stimulus": "i1866404164",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 6161
+  },
+  {
+   "id": 1,
+   "label": "truck",
+   "thing": true,
+   "score": 0.832218,
+   "area_px": 4023
+  },
+  {
+   "id": 2,
+   "label": "sand",
+   "thing": false,
+   "score": 0.587484,
+   "area_px": 634
+  },
+  {
+   "id": 3,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.983516,
+   "area_px": 26153
+  },
+  {
+   "id": 4,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.997532,
+   "area_px": 93477
+  },
+  {
+   "id": 5,
+   "label": "dirt-merged",
+   "thing": false,
+   "score": 0.990415,
+   "area_px": 264495
+  },
+  {
+   "id": 6,
+   "label": "house",
+   "thing": false,
+   "score": 0.982121,
+   "area_px": 6308
+  },
+  {
+   "id": 7,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.992329,
+   "area_px": 17697
+  },
+  {
+   "id": 8,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999126,
+   "area_px": 338921
+  },
+  {
+   "id": 9,
+   "label": "roof",
+   "thing": false,
+   "score": 0.917432,
+   "area_px": 4893
+  },
+  {
+   "id": 10,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.999014,
+   "area_px": 23670
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "stimulus": "i2077402873",
+ "height": 576,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 27395
+  },
+  {
+   "id": 1,
+   "label": "car",
+   "thing": true,
+   "score": 0.985117,
+   "area_px": 112416
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.999143,
+   "area_px": 5671
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.999904,
+   "area_px": 19222
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.999638,
+   "area_px": 15307
+  },
+  {
+   "id": 5,
+   "label": "dirt-merged",
+   "thing": false,
+   "score": 0.981218,
+   "area_px": 73297
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.999295,
+   "area_px": 12275
+  },
+  {
+   "id": 7,
+   "label": "car",
+   "thing": true,
+   "score": 0.998648,
+   "area_px": 32176
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.999446,
+   "area_px": 6177
+  },
+  {
+   "id": 9,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.987087,
+   "area_px": 285888
+  }
+ ]
+}

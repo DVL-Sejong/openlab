@@ -1,0 +1,50 @@
+{
+ "stimulus": "i134592788",
+ "height": 683,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 14299
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.997975,
+   "area_px": 122508
+  },
+  {
+   "id": 2,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.919639,
+   "area_px": 542965
+  },
+  {
+   "id": 3,
+   "label": "knife",
+   "thing": true,
+   "score": 0.998847,
+   "area_px": 7000
+  },
+  {
+   "id": 4,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.916962,
+   "area_px": 9771
+  },
+  {
+   "id": 5,
+   "label": "fork",
+   "thing": true,
+   "score": 0.997459,
+   "area_px": 2849
+  }
+ ]
+}

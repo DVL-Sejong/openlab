@@ -1,0 +1,155 @@
+{
+ "stimulus": "i1488196573",
+ "height": 683,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 33744
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.998989,
+   "area_px": 48702
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.989286,
+   "area_px": 2051
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.998743,
+   "area_px": 13800
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.998761,
+   "area_px": 69521
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.997542,
+   "area_px": 47355
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.998498,
+   "area_px": 6432
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.999631,
+   "area_px": 81431
+  },
+  {
+   "id": 8,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.867318,
+   "area_px": 4010
+  },
+  {
+   "id": 9,
+   "label": "wall-brick",
+   "thing": false,
+   "score": 0.872998,
+   "area_px": 62619
+  },
+  {
+   "id": 10,
+   "label": "person",
+   "thing": true,
+   "score": 0.999531,
+   "area_px": 109277
+  },
+  {
+   "id": 11,
+   "label": "person",
+   "thing": true,
+   "score": 0.998794,
+   "area_px": 91072
+  },
+  {
+   "id": 12,
+   "label": "tie",
+   "thing": true,
+   "score": 0.999438,
+   "area_px": 3332
+  },
+  {
+   "id": 13,
+   "label": "tie",
+   "thing": true,
+   "score": 0.987886,
+   "area_px": 613
+  },
+  {
+   "id": 14,
+   "label": "tie",
+   "thing": true,
+   "score": 0.999277,
+   "area_px": 8007
+  },
+  {
+   "id": 15,
+   "label": "tie",
+   "thing": true,
+   "score": 0.976956,
+   "area_px": 238
+  },
+  {
+   "id": 16,
+   "label": "tie",
+   "thing": true,
+   "score": 0.998601,
+   "area_px": 2117
+  },
+  {
+   "id": 17,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.874103,
+   "area_px": 27056
+  },
+  {
+   "id": 18,
+   "label": "clock",
+   "thing": true,
+   "score": 0.671008,
+   "area_px": 144
+  },
+  {
+   "id": 19,
+   "label": "window-other",
+   "thing": false,
+   "score": 0.970574,
+   "area_px": 8026
+  },
+  {
+   "id": 20,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.998406,
+   "area_px": 79845
+  }
+ ]
+}

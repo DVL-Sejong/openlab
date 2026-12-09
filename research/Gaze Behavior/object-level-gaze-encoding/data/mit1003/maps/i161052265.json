@@ -1,0 +1,64 @@
+{
+ "stimulus": "i161052265",
+ "height": 683,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 61154
+  },
+  {
+   "id": 1,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.993658,
+   "area_px": 120643
+  },
+  {
+   "id": 2,
+   "label": "door-stuff",
+   "thing": false,
+   "score": 0.967215,
+   "area_px": 55771
+  },
+  {
+   "id": 3,
+   "label": "dirt-merged",
+   "thing": false,
+   "score": 0.966501,
+   "area_px": 37828
+  },
+  {
+   "id": 4,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.903922,
+   "area_px": 11077
+  },
+  {
+   "id": 5,
+   "label": "house",
+   "thing": false,
+   "score": 0.771526,
+   "area_px": 184469
+  },
+  {
+   "id": 6,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999119,
+   "area_px": 123205
+  },
+  {
+   "id": 7,
+   "label": "mountain-merged",
+   "thing": false,
+   "score": 0.939233,
+   "area_px": 105245
+  }
+ ]
+}

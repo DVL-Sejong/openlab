@@ -1,0 +1,92 @@
+{
+ "stimulus": "i1466094492",
+ "height": 682,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 121718
+  },
+  {
+   "id": 1,
+   "label": "bench",
+   "thing": true,
+   "score": 0.718413,
+   "area_px": 142371
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.99993,
+   "area_px": 226162
+  },
+  {
+   "id": 3,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.958619,
+   "area_px": 12902
+  },
+  {
+   "id": 4,
+   "label": "window-blind",
+   "thing": false,
+   "score": 0.987963,
+   "area_px": 75949
+  },
+  {
+   "id": 5,
+   "label": "cup",
+   "thing": true,
+   "score": 0.998662,
+   "area_px": 12268
+  },
+  {
+   "id": 6,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.932803,
+   "area_px": 6520
+  },
+  {
+   "id": 7,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.947888,
+   "area_px": 25765
+  },
+  {
+   "id": 8,
+   "label": "wall-wood",
+   "thing": false,
+   "score": 0.93099,
+   "area_px": 45755
+  },
+  {
+   "id": 9,
+   "label": "food-other-merged",
+   "thing": false,
+   "score": 0.662422,
+   "area_px": 3032
+  },
+  {
+   "id": 10,
+   "label": "light",
+   "thing": false,
+   "score": 0.823815,
+   "area_px": 1441
+  },
+  {
+   "id": 11,
+   "label": "paper-merged",
+   "thing": false,
+   "score": 0.891794,
+   "area_px": 24485
+  }
+ ]
+}

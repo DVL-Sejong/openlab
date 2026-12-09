@@ -1,0 +1,113 @@
+{
+ "stimulus": "i126277076",
+ "height": 1024,
+ "width": 768,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 43779
+  },
+  {
+   "id": 1,
+   "label": "backpack",
+   "thing": true,
+   "score": 0.98714,
+   "area_px": 8537
+  },
+  {
+   "id": 2,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.951741,
+   "area_px": 26926
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.999798,
+   "area_px": 203117
+  },
+  {
+   "id": 4,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.974089,
+   "area_px": 18786
+  },
+  {
+   "id": 5,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.870727,
+   "area_px": 7130
+  },
+  {
+   "id": 6,
+   "label": "ceiling-merged",
+   "thing": false,
+   "score": 0.791035,
+   "area_px": 3378
+  },
+  {
+   "id": 7,
+   "label": "dirt-merged",
+   "thing": false,
+   "score": 0.931417,
+   "area_px": 215762
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.999011,
+   "area_px": 123927
+  },
+  {
+   "id": 9,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.982588,
+   "area_px": 3529
+  },
+  {
+   "id": 10,
+   "label": "shelf",
+   "thing": false,
+   "score": 0.537376,
+   "area_px": 5601
+  },
+  {
+   "id": 11,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.986607,
+   "area_px": 85527
+  },
+  {
+   "id": 12,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.589386,
+   "area_px": 2893
+  },
+  {
+   "id": 13,
+   "label": "window-other",
+   "thing": false,
+   "score": 0.925566,
+   "area_px": 32157
+  },
+  {
+   "id": 14,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.924599,
+   "area_px": 5383
+  }
+ ]
+}

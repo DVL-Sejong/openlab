@@ -1,0 +1,43 @@
+{
+ "stimulus": "i2083298845",
+ "height": 1024,
+ "width": 671,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 50510
+  },
+  {
+   "id": 1,
+   "label": "bowl",
+   "thing": true,
+   "score": 0.982645,
+   "area_px": 7481
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.999073,
+   "area_px": 114561
+  },
+  {
+   "id": 3,
+   "label": "rug-merged",
+   "thing": false,
+   "score": 0.96621,
+   "area_px": 189847
+  },
+  {
+   "id": 4,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.956856,
+   "area_px": 324705
+  }
+ ]
+}

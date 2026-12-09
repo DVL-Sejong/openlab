@@ -1,0 +1,197 @@
+{
+ "stimulus": "i2291750140",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 16918
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.998985,
+   "area_px": 2586
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.96925,
+   "area_px": 6873
+  },
+  {
+   "id": 3,
+   "label": "skis",
+   "thing": true,
+   "score": 0.915255,
+   "area_px": 958
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.982244,
+   "area_px": 2132
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.999204,
+   "area_px": 8298
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.998952,
+   "area_px": 10427
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.904951,
+   "area_px": 185
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.773365,
+   "area_px": 121
+  },
+  {
+   "id": 9,
+   "label": "person",
+   "thing": true,
+   "score": 0.987101,
+   "area_px": 1191
+  },
+  {
+   "id": 10,
+   "label": "snow",
+   "thing": false,
+   "score": 0.998995,
+   "area_px": 258430
+  },
+  {
+   "id": 11,
+   "label": "person",
+   "thing": true,
+   "score": 0.991251,
+   "area_px": 15338
+  },
+  {
+   "id": 12,
+   "label": "person",
+   "thing": true,
+   "score": 0.9992,
+   "area_px": 11007
+  },
+  {
+   "id": 13,
+   "label": "snowboard",
+   "thing": true,
+   "score": 0.613588,
+   "area_px": 1749
+  },
+  {
+   "id": 14,
+   "label": "skis",
+   "thing": true,
+   "score": 0.549272,
+   "area_px": 2452
+  },
+  {
+   "id": 15,
+   "label": "person",
+   "thing": true,
+   "score": 0.952606,
+   "area_px": 2096
+  },
+  {
+   "id": 16,
+   "label": "person",
+   "thing": true,
+   "score": 0.98015,
+   "area_px": 113
+  },
+  {
+   "id": 17,
+   "label": "person",
+   "thing": true,
+   "score": 0.855009,
+   "area_px": 72
+  },
+  {
+   "id": 18,
+   "label": "person",
+   "thing": true,
+   "score": 0.998617,
+   "area_px": 7817
+  },
+  {
+   "id": 19,
+   "label": "snowboard",
+   "thing": true,
+   "score": 0.982621,
+   "area_px": 319
+  },
+  {
+   "id": 20,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.967849,
+   "area_px": 16606
+  },
+  {
+   "id": 21,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.99676,
+   "area_px": 277328
+  },
+  {
+   "id": 22,
+   "label": "snowboard",
+   "thing": true,
+   "score": 0.969896,
+   "area_px": 1051
+  },
+  {
+   "id": 23,
+   "label": "skis",
+   "thing": true,
+   "score": 0.985402,
+   "area_px": 959
+  },
+  {
+   "id": 24,
+   "label": "person",
+   "thing": true,
+   "score": 0.968171,
+   "area_px": 1394
+  },
+  {
+   "id": 25,
+   "label": "person",
+   "thing": true,
+   "score": 0.774724,
+   "area_px": 1530
+  },
+  {
+   "id": 26,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.998863,
+   "area_px": 138482
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "stimulus": "istatic_indoor_mixed_img_0998",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 86509
+  },
+  {
+   "id": 1,
+   "label": "remote",
+   "thing": true,
+   "score": 0.998609,
+   "area_px": 1255
+  },
+  {
+   "id": 2,
+   "label": "couch",
+   "thing": true,
+   "score": 0.99932,
+   "area_px": 267237
+  },
+  {
+   "id": 3,
+   "label": "floor-wood",
+   "thing": false,
+   "score": 0.997016,
+   "area_px": 258273
+  },
+  {
+   "id": 4,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.850115,
+   "area_px": 2130
+  },
+  {
+   "id": 5,
+   "label": "remote",
+   "thing": true,
+   "score": 0.998372,
+   "area_px": 982
+  },
+  {
+   "id": 6,
+   "label": "stairs",
+   "thing": false,
+   "score": 0.987641,
+   "area_px": 13482
+  },
+  {
+   "id": 7,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.997942,
+   "area_px": 146703
+  },
+  {
+   "id": 8,
+   "label": "wall-wood",
+   "thing": false,
+   "score": 0.79423,
+   "area_px": 2070
+  },
+  {
+   "id": 9,
+   "label": "cabinet-merged",
+   "thing": false,
+   "score": 0.570493,
+   "area_px": 7791
+  }
+ ]
+}

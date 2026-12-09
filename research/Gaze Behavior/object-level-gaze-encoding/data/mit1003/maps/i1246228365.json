@@ -1,0 +1,36 @@
+{
+ "stimulus": "i1246228365",
+ "height": 685,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 10762
+  },
+  {
+   "id": 1,
+   "label": "elephant",
+   "thing": true,
+   "score": 0.980731,
+   "area_px": 640707
+  },
+  {
+   "id": 2,
+   "label": "wall-brick",
+   "thing": false,
+   "score": 0.986403,
+   "area_px": 41911
+  },
+  {
+   "id": 3,
+   "label": "floor-other-merged",
+   "thing": false,
+   "score": 0.94874,
+   "area_px": 8060
+  }
+ ]
+}

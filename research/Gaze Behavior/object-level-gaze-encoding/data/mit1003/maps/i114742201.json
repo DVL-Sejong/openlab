@@ -1,0 +1,134 @@
+{
+ "stimulus": "i114742201",
+ "height": 682,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 15919
+  },
+  {
+   "id": 1,
+   "label": "chair",
+   "thing": true,
+   "score": 0.994447,
+   "area_px": 2680
+  },
+  {
+   "id": 2,
+   "label": "wine glass",
+   "thing": true,
+   "score": 0.995461,
+   "area_px": 4502
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.999468,
+   "area_px": 79478
+  },
+  {
+   "id": 4,
+   "label": "cup",
+   "thing": true,
+   "score": 0.706958,
+   "area_px": 3695
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.999372,
+   "area_px": 104971
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.999815,
+   "area_px": 62405
+  },
+  {
+   "id": 7,
+   "label": "cup",
+   "thing": true,
+   "score": 0.675786,
+   "area_px": 4337
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.999682,
+   "area_px": 66213
+  },
+  {
+   "id": 9,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.995472,
+   "area_px": 90795
+  },
+  {
+   "id": 10,
+   "label": "tie",
+   "thing": true,
+   "score": 0.998533,
+   "area_px": 2619
+  },
+  {
+   "id": 11,
+   "label": "chair",
+   "thing": true,
+   "score": 0.991035,
+   "area_px": 2454
+  },
+  {
+   "id": 12,
+   "label": "wine glass",
+   "thing": true,
+   "score": 0.728793,
+   "area_px": 2333
+  },
+  {
+   "id": 13,
+   "label": "tie",
+   "thing": true,
+   "score": 0.999773,
+   "area_px": 4320
+  },
+  {
+   "id": 14,
+   "label": "food-other-merged",
+   "thing": false,
+   "score": 0.718545,
+   "area_px": 2758
+  },
+  {
+   "id": 15,
+   "label": "wine glass",
+   "thing": true,
+   "score": 0.525915,
+   "area_px": 4039
+  },
+  {
+   "id": 16,
+   "label": "curtain",
+   "thing": false,
+   "score": 0.99715,
+   "area_px": 142898
+  },
+  {
+   "id": 17,
+   "label": "window-other",
+   "thing": false,
+   "score": 0.982557,
+   "area_px": 101952
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "stimulus": "i1894296898",
+ "height": 683,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 325043
+  },
+  {
+   "id": 1,
+   "label": "chair",
+   "thing": true,
+   "score": 0.64725,
+   "area_px": 5385
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.997388,
+   "area_px": 9439
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.999935,
+   "area_px": 48414
+  },
+  {
+   "id": 4,
+   "label": "chair",
+   "thing": true,
+   "score": 0.863644,
+   "area_px": 20403
+  },
+  {
+   "id": 5,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.541422,
+   "area_px": 261905
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.595544,
+   "area_px": 975
+  },
+  {
+   "id": 7,
+   "label": "chair",
+   "thing": true,
+   "score": 0.963551,
+   "area_px": 21963
+  },
+  {
+   "id": 8,
+   "label": "chair",
+   "thing": true,
+   "score": 0.632813,
+   "area_px": 5865
+  }
+ ]
+}

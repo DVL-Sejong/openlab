@@ -1,0 +1,85 @@
+{
+ "stimulus": "i2255893801",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 3964
+  },
+  {
+   "id": 1,
+   "label": "bridge",
+   "thing": false,
+   "score": 0.965333,
+   "area_px": 13180
+  },
+  {
+   "id": 2,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.863369,
+   "area_px": 17490
+  },
+  {
+   "id": 3,
+   "label": "bird",
+   "thing": true,
+   "score": 0.993739,
+   "area_px": 179
+  },
+  {
+   "id": 4,
+   "label": "rock-merged",
+   "thing": false,
+   "score": 0.725082,
+   "area_px": 1180
+  },
+  {
+   "id": 5,
+   "label": "sea",
+   "thing": false,
+   "score": 0.998169,
+   "area_px": 63410
+  },
+  {
+   "id": 6,
+   "label": "bird",
+   "thing": true,
+   "score": 0.998322,
+   "area_px": 654
+  },
+  {
+   "id": 7,
+   "label": "car",
+   "thing": true,
+   "score": 0.988603,
+   "area_px": 533
+  },
+  {
+   "id": 8,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999752,
+   "area_px": 663352
+  },
+  {
+   "id": 9,
+   "label": "bird",
+   "thing": true,
+   "score": 0.961201,
+   "area_px": 172
+  },
+  {
+   "id": 10,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.998649,
+   "area_px": 22318
+  }
+ ]
+}

@@ -1,44 +1,10 @@
 {
- "free_viewing": {
-  "observations": 801,
-  "evaluation_set": 784,
-  "median_reference_length": 30.0,
-  "encodings": {
-   "object-level": {
-    "scored": 770,
-    "excluded": 14,
-    "nlcs": 0.7224972497249724,
-    "ned": 0.2775027502750275,
-    "jaccard": 0.6331681103970455,
-    "dtw": 3915.867112265106,
-    "frechet": 257.80482286302856
-   },
-   "majority-after": {
-    "scored": 754,
-    "excluded": 30,
-    "nlcs": 0.32432432432432434,
-    "ned": 0.6756756756756757,
-    "jaccard": 0.5781163539075637,
-    "dtw": 4722.850116347701,
-    "frechet": 263.25014171127066
-   },
-   "I-VT": {
-    "scored": 750,
-    "excluded": 34,
-    "nlcs": 0.3223072717331875,
-    "ned": 0.6782687651331719,
-    "jaccard": 0.5781163539075637,
-    "dtw": 4722.850116347701,
-    "frechet": 263.25014171127066
-   }
-  }
- },
  "visual_search": {
   "observations": 12768,
   "evaluation_set": 12552,
   "median_reference_length": 15.0,
   "encodings": {
-   "object-level": {
+   "proposed": {
     "scored": 12392,
     "excluded": 160,
     "nlcs": 0.6153846153846154,
@@ -47,7 +13,7 @@
     "dtw": 2607.5233683519023,
     "frechet": 157.73739090096106
    },
-   "majority-after": {
+   "I-VT, mode": {
     "scored": 11969,
     "excluded": 583,
     "nlcs": 0.2727272727272727,
@@ -64,6 +30,65 @@
     "jaccard": 0.7156282883994339,
     "dtw": 2960.920499785139,
     "frechet": 157.89499502381287
+   }
+  }
+ },
+ "mit1003": {
+  "observations": 15045,
+  "evaluation_set": 12922,
+  "median_reference_length": 15.0,
+  "encodings": {
+   "proposed": {
+    "scored": 12178,
+    "excluded": 744,
+    "nlcs": 0.625,
+    "ned": 0.375
+   },
+   "I-VT, mode": {
+    "scored": 11753,
+    "excluded": 1169,
+    "nlcs": 0.3448275862068966,
+    "ned": 0.6551724137931034
+   },
+   "I-VT": {
+    "scored": 11819,
+    "excluded": 1103,
+    "nlcs": 0.34782608695652173,
+    "ned": 0.6521739130434783
+   }
+  }
+ },
+ "free_viewing": {
+  "observations": 801,
+  "evaluation_set": 784,
+  "median_reference_length": 30.0,
+  "encodings": {
+   "proposed": {
+    "scored": 770,
+    "excluded": 14,
+    "nlcs": 0.7224972497249724,
+    "ned": 0.2775027502750275,
+    "jaccard": 0.6331681103970455,
+    "dtw": 3915.867112265106,
+    "frechet": 257.80482286302856
+   },
+   "I-VT, mode": {
+    "scored": 754,
+    "excluded": 30,
+    "nlcs": 0.32432432432432434,
+    "ned": 0.6756756756756757,
+    "jaccard": 0.5781163539075637,
+    "dtw": 4722.850116347701,
+    "frechet": 263.25014171127066
+   },
+   "I-VT": {
+    "scored": 750,
+    "excluded": 34,
+    "nlcs": 0.3223072717331875,
+    "ned": 0.6782687651331719,
+    "jaccard": 0.5781163539075637,
+    "dtw": 4722.850116347701,
+    "frechet": 263.25014171127066
    }
   }
  }

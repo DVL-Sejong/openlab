@@ -1,0 +1,78 @@
+{
+ "stimulus": "istatic_hotel_room_indoor_IMG_3208",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 152408
+  },
+  {
+   "id": 1,
+   "label": "sink",
+   "thing": true,
+   "score": 0.985994,
+   "area_px": 14320
+  },
+  {
+   "id": 2,
+   "label": "wall-tile",
+   "thing": false,
+   "score": 0.99718,
+   "area_px": 229747
+  },
+  {
+   "id": 3,
+   "label": "towel",
+   "thing": false,
+   "score": 0.991079,
+   "area_px": 18114
+  },
+  {
+   "id": 4,
+   "label": "floor-other-merged",
+   "thing": false,
+   "score": 0.995675,
+   "area_px": 122841
+  },
+  {
+   "id": 5,
+   "label": "counter",
+   "thing": false,
+   "score": 0.863079,
+   "area_px": 72591
+  },
+  {
+   "id": 6,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.994123,
+   "area_px": 103362
+  },
+  {
+   "id": 7,
+   "label": "mirror-stuff",
+   "thing": false,
+   "score": 0.997319,
+   "area_px": 31228
+  },
+  {
+   "id": 8,
+   "label": "cup",
+   "thing": true,
+   "score": 0.955137,
+   "area_px": 2791
+  },
+  {
+   "id": 9,
+   "label": "sink",
+   "thing": true,
+   "score": 0.987071,
+   "area_px": 39030
+  }
+ ]
+}

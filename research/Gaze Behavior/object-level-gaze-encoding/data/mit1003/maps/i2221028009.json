@@ -1,0 +1,36 @@
+{
+ "stimulus": "i2221028009",
+ "height": 1024,
+ "width": 768,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 60776
+  },
+  {
+   "id": 1,
+   "label": "sand",
+   "thing": false,
+   "score": 0.884708,
+   "area_px": 335811
+  },
+  {
+   "id": 2,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.998736,
+   "area_px": 124889
+  },
+  {
+   "id": 3,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.945955,
+   "area_px": 264956
+  }
+ ]
+}

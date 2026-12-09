@@ -1,0 +1,78 @@
+{
+ "stimulus": "i2300143227",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 85031
+  },
+  {
+   "id": 1,
+   "label": "mountain-merged",
+   "thing": false,
+   "score": 0.822488,
+   "area_px": 506
+  },
+  {
+   "id": 2,
+   "label": "wall-brick",
+   "thing": false,
+   "score": 0.978225,
+   "area_px": 304352
+  },
+  {
+   "id": 3,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.762579,
+   "area_px": 14952
+  },
+  {
+   "id": 4,
+   "label": "door-stuff",
+   "thing": false,
+   "score": 0.916043,
+   "area_px": 13084
+  },
+  {
+   "id": 5,
+   "label": "car",
+   "thing": true,
+   "score": 0.880707,
+   "area_px": 298
+  },
+  {
+   "id": 6,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.962125,
+   "area_px": 188618
+  },
+  {
+   "id": 7,
+   "label": "house",
+   "thing": false,
+   "score": 0.94523,
+   "area_px": 94735
+  },
+  {
+   "id": 8,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999045,
+   "area_px": 83226
+  },
+  {
+   "id": 9,
+   "label": "light",
+   "thing": false,
+   "score": 0.940508,
+   "area_px": 1630
+  }
+ ]
+}

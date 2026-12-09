@@ -1,0 +1,36 @@
+{
+ "stimulus": "i2301460189",
+ "height": 796,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 205507
+  },
+  {
+   "id": 1,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.577805,
+   "area_px": 296916
+  },
+  {
+   "id": 2,
+   "label": "sandwich",
+   "thing": true,
+   "score": 0.934431,
+   "area_px": 209291
+  },
+  {
+   "id": 3,
+   "label": "food-other-merged",
+   "thing": false,
+   "score": 0.939915,
+   "area_px": 103390
+  }
+ ]
+}

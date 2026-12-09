@@ -1,0 +1,57 @@
+{
+ "stimulus": "istatic_outdoor_road_mallorca_spain_IMG_0642",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 4003
+  },
+  {
+   "id": 1,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.98262,
+   "area_px": 19338
+  },
+  {
+   "id": 2,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.983423,
+   "area_px": 44732
+  },
+  {
+   "id": 3,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.930174,
+   "area_px": 3583
+  },
+  {
+   "id": 4,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999338,
+   "area_px": 517253
+  },
+  {
+   "id": 5,
+   "label": "mountain-merged",
+   "thing": false,
+   "score": 0.978439,
+   "area_px": 2442
+  },
+  {
+   "id": 6,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.963816,
+   "area_px": 195081
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "stimulus": "i1560309298",
+ "height": 677,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 13463
+  },
+  {
+   "id": 1,
+   "label": "chair",
+   "thing": true,
+   "score": 0.96457,
+   "area_px": 6778
+  },
+  {
+   "id": 2,
+   "label": "dog",
+   "thing": true,
+   "score": 0.99922,
+   "area_px": 60994
+  },
+  {
+   "id": 3,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.996141,
+   "area_px": 244552
+  },
+  {
+   "id": 4,
+   "label": "backpack",
+   "thing": true,
+   "score": 0.99601,
+   "area_px": 40138
+  },
+  {
+   "id": 5,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.991909,
+   "area_px": 322144
+  },
+  {
+   "id": 6,
+   "label": "chair",
+   "thing": true,
+   "score": 0.953692,
+   "area_px": 5179
+  }
+ ]
+}

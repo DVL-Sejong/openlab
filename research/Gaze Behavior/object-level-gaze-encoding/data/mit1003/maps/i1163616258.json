@@ -1,0 +1,57 @@
+{
+ "stimulus": "i1163616258",
+ "height": 683,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 10216
+  },
+  {
+   "id": 1,
+   "label": "ceiling-merged",
+   "thing": false,
+   "score": 0.981878,
+   "area_px": 168584
+  },
+  {
+   "id": 2,
+   "label": "stairs",
+   "thing": false,
+   "score": 0.990693,
+   "area_px": 36824
+  },
+  {
+   "id": 3,
+   "label": "wall-wood",
+   "thing": false,
+   "score": 0.926327,
+   "area_px": 456095
+  },
+  {
+   "id": 4,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.642041,
+   "area_px": 5436
+  },
+  {
+   "id": 5,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.850664,
+   "area_px": 15099
+  },
+  {
+   "id": 6,
+   "label": "window-other",
+   "thing": false,
+   "score": 0.915873,
+   "area_px": 7138
+  }
+ ]
+}

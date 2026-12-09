@@ -1,0 +1,106 @@
+{
+ "stimulus": "i161629560",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 12283
+  },
+  {
+   "id": 1,
+   "label": "bowl",
+   "thing": true,
+   "score": 0.940111,
+   "area_px": 8776
+  },
+  {
+   "id": 2,
+   "label": "hot dog",
+   "thing": true,
+   "score": 0.944955,
+   "area_px": 23084
+  },
+  {
+   "id": 3,
+   "label": "broccoli",
+   "thing": true,
+   "score": 0.99233,
+   "area_px": 35972
+  },
+  {
+   "id": 4,
+   "label": "bowl",
+   "thing": true,
+   "score": 0.906426,
+   "area_px": 19043
+  },
+  {
+   "id": 5,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.994421,
+   "area_px": 22691
+  },
+  {
+   "id": 6,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.954148,
+   "area_px": 512660
+  },
+  {
+   "id": 7,
+   "label": "knife",
+   "thing": true,
+   "score": 0.997817,
+   "area_px": 20070
+  },
+  {
+   "id": 8,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.931268,
+   "area_px": 5616
+  },
+  {
+   "id": 9,
+   "label": "floor-other-merged",
+   "thing": false,
+   "score": 0.973665,
+   "area_px": 17699
+  },
+  {
+   "id": 10,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.922897,
+   "area_px": 46181
+  },
+  {
+   "id": 11,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.994135,
+   "area_px": 26646
+  },
+  {
+   "id": 12,
+   "label": "hot dog",
+   "thing": true,
+   "score": 0.980316,
+   "area_px": 28415
+  },
+  {
+   "id": 13,
+   "label": "fork",
+   "thing": true,
+   "score": 0.966799,
+   "area_px": 7296
+  }
+ ]
+}

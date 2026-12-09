@@ -1,0 +1,113 @@
+{
+ "stimulus": "i2172150551",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 1583
+  },
+  {
+   "id": 1,
+   "label": "bird",
+   "thing": true,
+   "score": 0.974332,
+   "area_px": 2775
+  },
+  {
+   "id": 2,
+   "label": "bird",
+   "thing": true,
+   "score": 0.663946,
+   "area_px": 479
+  },
+  {
+   "id": 3,
+   "label": "bird",
+   "thing": true,
+   "score": 0.989364,
+   "area_px": 1937
+  },
+  {
+   "id": 4,
+   "label": "bird",
+   "thing": true,
+   "score": 0.99031,
+   "area_px": 3216
+  },
+  {
+   "id": 5,
+   "label": "bird",
+   "thing": true,
+   "score": 0.922358,
+   "area_px": 10733
+  },
+  {
+   "id": 6,
+   "label": "bird",
+   "thing": true,
+   "score": 0.604701,
+   "area_px": 1739
+  },
+  {
+   "id": 7,
+   "label": "bird",
+   "thing": true,
+   "score": 0.995154,
+   "area_px": 38401
+  },
+  {
+   "id": 8,
+   "label": "bird",
+   "thing": true,
+   "score": 0.93261,
+   "area_px": 1724
+  },
+  {
+   "id": 9,
+   "label": "wall-wood",
+   "thing": false,
+   "score": 0.945418,
+   "area_px": 281214
+  },
+  {
+   "id": 10,
+   "label": "bird",
+   "thing": true,
+   "score": 0.929488,
+   "area_px": 1844
+  },
+  {
+   "id": 11,
+   "label": "bird",
+   "thing": true,
+   "score": 0.989599,
+   "area_px": 2415
+  },
+  {
+   "id": 12,
+   "label": "bird",
+   "thing": true,
+   "score": 0.973061,
+   "area_px": 1833
+  },
+  {
+   "id": 13,
+   "label": "bird",
+   "thing": true,
+   "score": 0.958659,
+   "area_px": 1500
+  },
+  {
+   "id": 14,
+   "label": "paper-merged",
+   "thing": false,
+   "score": 0.614157,
+   "area_px": 435039
+  }
+ ]
+}

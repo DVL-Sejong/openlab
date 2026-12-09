@@ -1,0 +1,155 @@
+{
+ "stimulus": "i2281390926",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 40093
+  },
+  {
+   "id": 1,
+   "label": "truck",
+   "thing": true,
+   "score": 0.694915,
+   "area_px": 3850
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.974533,
+   "area_px": 2101
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.891361,
+   "area_px": 509
+  },
+  {
+   "id": 4,
+   "label": "car",
+   "thing": true,
+   "score": 0.982967,
+   "area_px": 281494
+  },
+  {
+   "id": 5,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.85205,
+   "area_px": 29355
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.984604,
+   "area_px": 438
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.997852,
+   "area_px": 3285
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.998591,
+   "area_px": 6065
+  },
+  {
+   "id": 9,
+   "label": "ceiling-merged",
+   "thing": false,
+   "score": 0.981392,
+   "area_px": 164665
+  },
+  {
+   "id": 10,
+   "label": "person",
+   "thing": true,
+   "score": 0.968039,
+   "area_px": 782
+  },
+  {
+   "id": 11,
+   "label": "person",
+   "thing": true,
+   "score": 0.999453,
+   "area_px": 10903
+  },
+  {
+   "id": 12,
+   "label": "person",
+   "thing": true,
+   "score": 0.982298,
+   "area_px": 675
+  },
+  {
+   "id": 13,
+   "label": "car",
+   "thing": true,
+   "score": 0.884431,
+   "area_px": 1697
+  },
+  {
+   "id": 14,
+   "label": "person",
+   "thing": true,
+   "score": 0.952835,
+   "area_px": 236
+  },
+  {
+   "id": 15,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.828281,
+   "area_px": 164053
+  },
+  {
+   "id": 16,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.950773,
+   "area_px": 40419
+  },
+  {
+   "id": 17,
+   "label": "truck",
+   "thing": true,
+   "score": 0.960828,
+   "area_px": 27509
+  },
+  {
+   "id": 18,
+   "label": "car",
+   "thing": true,
+   "score": 0.803961,
+   "area_px": 462
+  },
+  {
+   "id": 19,
+   "label": "truck",
+   "thing": true,
+   "score": 0.825195,
+   "area_px": 7344
+  },
+  {
+   "id": 20,
+   "label": "person",
+   "thing": true,
+   "score": 0.982902,
+   "area_px": 497
+  }
+ ]
+}

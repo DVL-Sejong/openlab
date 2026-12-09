@@ -1,0 +1,288 @@
+{
+ "stimulus": "i2244097646",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 80178
+  },
+  {
+   "id": 1,
+   "label": "chair",
+   "thing": true,
+   "score": 0.994067,
+   "area_px": 4970
+  },
+  {
+   "id": 2,
+   "label": "cake",
+   "thing": true,
+   "score": 0.930643,
+   "area_px": 1547
+  },
+  {
+   "id": 3,
+   "label": "cup",
+   "thing": true,
+   "score": 0.886473,
+   "area_px": 4968
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.983774,
+   "area_px": 22391
+  },
+  {
+   "id": 5,
+   "label": "cup",
+   "thing": true,
+   "score": 0.994603,
+   "area_px": 6184
+  },
+  {
+   "id": 6,
+   "label": "bowl",
+   "thing": true,
+   "score": 0.992958,
+   "area_px": 5747
+  },
+  {
+   "id": 7,
+   "label": "cup",
+   "thing": true,
+   "score": 0.987503,
+   "area_px": 1209
+  },
+  {
+   "id": 8,
+   "label": "cake",
+   "thing": true,
+   "score": 0.883817,
+   "area_px": 1175
+  },
+  {
+   "id": 9,
+   "label": "spoon",
+   "thing": true,
+   "score": 0.979197,
+   "area_px": 356
+  },
+  {
+   "id": 10,
+   "label": "person",
+   "thing": true,
+   "score": 0.999486,
+   "area_px": 16270
+  },
+  {
+   "id": 11,
+   "label": "chair",
+   "thing": true,
+   "score": 0.995598,
+   "area_px": 3739
+  },
+  {
+   "id": 12,
+   "label": "person",
+   "thing": true,
+   "score": 0.99975,
+   "area_px": 32128
+  },
+  {
+   "id": 13,
+   "label": "person",
+   "thing": true,
+   "score": 0.999717,
+   "area_px": 80835
+  },
+  {
+   "id": 14,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.987543,
+   "area_px": 167204
+  },
+  {
+   "id": 15,
+   "label": "cup",
+   "thing": true,
+   "score": 0.997615,
+   "area_px": 3149
+  },
+  {
+   "id": 16,
+   "label": "person",
+   "thing": true,
+   "score": 0.980185,
+   "area_px": 4717
+  },
+  {
+   "id": 17,
+   "label": "wall-tile",
+   "thing": false,
+   "score": 0.661544,
+   "area_px": 8173
+  },
+  {
+   "id": 18,
+   "label": "vase",
+   "thing": true,
+   "score": 0.546475,
+   "area_px": 586
+  },
+  {
+   "id": 19,
+   "label": "person",
+   "thing": true,
+   "score": 0.999787,
+   "area_px": 41323
+  },
+  {
+   "id": 20,
+   "label": "cup",
+   "thing": true,
+   "score": 0.986779,
+   "area_px": 4631
+  },
+  {
+   "id": 21,
+   "label": "cup",
+   "thing": true,
+   "score": 0.999108,
+   "area_px": 4309
+  },
+  {
+   "id": 22,
+   "label": "cup",
+   "thing": true,
+   "score": 0.994994,
+   "area_px": 1603
+  },
+  {
+   "id": 23,
+   "label": "cup",
+   "thing": true,
+   "score": 0.730431,
+   "area_px": 1568
+  },
+  {
+   "id": 24,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.959458,
+   "area_px": 2572
+  },
+  {
+   "id": 25,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.994236,
+   "area_px": 113393
+  },
+  {
+   "id": 26,
+   "label": "wall-wood",
+   "thing": false,
+   "score": 0.786085,
+   "area_px": 4952
+  },
+  {
+   "id": 27,
+   "label": "person",
+   "thing": true,
+   "score": 0.998786,
+   "area_px": 24989
+  },
+  {
+   "id": 28,
+   "label": "cake",
+   "thing": true,
+   "score": 0.910396,
+   "area_px": 1080
+  },
+  {
+   "id": 29,
+   "label": "chair",
+   "thing": true,
+   "score": 0.994999,
+   "area_px": 5624
+  },
+  {
+   "id": 30,
+   "label": "bowl",
+   "thing": true,
+   "score": 0.974788,
+   "area_px": 3893
+  },
+  {
+   "id": 31,
+   "label": "cup",
+   "thing": true,
+   "score": 0.999176,
+   "area_px": 3105
+  },
+  {
+   "id": 32,
+   "label": "cup",
+   "thing": true,
+   "score": 0.983727,
+   "area_px": 7850
+  },
+  {
+   "id": 33,
+   "label": "counter",
+   "thing": false,
+   "score": 0.93837,
+   "area_px": 12895
+  },
+  {
+   "id": 34,
+   "label": "shelf",
+   "thing": false,
+   "score": 0.977193,
+   "area_px": 66290
+  },
+  {
+   "id": 35,
+   "label": "donut",
+   "thing": true,
+   "score": 0.643939,
+   "area_px": 899
+  },
+  {
+   "id": 36,
+   "label": "light",
+   "thing": false,
+   "score": 0.508994,
+   "area_px": 10041
+  },
+  {
+   "id": 37,
+   "label": "spoon",
+   "thing": true,
+   "score": 0.982467,
+   "area_px": 227
+  },
+  {
+   "id": 38,
+   "label": "paper-merged",
+   "thing": false,
+   "score": 0.891491,
+   "area_px": 21038
+  },
+  {
+   "id": 39,
+   "label": "chair",
+   "thing": true,
+   "score": 0.985081,
+   "area_px": 8624
+  }
+ ]
+}

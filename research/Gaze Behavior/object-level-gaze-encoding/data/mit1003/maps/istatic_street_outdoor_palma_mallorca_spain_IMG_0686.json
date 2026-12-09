@@ -1,0 +1,155 @@
+{
+ "stimulus": "istatic_street_outdoor_palma_mallorca_spain_IMG_0686",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 4753
+  },
+  {
+   "id": 1,
+   "label": "car",
+   "thing": true,
+   "score": 0.997079,
+   "area_px": 2807
+  },
+  {
+   "id": 2,
+   "label": "car",
+   "thing": true,
+   "score": 0.998717,
+   "area_px": 12978
+  },
+  {
+   "id": 3,
+   "label": "car",
+   "thing": true,
+   "score": 0.999479,
+   "area_px": 23269
+  },
+  {
+   "id": 4,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.997772,
+   "area_px": 131904
+  },
+  {
+   "id": 5,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.997145,
+   "area_px": 54982
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.957161,
+   "area_px": 179
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.919122,
+   "area_px": 182
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.984119,
+   "area_px": 246
+  },
+  {
+   "id": 9,
+   "label": "car",
+   "thing": true,
+   "score": 0.996529,
+   "area_px": 6999
+  },
+  {
+   "id": 10,
+   "label": "person",
+   "thing": true,
+   "score": 0.975426,
+   "area_px": 510
+  },
+  {
+   "id": 11,
+   "label": "car",
+   "thing": true,
+   "score": 0.995691,
+   "area_px": 1728
+  },
+  {
+   "id": 12,
+   "label": "road",
+   "thing": false,
+   "score": 0.992041,
+   "area_px": 20568
+  },
+  {
+   "id": 13,
+   "label": "car",
+   "thing": true,
+   "score": 0.999371,
+   "area_px": 7541
+  },
+  {
+   "id": 14,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.994847,
+   "area_px": 137936
+  },
+  {
+   "id": 15,
+   "label": "car",
+   "thing": true,
+   "score": 0.998041,
+   "area_px": 9997
+  },
+  {
+   "id": 16,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.979281,
+   "area_px": 26674
+  },
+  {
+   "id": 17,
+   "label": "stop sign",
+   "thing": true,
+   "score": 0.975851,
+   "area_px": 614
+  },
+  {
+   "id": 18,
+   "label": "car",
+   "thing": true,
+   "score": 0.968448,
+   "area_px": 2469
+  },
+  {
+   "id": 19,
+   "label": "car",
+   "thing": true,
+   "score": 0.99731,
+   "area_px": 1028
+  },
+  {
+   "id": 20,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.999244,
+   "area_px": 339068
+  }
+ ]
+}

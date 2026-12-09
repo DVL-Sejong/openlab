@@ -1,0 +1,36 @@
+{
+ "stimulus": "i2132553812",
+ "height": 1024,
+ "width": 577,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 66901
+  },
+  {
+   "id": 1,
+   "label": "flower",
+   "thing": false,
+   "score": 0.967043,
+   "area_px": 248101
+  },
+  {
+   "id": 2,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.817554,
+   "area_px": 3209
+  },
+  {
+   "id": 3,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.821667,
+   "area_px": 272637
+  }
+ ]
+}

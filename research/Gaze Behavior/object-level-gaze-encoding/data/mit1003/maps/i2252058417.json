@@ -1,0 +1,64 @@
+{
+ "stimulus": "i2252058417",
+ "height": 1024,
+ "width": 768,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 43255
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.998162,
+   "area_px": 117185
+  },
+  {
+   "id": 2,
+   "label": "ceiling-merged",
+   "thing": false,
+   "score": 0.988262,
+   "area_px": 78075
+  },
+  {
+   "id": 3,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.996793,
+   "area_px": 178206
+  },
+  {
+   "id": 4,
+   "label": "cabinet-merged",
+   "thing": false,
+   "score": 0.983874,
+   "area_px": 14408
+  },
+  {
+   "id": 5,
+   "label": "tv",
+   "thing": true,
+   "score": 0.989844,
+   "area_px": 39088
+  },
+  {
+   "id": 6,
+   "label": "cat",
+   "thing": true,
+   "score": 0.999854,
+   "area_px": 211386
+  },
+  {
+   "id": 7,
+   "label": "shelf",
+   "thing": false,
+   "score": 0.96562,
+   "area_px": 104829
+  }
+ ]
+}

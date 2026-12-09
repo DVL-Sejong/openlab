@@ -1,0 +1,134 @@
+{
+ "stimulus": "i1217995119",
+ "height": 681,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 39767
+  },
+  {
+   "id": 1,
+   "label": "book",
+   "thing": true,
+   "score": 0.742191,
+   "area_px": 4466
+  },
+  {
+   "id": 2,
+   "label": "book",
+   "thing": true,
+   "score": 0.908461,
+   "area_px": 1729
+  },
+  {
+   "id": 3,
+   "label": "book",
+   "thing": true,
+   "score": 0.890116,
+   "area_px": 1911
+  },
+  {
+   "id": 4,
+   "label": "bed",
+   "thing": true,
+   "score": 0.962015,
+   "area_px": 196732
+  },
+  {
+   "id": 5,
+   "label": "book",
+   "thing": true,
+   "score": 0.926505,
+   "area_px": 1583
+  },
+  {
+   "id": 6,
+   "label": "book",
+   "thing": true,
+   "score": 0.892825,
+   "area_px": 239
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.999653,
+   "area_px": 17426
+  },
+  {
+   "id": 8,
+   "label": "book",
+   "thing": true,
+   "score": 0.984863,
+   "area_px": 6844
+  },
+  {
+   "id": 9,
+   "label": "book",
+   "thing": true,
+   "score": 0.858944,
+   "area_px": 1685
+  },
+  {
+   "id": 10,
+   "label": "rug-merged",
+   "thing": false,
+   "score": 0.994858,
+   "area_px": 292930
+  },
+  {
+   "id": 11,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.992523,
+   "area_px": 68346
+  },
+  {
+   "id": 12,
+   "label": "book",
+   "thing": true,
+   "score": 0.929481,
+   "area_px": 1324
+  },
+  {
+   "id": 13,
+   "label": "book",
+   "thing": true,
+   "score": 0.96575,
+   "area_px": 3738
+  },
+  {
+   "id": 14,
+   "label": "shelf",
+   "thing": false,
+   "score": 0.980363,
+   "area_px": 52910
+  },
+  {
+   "id": 15,
+   "label": "book",
+   "thing": true,
+   "score": 0.883618,
+   "area_px": 2102
+  },
+  {
+   "id": 16,
+   "label": "book",
+   "thing": true,
+   "score": 0.976477,
+   "area_px": 2224
+  },
+  {
+   "id": 17,
+   "label": "book",
+   "thing": true,
+   "score": 0.919774,
+   "area_px": 1388
+  }
+ ]
+}

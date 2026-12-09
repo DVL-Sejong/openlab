@@ -1,0 +1,43 @@
+{
+ "stimulus": "i2299034477",
+ "height": 683,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 3277
+  },
+  {
+   "id": 1,
+   "label": "sea",
+   "thing": false,
+   "score": 0.996135,
+   "area_px": 18916
+  },
+  {
+   "id": 2,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.986583,
+   "area_px": 236488
+  },
+  {
+   "id": 3,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.998891,
+   "area_px": 245435
+  },
+  {
+   "id": 4,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.91,
+   "area_px": 195276
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "stimulus": "i1677421979",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 118398
+  },
+  {
+   "id": 1,
+   "label": "car",
+   "thing": true,
+   "score": 0.996055,
+   "area_px": 1684
+  },
+  {
+   "id": 2,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.999002,
+   "area_px": 22665
+  },
+  {
+   "id": 3,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.978658,
+   "area_px": 295867
+  },
+  {
+   "id": 4,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.968442,
+   "area_px": 4643
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.999915,
+   "area_px": 37346
+  },
+  {
+   "id": 6,
+   "label": "traffic light",
+   "thing": true,
+   "score": 0.996041,
+   "area_px": 4857
+  },
+  {
+   "id": 7,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.988167,
+   "area_px": 2459
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.975697,
+   "area_px": 255
+  },
+  {
+   "id": 9,
+   "label": "car",
+   "thing": true,
+   "score": 0.997923,
+   "area_px": 8992
+  },
+  {
+   "id": 10,
+   "label": "traffic light",
+   "thing": true,
+   "score": 0.983029,
+   "area_px": 883
+  },
+  {
+   "id": 11,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.943264,
+   "area_px": 223911
+  },
+  {
+   "id": 12,
+   "label": "car",
+   "thing": true,
+   "score": 0.930978,
+   "area_px": 177
+  },
+  {
+   "id": 13,
+   "label": "car",
+   "thing": true,
+   "score": 0.996597,
+   "area_px": 2947
+  },
+  {
+   "id": 14,
+   "label": "traffic light",
+   "thing": true,
+   "score": 0.995749,
+   "area_px": 1066
+  },
+  {
+   "id": 15,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.998725,
+   "area_px": 6930
+  },
+  {
+   "id": 16,
+   "label": "car",
+   "thing": true,
+   "score": 0.983821,
+   "area_px": 646
+  },
+  {
+   "id": 17,
+   "label": "bench",
+   "thing": true,
+   "score": 0.998298,
+   "area_px": 52706
+  }
+ ]
+}

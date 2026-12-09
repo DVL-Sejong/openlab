@@ -1,0 +1,155 @@
+{
+ "stimulus": "i2255800269",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 59179
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.892491,
+   "area_px": 1045
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.98856,
+   "area_px": 17117
+  },
+  {
+   "id": 3,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.989932,
+   "area_px": 396528
+  },
+  {
+   "id": 4,
+   "label": "snow",
+   "thing": false,
+   "score": 0.930115,
+   "area_px": 1055
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.900131,
+   "area_px": 1119
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.994972,
+   "area_px": 3658
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.995724,
+   "area_px": 5356
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.956025,
+   "area_px": 31209
+  },
+  {
+   "id": 9,
+   "label": "backpack",
+   "thing": true,
+   "score": 0.912325,
+   "area_px": 228
+  },
+  {
+   "id": 10,
+   "label": "person",
+   "thing": true,
+   "score": 0.996608,
+   "area_px": 8391
+  },
+  {
+   "id": 11,
+   "label": "person",
+   "thing": true,
+   "score": 0.985913,
+   "area_px": 9677
+  },
+  {
+   "id": 12,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.95573,
+   "area_px": 742
+  },
+  {
+   "id": 13,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.977542,
+   "area_px": 118841
+  },
+  {
+   "id": 14,
+   "label": "person",
+   "thing": true,
+   "score": 0.960773,
+   "area_px": 1102
+  },
+  {
+   "id": 15,
+   "label": "backpack",
+   "thing": true,
+   "score": 0.978289,
+   "area_px": 689
+  },
+  {
+   "id": 16,
+   "label": "stairs",
+   "thing": false,
+   "score": 0.961702,
+   "area_px": 31963
+  },
+  {
+   "id": 17,
+   "label": "person",
+   "thing": true,
+   "score": 0.970793,
+   "area_px": 9028
+  },
+  {
+   "id": 18,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999534,
+   "area_px": 88166
+  },
+  {
+   "id": 19,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.963075,
+   "area_px": 883
+  },
+  {
+   "id": 20,
+   "label": "backpack",
+   "thing": true,
+   "score": 0.847927,
+   "area_px": 456
+  }
+ ]
+}

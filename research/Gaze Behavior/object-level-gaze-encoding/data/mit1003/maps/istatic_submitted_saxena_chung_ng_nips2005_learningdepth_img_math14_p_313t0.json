@@ -1,0 +1,64 @@
+{
+ "stimulus": "istatic_submitted_saxena_chung_ng_nips2005_learningdepth_img_math14_p_313t0",
+ "height": 1024,
+ "width": 768,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 17375
+  },
+  {
+   "id": 1,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.93076,
+   "area_px": 16635
+  },
+  {
+   "id": 2,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.96525,
+   "area_px": 24779
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.988194,
+   "area_px": 622
+  },
+  {
+   "id": 4,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.976464,
+   "area_px": 768
+  },
+  {
+   "id": 5,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.963275,
+   "area_px": 101261
+  },
+  {
+   "id": 6,
+   "label": "dirt-merged",
+   "thing": false,
+   "score": 0.94055,
+   "area_px": 200094
+  },
+  {
+   "id": 7,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.999548,
+   "area_px": 424898
+  }
+ ]
+}

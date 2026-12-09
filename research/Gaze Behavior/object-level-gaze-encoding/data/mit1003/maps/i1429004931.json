@@ -1,0 +1,78 @@
+{
+ "stimulus": "i1429004931",
+ "height": 794,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 7846
+  },
+  {
+   "id": 1,
+   "label": "backpack",
+   "thing": true,
+   "score": 0.968038,
+   "area_px": 16524
+  },
+  {
+   "id": 2,
+   "label": "dog",
+   "thing": true,
+   "score": 0.99738,
+   "area_px": 26885
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.99947,
+   "area_px": 31382
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.999863,
+   "area_px": 35462
+  },
+  {
+   "id": 5,
+   "label": "road",
+   "thing": false,
+   "score": 0.910673,
+   "area_px": 224769
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.999783,
+   "area_px": 10239
+  },
+  {
+   "id": 7,
+   "label": "dog",
+   "thing": true,
+   "score": 0.997829,
+   "area_px": 10229
+  },
+  {
+   "id": 8,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.978538,
+   "area_px": 63007
+  },
+  {
+   "id": 9,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.995277,
+   "area_px": 386713
+  }
+ ]
+}

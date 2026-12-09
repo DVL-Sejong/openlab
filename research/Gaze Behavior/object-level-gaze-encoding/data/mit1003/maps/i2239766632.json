@@ -1,0 +1,127 @@
+{
+ "stimulus": "i2239766632",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 158501
+  },
+  {
+   "id": 1,
+   "label": "truck",
+   "thing": true,
+   "score": 0.943243,
+   "area_px": 22442
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.879144,
+   "area_px": 176
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.939792,
+   "area_px": 167
+  },
+  {
+   "id": 4,
+   "label": "car",
+   "thing": true,
+   "score": 0.99594,
+   "area_px": 16099
+  },
+  {
+   "id": 5,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.993177,
+   "area_px": 143286
+  },
+  {
+   "id": 6,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.581058,
+   "area_px": 288
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.999778,
+   "area_px": 2127
+  },
+  {
+   "id": 8,
+   "label": "umbrella",
+   "thing": true,
+   "score": 0.893112,
+   "area_px": 49
+  },
+  {
+   "id": 9,
+   "label": "person",
+   "thing": true,
+   "score": 0.947287,
+   "area_px": 143
+  },
+  {
+   "id": 10,
+   "label": "person",
+   "thing": true,
+   "score": 0.994796,
+   "area_px": 246
+  },
+  {
+   "id": 11,
+   "label": "road",
+   "thing": false,
+   "score": 0.932064,
+   "area_px": 93730
+  },
+  {
+   "id": 12,
+   "label": "person",
+   "thing": true,
+   "score": 0.999638,
+   "area_px": 15270
+  },
+  {
+   "id": 13,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.940456,
+   "area_px": 3215
+  },
+  {
+   "id": 14,
+   "label": "umbrella",
+   "thing": true,
+   "score": 0.890159,
+   "area_px": 117
+  },
+  {
+   "id": 15,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.998859,
+   "area_px": 245219
+  },
+  {
+   "id": 16,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.99913,
+   "area_px": 85357
+  }
+ ]
+}

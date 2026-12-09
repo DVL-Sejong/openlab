@@ -1,0 +1,99 @@
+{
+ "stimulus": "i107724041",
+ "height": 683,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 244607
+  },
+  {
+   "id": 1,
+   "label": "banner",
+   "thing": false,
+   "score": 0.85306,
+   "area_px": 7636
+  },
+  {
+   "id": 2,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.990914,
+   "area_px": 73568
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.998579,
+   "area_px": 1340
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.996343,
+   "area_px": 1655
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.999933,
+   "area_px": 16655
+  },
+  {
+   "id": 6,
+   "label": "towel",
+   "thing": false,
+   "score": 0.804079,
+   "area_px": 83023
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.999739,
+   "area_px": 4081
+  },
+  {
+   "id": 8,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.962808,
+   "area_px": 12431
+  },
+  {
+   "id": 9,
+   "label": "road",
+   "thing": false,
+   "score": 0.86424,
+   "area_px": 909
+  },
+  {
+   "id": 10,
+   "label": "car",
+   "thing": true,
+   "score": 0.906662,
+   "area_px": 1442
+  },
+  {
+   "id": 11,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.9992,
+   "area_px": 175118
+  },
+  {
+   "id": 12,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.998555,
+   "area_px": 76927
+  }
+ ]
+}

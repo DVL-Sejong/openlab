@@ -1,0 +1,29 @@
+{
+ "stimulus": "i1295626324",
+ "height": 676,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 6918
+  },
+  {
+   "id": 1,
+   "label": "bear",
+   "thing": true,
+   "score": 0.688818,
+   "area_px": 364193
+  },
+  {
+   "id": 2,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.96945,
+   "area_px": 321113
+  }
+ ]
+}

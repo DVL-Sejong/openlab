@@ -1,0 +1,64 @@
+{
+ "stimulus": "i2197862712",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 41316
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.999884,
+   "area_px": 176958
+  },
+  {
+   "id": 2,
+   "label": "wall-tile",
+   "thing": false,
+   "score": 0.983781,
+   "area_px": 92116
+  },
+  {
+   "id": 3,
+   "label": "chair",
+   "thing": true,
+   "score": 0.998879,
+   "area_px": 355468
+  },
+  {
+   "id": 4,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.569661,
+   "area_px": 58948
+  },
+  {
+   "id": 5,
+   "label": "wall-wood",
+   "thing": false,
+   "score": 0.954382,
+   "area_px": 43373
+  },
+  {
+   "id": 6,
+   "label": "cup",
+   "thing": true,
+   "score": 0.992837,
+   "area_px": 7935
+  },
+  {
+   "id": 7,
+   "label": "light",
+   "thing": false,
+   "score": 0.813427,
+   "area_px": 10318
+  }
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "stimulus": "i2132410530",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 194747
+  },
+  {
+   "id": 1,
+   "label": "remote",
+   "thing": true,
+   "score": 0.972475,
+   "area_px": 713
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.999482,
+   "area_px": 29853
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.999833,
+   "area_px": 85618
+  },
+  {
+   "id": 4,
+   "label": "floor-wood",
+   "thing": false,
+   "score": 0.993097,
+   "area_px": 154735
+  },
+  {
+   "id": 5,
+   "label": "book",
+   "thing": true,
+   "score": 0.837158,
+   "area_px": 575
+  },
+  {
+   "id": 6,
+   "label": "cardboard",
+   "thing": false,
+   "score": 0.905866,
+   "area_px": 5822
+  },
+  {
+   "id": 7,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.959035,
+   "area_px": 33058
+  },
+  {
+   "id": 8,
+   "label": "door-stuff",
+   "thing": false,
+   "score": 0.996241,
+   "area_px": 38923
+  },
+  {
+   "id": 9,
+   "label": "window-blind",
+   "thing": false,
+   "score": 0.981022,
+   "area_px": 20770
+  },
+  {
+   "id": 10,
+   "label": "person",
+   "thing": true,
+   "score": 0.999841,
+   "area_px": 32681
+  },
+  {
+   "id": 11,
+   "label": "cup",
+   "thing": true,
+   "score": 0.959431,
+   "area_px": 2549
+  },
+  {
+   "id": 12,
+   "label": "couch",
+   "thing": true,
+   "score": 0.87332,
+   "area_px": 16935
+  },
+  {
+   "id": 13,
+   "label": "rug-merged",
+   "thing": false,
+   "score": 0.87104,
+   "area_px": 849
+  },
+  {
+   "id": 14,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.997077,
+   "area_px": 75507
+  },
+  {
+   "id": 15,
+   "label": "book",
+   "thing": true,
+   "score": 0.811789,
+   "area_px": 481
+  },
+  {
+   "id": 16,
+   "label": "book",
+   "thing": true,
+   "score": 0.860707,
+   "area_px": 414
+  },
+  {
+   "id": 17,
+   "label": "cabinet-merged",
+   "thing": false,
+   "score": 0.702474,
+   "area_px": 18600
+  },
+  {
+   "id": 18,
+   "label": "tv",
+   "thing": true,
+   "score": 0.99255,
+   "area_px": 30918
+  },
+  {
+   "id": 19,
+   "label": "shelf",
+   "thing": false,
+   "score": 0.981612,
+   "area_px": 41947
+  },
+  {
+   "id": 20,
+   "label": "book",
+   "thing": true,
+   "score": 0.832265,
+   "area_px": 453
+  },
+  {
+   "id": 21,
+   "label": "cake",
+   "thing": true,
+   "score": 0.868036,
+   "area_px": 284
+  }
+ ]
+}

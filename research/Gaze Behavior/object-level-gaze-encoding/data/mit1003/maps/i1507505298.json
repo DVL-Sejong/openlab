@@ -1,0 +1,71 @@
+{
+ "stimulus": "i1507505298",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 60961
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.864328,
+   "area_px": 105
+  },
+  {
+   "id": 2,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.995413,
+   "area_px": 237292
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.973421,
+   "area_px": 232
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.973663,
+   "area_px": 282
+  },
+  {
+   "id": 5,
+   "label": "floor-other-merged",
+   "thing": false,
+   "score": 0.945652,
+   "area_px": 457857
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.985581,
+   "area_px": 363
+  },
+  {
+   "id": 7,
+   "label": "stairs",
+   "thing": false,
+   "score": 0.966937,
+   "area_px": 3937
+  },
+  {
+   "id": 8,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.996179,
+   "area_px": 25403
+  }
+ ]
+}

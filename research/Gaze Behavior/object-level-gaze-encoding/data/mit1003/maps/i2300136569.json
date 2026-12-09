@@ -1,0 +1,127 @@
+{
+ "stimulus": "i2300136569",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 66522
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.998589,
+   "area_px": 69117
+  },
+  {
+   "id": 2,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.825148,
+   "area_px": 1724
+  },
+  {
+   "id": 3,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.984689,
+   "area_px": 60616
+  },
+  {
+   "id": 4,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.98789,
+   "area_px": 12366
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.998167,
+   "area_px": 65462
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.999158,
+   "area_px": 76798
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.999452,
+   "area_px": 57463
+  },
+  {
+   "id": 8,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.969471,
+   "area_px": 175100
+  },
+  {
+   "id": 9,
+   "label": "person",
+   "thing": true,
+   "score": 0.995379,
+   "area_px": 58910
+  },
+  {
+   "id": 10,
+   "label": "person",
+   "thing": true,
+   "score": 0.983075,
+   "area_px": 3635
+  },
+  {
+   "id": 11,
+   "label": "person",
+   "thing": true,
+   "score": 0.955598,
+   "area_px": 4964
+  },
+  {
+   "id": 12,
+   "label": "person",
+   "thing": true,
+   "score": 0.995754,
+   "area_px": 10786
+  },
+  {
+   "id": 13,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.894055,
+   "area_px": 9183
+  },
+  {
+   "id": 14,
+   "label": "person",
+   "thing": true,
+   "score": 0.996779,
+   "area_px": 6787
+  },
+  {
+   "id": 15,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.998332,
+   "area_px": 102428
+  },
+  {
+   "id": 16,
+   "label": "light",
+   "thing": false,
+   "score": 0.988389,
+   "area_px": 4571
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 # Released detectors
 
-The paper compares the object-level encoder with five coordinate-level strategies. I-VT is `encode_coordinate_level` of `olgaze`. The other four are released detectors, and this folder runs them as they were run for the paper: with the published code and weights, without retraining.
+The paper compares the proposed encoder with five coordinate-level strategies. I-VT is `encode_coordinate_level` of `olgaze`. The other four are released detectors, and this folder runs them as they were run for the paper: with the published code and weights, without retraining.
 
 | Detector | Repository | Commit | Model |
 |---|---|---|---|
@@ -31,26 +31,31 @@ python3 baselines/run_detector.py cnn_blstm visual_search --model path/to/model.
 python3 baselines/evaluate_detectors.py visual_search
 ```
 
-`run_detector.py` writes the fixation events of every observation to `baselines/output/<detector>/<recording>/`. `evaluate_detectors.py` gives each event the unit under its position, scores the sequences against the reference and compares the result with `expected/detectors.json`:
+`mit1003` in place of `visual_search` runs the detectors on the MIT1003 recording.
 
-| Detector | Scored | LCS |
-|---|---:|---:|
-| REMoDNaV | 11,472 | 0.214 |
-| U'n'Eye | 12,139 | 0.300 |
-| gazeNet | 11,808 | 0.222 |
-| 1D CNN-BLSTM | 11,827 | 0.225 |
+`run_detector.py` writes the fixation events of every observation to `baselines/output/<detector>/<recording>/`. `evaluate_detectors.py` gives each event the unit under its position, scores the sequences against the reference sequence and compares the result with `expected/detectors.json`:
+
+| Detector | Visual search, scored | LCS | MIT1003, scored | LCS |
+|---|---:|---:|---:|---:|
+| REMoDNaV | 11,472 | 0.214 | 11,201 | 0.294 |
+| U'n'Eye | 12,139 | 0.300 | 12,048 | 0.400 |
+| gazeNet | 11,808 | 0.222 | 11,406 | 0.308 |
+| 1D CNN-BLSTM | 11,827 | 0.225 | 11,310 | 0.308 |
 
 `--limit 100` runs the first 100 observations. `--python` and `--exe` name an interpreter or the `remodnav` executable when the environments are somewhere else.
 
 ## Settings
 
-| | Free viewing | Visual search |
-|---|---|---|
-| Sampling rate given to REMoDNaV and U'n'Eye | 33.37 Hz | 239.98 Hz |
-| Savitzky–Golay length of REMoDNaV | 0.0899 s | 0.0208 s |
-| Pixels per degree | 61.5 | 34.04 |
+| | Visual search | MIT1003 | Free viewing at 30 Hz |
+|---|---|---|---|
+| Sampling rate given to REMoDNaV and U'n'Eye | 239.98 Hz | 240 Hz | 33.37 Hz |
+| Savitzky–Golay length of REMoDNaV | 0.0208 s | 0.0208 s | 0.0899 s |
+| Pixels per degree | 34.04 | 36.14 | 61.5 |
+| Frame | 800 × 600 | 1024 × 768 | 1920 × 1080 |
+| Viewing distance | 750 mm | 609.6 mm | 650 mm |
 
-- **Sampling rate.** REMoDNaV and U'n'Eye receive the rate given by the median interval between samples. gazeNet derives the rate from the timestamps. The 1D CNN-BLSTM takes no rate.
+- **Sampling rate.** REMoDNaV and U'n'Eye receive the rate given by the median interval between samples, and 240 Hz for the MIT1003 recording, whose samples carry no timestamps. gazeNet derives the rate from the timestamps. The 1D CNN-BLSTM takes no rate.
+- **Frame.** The center of the frame is the origin of the angles passed to gazeNet, and the frame and the viewing distance are the screen metadata of the 1D CNN-BLSTM. The MIT1003 stimuli differ in size, and their most frequent size is used as the frame.
 - **REMoDNaV.** All parameters are the defaults of the library except the length of the Savitzky–Golay filter. The library accepts a length only when it covers an odd number of samples greater than two, which the default of 0.019 s does at neither rate, so the nearest admissible length is used. Coordinates are passed in pixels with the size of a pixel in degrees.
 - **U'n'Eye.** Coordinates are passed in degrees. Observations of fewer than 25 samples get no prediction.
 - **gazeNet.** Coordinates are passed in degrees from the center of the stimulus, as in the data preparation of the repository. The script of the repository keeps only samples with an event label, so the label is set on every valid sample.

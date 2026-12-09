@@ -1,0 +1,134 @@
+{
+ "stimulus": "i2275159166",
+ "height": 681,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 59552
+  },
+  {
+   "id": 1,
+   "label": "chair",
+   "thing": true,
+   "score": 0.949623,
+   "area_px": 44124
+  },
+  {
+   "id": 2,
+   "label": "cup",
+   "thing": true,
+   "score": 0.989086,
+   "area_px": 2427
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.736991,
+   "area_px": 31441
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.933294,
+   "area_px": 2485
+  },
+  {
+   "id": 5,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.709194,
+   "area_px": 36206
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.978309,
+   "area_px": 4223
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.999946,
+   "area_px": 319414
+  },
+  {
+   "id": 8,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.991644,
+   "area_px": 81803
+  },
+  {
+   "id": 9,
+   "label": "person",
+   "thing": true,
+   "score": 0.988007,
+   "area_px": 24608
+  },
+  {
+   "id": 10,
+   "label": "person",
+   "thing": true,
+   "score": 0.91683,
+   "area_px": 11772
+  },
+  {
+   "id": 11,
+   "label": "cup",
+   "thing": true,
+   "score": 0.999005,
+   "area_px": 12895
+  },
+  {
+   "id": 12,
+   "label": "person",
+   "thing": true,
+   "score": 0.941027,
+   "area_px": 1513
+  },
+  {
+   "id": 13,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.93675,
+   "area_px": 6449
+  },
+  {
+   "id": 14,
+   "label": "cup",
+   "thing": true,
+   "score": 0.999043,
+   "area_px": 8886
+  },
+  {
+   "id": 15,
+   "label": "cup",
+   "thing": true,
+   "score": 0.995957,
+   "area_px": 4605
+  },
+  {
+   "id": 16,
+   "label": "light",
+   "thing": false,
+   "score": 0.603292,
+   "area_px": 1446
+  },
+  {
+   "id": 17,
+   "label": "paper-merged",
+   "thing": false,
+   "score": 0.916317,
+   "area_px": 43495
+  }
+ ]
+}

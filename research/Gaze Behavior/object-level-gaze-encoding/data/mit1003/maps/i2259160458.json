@@ -1,0 +1,36 @@
+{
+ "stimulus": "i2259160458",
+ "height": 1024,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 914545
+  },
+  {
+   "id": 1,
+   "label": "bed",
+   "thing": true,
+   "score": 0.928961,
+   "area_px": 41798
+  },
+  {
+   "id": 2,
+   "label": "bed",
+   "thing": true,
+   "score": 0.983342,
+   "area_px": 39617
+  },
+  {
+   "id": 3,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.997265,
+   "area_px": 52616
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "stimulus": "i2284956309",
+ "height": 680,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 128710
+  },
+  {
+   "id": 1,
+   "label": "water-other",
+   "thing": false,
+   "score": 0.978089,
+   "area_px": 165705
+  },
+  {
+   "id": 2,
+   "label": "snow",
+   "thing": false,
+   "score": 0.992638,
+   "area_px": 37312
+  },
+  {
+   "id": 3,
+   "label": "rock-merged",
+   "thing": false,
+   "score": 0.987412,
+   "area_px": 118868
+  },
+  {
+   "id": 4,
+   "label": "dirt-merged",
+   "thing": false,
+   "score": 0.886873,
+   "area_px": 33313
+  },
+  {
+   "id": 5,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.995526,
+   "area_px": 212412
+  }
+ ]
+}

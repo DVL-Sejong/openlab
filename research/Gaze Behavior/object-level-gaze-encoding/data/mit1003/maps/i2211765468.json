@@ -1,0 +1,71 @@
+{
+ "stimulus": "i2211765468",
+ "height": 681,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 4240
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.999654,
+   "area_px": 1629
+  },
+  {
+   "id": 2,
+   "label": "sea",
+   "thing": false,
+   "score": 0.99572,
+   "area_px": 16673
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.999505,
+   "area_px": 2809
+  },
+  {
+   "id": 4,
+   "label": "sand",
+   "thing": false,
+   "score": 0.998328,
+   "area_px": 334298
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.99937,
+   "area_px": 2938
+  },
+  {
+   "id": 6,
+   "label": "frisbee",
+   "thing": true,
+   "score": 0.512839,
+   "area_px": 164
+  },
+  {
+   "id": 7,
+   "label": "house",
+   "thing": false,
+   "score": 0.894729,
+   "area_px": 4230
+  },
+  {
+   "id": 8,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.99896,
+   "area_px": 330363
+  }
+ ]
+}

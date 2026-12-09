@@ -1,0 +1,85 @@
+{
+ "stimulus": "i2131629177",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 187647
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.999881,
+   "area_px": 135088
+  },
+  {
+   "id": 2,
+   "label": "book",
+   "thing": true,
+   "score": 0.942487,
+   "area_px": 18301
+  },
+  {
+   "id": 3,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.951607,
+   "area_px": 5006
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.999381,
+   "area_px": 184283
+  },
+  {
+   "id": 5,
+   "label": "laptop",
+   "thing": true,
+   "score": 0.996353,
+   "area_px": 20734
+  },
+  {
+   "id": 6,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.994939,
+   "area_px": 44521
+  },
+  {
+   "id": 7,
+   "label": "cabinet-merged",
+   "thing": false,
+   "score": 0.534198,
+   "area_px": 17980
+  },
+  {
+   "id": 8,
+   "label": "book",
+   "thing": true,
+   "score": 0.977492,
+   "area_px": 6352
+  },
+  {
+   "id": 9,
+   "label": "curtain",
+   "thing": false,
+   "score": 0.996144,
+   "area_px": 98227
+  },
+  {
+   "id": 10,
+   "label": "window-other",
+   "thing": false,
+   "score": 0.985483,
+   "area_px": 68293
+  }
+ ]
+}

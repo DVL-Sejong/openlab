@@ -1,0 +1,43 @@
+{
+ "stimulus": "i2268807436",
+ "height": 683,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 96000
+  },
+  {
+   "id": 1,
+   "label": "sand",
+   "thing": false,
+   "score": 0.911767,
+   "area_px": 174398
+  },
+  {
+   "id": 2,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.516851,
+   "area_px": 63026
+  },
+  {
+   "id": 3,
+   "label": "rock-merged",
+   "thing": false,
+   "score": 0.985255,
+   "area_px": 162604
+  },
+  {
+   "id": 4,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.753295,
+   "area_px": 203364
+  }
+ ]
+}

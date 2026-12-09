@@ -1,0 +1,113 @@
+{
+ "stimulus": "i1346278050",
+ "height": 1024,
+ "width": 768,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 7113
+  },
+  {
+   "id": 1,
+   "label": "boat",
+   "thing": true,
+   "score": 0.998489,
+   "area_px": 4294
+  },
+  {
+   "id": 2,
+   "label": "boat",
+   "thing": true,
+   "score": 0.998843,
+   "area_px": 20605
+  },
+  {
+   "id": 3,
+   "label": "boat",
+   "thing": true,
+   "score": 0.996728,
+   "area_px": 22329
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.605254,
+   "area_px": 143
+  },
+  {
+   "id": 5,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.985125,
+   "area_px": 498495
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.98314,
+   "area_px": 259
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.984861,
+   "area_px": 220
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.988862,
+   "area_px": 391
+  },
+  {
+   "id": 9,
+   "label": "boat",
+   "thing": true,
+   "score": 0.989108,
+   "area_px": 524
+  },
+  {
+   "id": 10,
+   "label": "river",
+   "thing": false,
+   "score": 0.959269,
+   "area_px": 151381
+  },
+  {
+   "id": 11,
+   "label": "boat",
+   "thing": true,
+   "score": 0.996698,
+   "area_px": 935
+  },
+  {
+   "id": 12,
+   "label": "boat",
+   "thing": true,
+   "score": 0.994374,
+   "area_px": 473
+  },
+  {
+   "id": 13,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.997913,
+   "area_px": 78810
+  },
+  {
+   "id": 14,
+   "label": "boat",
+   "thing": true,
+   "score": 0.983314,
+   "area_px": 460
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "stimulus": "i104880109",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 36523
+  },
+  {
+   "id": 1,
+   "label": "suitcase",
+   "thing": true,
+   "score": 0.980618,
+   "area_px": 2579
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.991492,
+   "area_px": 2403
+  },
+  {
+   "id": 3,
+   "label": "suitcase",
+   "thing": true,
+   "score": 0.986563,
+   "area_px": 3513
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.995578,
+   "area_px": 1393
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.987991,
+   "area_px": 538
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.998767,
+   "area_px": 2507
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.998984,
+   "area_px": 2082
+  },
+  {
+   "id": 8,
+   "label": "sand",
+   "thing": false,
+   "score": 0.992875,
+   "area_px": 93522
+  },
+  {
+   "id": 9,
+   "label": "person",
+   "thing": true,
+   "score": 0.996903,
+   "area_px": 2270
+  },
+  {
+   "id": 10,
+   "label": "person",
+   "thing": true,
+   "score": 0.998956,
+   "area_px": 2138
+  },
+  {
+   "id": 11,
+   "label": "car",
+   "thing": true,
+   "score": 0.958875,
+   "area_px": 12084
+  },
+  {
+   "id": 12,
+   "label": "rug-merged",
+   "thing": false,
+   "score": 0.990958,
+   "area_px": 295491
+  },
+  {
+   "id": 13,
+   "label": "suitcase",
+   "thing": true,
+   "score": 0.94089,
+   "area_px": 7046
+  },
+  {
+   "id": 14,
+   "label": "person",
+   "thing": true,
+   "score": 0.996865,
+   "area_px": 2526
+  },
+  {
+   "id": 15,
+   "label": "house",
+   "thing": false,
+   "score": 0.936443,
+   "area_px": 62156
+  },
+  {
+   "id": 16,
+   "label": "car",
+   "thing": true,
+   "score": 0.970718,
+   "area_px": 9295
+  },
+  {
+   "id": 17,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999613,
+   "area_px": 191857
+  },
+  {
+   "id": 18,
+   "label": "suitcase",
+   "thing": true,
+   "score": 0.794062,
+   "area_px": 3951
+  },
+  {
+   "id": 19,
+   "label": "tent",
+   "thing": false,
+   "score": 0.992778,
+   "area_px": 52558
+  }
+ ]
+}

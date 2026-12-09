@@ -1,0 +1,36 @@
+{
+ "stimulus": "istatic_houses_boston_2005_IMG_4024",
+ "height": 1024,
+ "width": 768,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 32984
+  },
+  {
+   "id": 1,
+   "label": "ceiling-merged",
+   "thing": false,
+   "score": 0.981679,
+   "area_px": 193602
+  },
+  {
+   "id": 2,
+   "label": "stairs",
+   "thing": false,
+   "score": 0.992597,
+   "area_px": 138597
+  },
+  {
+   "id": 3,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.993,
+   "area_px": 421249
+  }
+ ]
+}

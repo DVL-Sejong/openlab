@@ -1,0 +1,36 @@
+{
+ "stimulus": "i1791248749",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 374000
+  },
+  {
+   "id": 1,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.944868,
+   "area_px": 104649
+  },
+  {
+   "id": 2,
+   "label": "wall-wood",
+   "thing": false,
+   "score": 0.753528,
+   "area_px": 266152
+  },
+  {
+   "id": 3,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.820731,
+   "area_px": 41631
+  }
+ ]
+}

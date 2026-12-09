@@ -1,0 +1,176 @@
+{
+ "stimulus": "i245864757",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 121523
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.946264,
+   "area_px": 565
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.96566,
+   "area_px": 877
+  },
+  {
+   "id": 3,
+   "label": "chair",
+   "thing": true,
+   "score": 0.997957,
+   "area_px": 6835
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.998948,
+   "area_px": 16116
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.999796,
+   "area_px": 42215
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.999914,
+   "area_px": 53660
+  },
+  {
+   "id": 7,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.952557,
+   "area_px": 15184
+  },
+  {
+   "id": 8,
+   "label": "chair",
+   "thing": true,
+   "score": 0.981148,
+   "area_px": 4208
+  },
+  {
+   "id": 9,
+   "label": "floor-wood",
+   "thing": false,
+   "score": 0.992736,
+   "area_px": 46321
+  },
+  {
+   "id": 10,
+   "label": "ceiling-merged",
+   "thing": false,
+   "score": 0.978823,
+   "area_px": 56458
+  },
+  {
+   "id": 11,
+   "label": "window-blind",
+   "thing": false,
+   "score": 0.869355,
+   "area_px": 29891
+  },
+  {
+   "id": 12,
+   "label": "person",
+   "thing": true,
+   "score": 0.999908,
+   "area_px": 42682
+  },
+  {
+   "id": 13,
+   "label": "person",
+   "thing": true,
+   "score": 0.999167,
+   "area_px": 50072
+  },
+  {
+   "id": 14,
+   "label": "person",
+   "thing": true,
+   "score": 0.935998,
+   "area_px": 361
+  },
+  {
+   "id": 15,
+   "label": "clock",
+   "thing": true,
+   "score": 0.97475,
+   "area_px": 2607
+  },
+  {
+   "id": 16,
+   "label": "person",
+   "thing": true,
+   "score": 0.560729,
+   "area_px": 586
+  },
+  {
+   "id": 17,
+   "label": "chair",
+   "thing": true,
+   "score": 0.616031,
+   "area_px": 4156
+  },
+  {
+   "id": 18,
+   "label": "person",
+   "thing": true,
+   "score": 0.946604,
+   "area_px": 486
+  },
+  {
+   "id": 19,
+   "label": "person",
+   "thing": true,
+   "score": 0.998854,
+   "area_px": 10067
+  },
+  {
+   "id": 20,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.970387,
+   "area_px": 73013
+  },
+  {
+   "id": 21,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.998004,
+   "area_px": 153558
+  },
+  {
+   "id": 22,
+   "label": "chair",
+   "thing": true,
+   "score": 0.990189,
+   "area_px": 3314
+  },
+  {
+   "id": 23,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.997128,
+   "area_px": 51677
+  }
+ ]
+}

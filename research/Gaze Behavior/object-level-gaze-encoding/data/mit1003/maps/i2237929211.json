@@ -1,0 +1,22 @@
+{
+ "stimulus": "i2237929211",
+ "height": 1024,
+ "width": 798,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 540472
+  },
+  {
+   "id": 1,
+   "label": "stairs",
+   "thing": false,
+   "score": 0.805361,
+   "area_px": 276680
+  }
+ ]
+}

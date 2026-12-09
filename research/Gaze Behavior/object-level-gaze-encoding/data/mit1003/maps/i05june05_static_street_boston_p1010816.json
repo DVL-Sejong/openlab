@@ -1,0 +1,183 @@
+{
+ "stimulus": "i05june05_static_street_boston_p1010816",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 14953
+  },
+  {
+   "id": 1,
+   "label": "car",
+   "thing": true,
+   "score": 0.960861,
+   "area_px": 250
+  },
+  {
+   "id": 2,
+   "label": "car",
+   "thing": true,
+   "score": 0.922206,
+   "area_px": 406
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.871386,
+   "area_px": 142
+  },
+  {
+   "id": 4,
+   "label": "car",
+   "thing": true,
+   "score": 0.951422,
+   "area_px": 754
+  },
+  {
+   "id": 5,
+   "label": "car",
+   "thing": true,
+   "score": 0.999052,
+   "area_px": 10127
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.908772,
+   "area_px": 148
+  },
+  {
+   "id": 7,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.99527,
+   "area_px": 136760
+  },
+  {
+   "id": 8,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.99657,
+   "area_px": 24520
+  },
+  {
+   "id": 9,
+   "label": "person",
+   "thing": true,
+   "score": 0.988781,
+   "area_px": 198
+  },
+  {
+   "id": 10,
+   "label": "person",
+   "thing": true,
+   "score": 0.964354,
+   "area_px": 252
+  },
+  {
+   "id": 11,
+   "label": "person",
+   "thing": true,
+   "score": 0.829546,
+   "area_px": 148
+  },
+  {
+   "id": 12,
+   "label": "car",
+   "thing": true,
+   "score": 0.894419,
+   "area_px": 205
+  },
+  {
+   "id": 13,
+   "label": "road",
+   "thing": false,
+   "score": 0.996475,
+   "area_px": 185324
+  },
+  {
+   "id": 14,
+   "label": "person",
+   "thing": true,
+   "score": 0.98148,
+   "area_px": 150
+  },
+  {
+   "id": 15,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.993705,
+   "area_px": 44875
+  },
+  {
+   "id": 16,
+   "label": "stairs",
+   "thing": false,
+   "score": 0.940266,
+   "area_px": 5714
+  },
+  {
+   "id": 17,
+   "label": "wall-stone",
+   "thing": false,
+   "score": 0.946914,
+   "area_px": 21880
+  },
+  {
+   "id": 18,
+   "label": "person",
+   "thing": true,
+   "score": 0.948369,
+   "area_px": 138
+  },
+  {
+   "id": 19,
+   "label": "car",
+   "thing": true,
+   "score": 0.604366,
+   "area_px": 151
+  },
+  {
+   "id": 20,
+   "label": "car",
+   "thing": true,
+   "score": 0.888598,
+   "area_px": 475
+  },
+  {
+   "id": 21,
+   "label": "truck",
+   "thing": true,
+   "score": 0.962145,
+   "area_px": 1293
+  },
+  {
+   "id": 22,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.98807,
+   "area_px": 30275
+  },
+  {
+   "id": 23,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.997135,
+   "area_px": 219953
+  },
+  {
+   "id": 24,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.99899,
+   "area_px": 87341
+  }
+ ]
+}

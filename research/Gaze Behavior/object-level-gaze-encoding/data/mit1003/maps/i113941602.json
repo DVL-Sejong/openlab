@@ -1,0 +1,78 @@
+{
+ "stimulus": "i113941602",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 21483
+  },
+  {
+   "id": 1,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.994508,
+   "area_px": 365946
+  },
+  {
+   "id": 2,
+   "label": "truck",
+   "thing": true,
+   "score": 0.996969,
+   "area_px": 38599
+  },
+  {
+   "id": 3,
+   "label": "mountain-merged",
+   "thing": false,
+   "score": 0.874563,
+   "area_px": 1678
+  },
+  {
+   "id": 4,
+   "label": "road",
+   "thing": false,
+   "score": 0.994948,
+   "area_px": 215709
+  },
+  {
+   "id": 5,
+   "label": "truck",
+   "thing": true,
+   "score": 0.953071,
+   "area_px": 15143
+  },
+  {
+   "id": 6,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.950118,
+   "area_px": 10798
+  },
+  {
+   "id": 7,
+   "label": "truck",
+   "thing": true,
+   "score": 0.775169,
+   "area_px": 2481
+  },
+  {
+   "id": 8,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.998622,
+   "area_px": 106561
+  },
+  {
+   "id": 9,
+   "label": "roof",
+   "thing": false,
+   "score": 0.916157,
+   "area_px": 8034
+  }
+ ]
+}

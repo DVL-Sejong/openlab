@@ -1,0 +1,120 @@
+{
+ "stimulus": "i104267087",
+ "height": 1024,
+ "width": 768,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 6173
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.737351,
+   "area_px": 68
+  },
+  {
+   "id": 2,
+   "label": "cow",
+   "thing": true,
+   "score": 0.997546,
+   "area_px": 412
+  },
+  {
+   "id": 3,
+   "label": "cow",
+   "thing": true,
+   "score": 0.982582,
+   "area_px": 368
+  },
+  {
+   "id": 4,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.929265,
+   "area_px": 177660
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.898231,
+   "area_px": 95
+  },
+  {
+   "id": 6,
+   "label": "water-other",
+   "thing": false,
+   "score": 0.890692,
+   "area_px": 281387
+  },
+  {
+   "id": 7,
+   "label": "cow",
+   "thing": true,
+   "score": 0.999441,
+   "area_px": 1014
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.783921,
+   "area_px": 75
+  },
+  {
+   "id": 9,
+   "label": "cow",
+   "thing": true,
+   "score": 0.998307,
+   "area_px": 651
+  },
+  {
+   "id": 10,
+   "label": "house",
+   "thing": false,
+   "score": 0.934153,
+   "area_px": 3057
+  },
+  {
+   "id": 11,
+   "label": "cow",
+   "thing": true,
+   "score": 0.982392,
+   "area_px": 429
+  },
+  {
+   "id": 12,
+   "label": "cow",
+   "thing": true,
+   "score": 0.977226,
+   "area_px": 333
+  },
+  {
+   "id": 13,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999178,
+   "area_px": 186217
+  },
+  {
+   "id": 14,
+   "label": "cow",
+   "thing": true,
+   "score": 0.96449,
+   "area_px": 661
+  },
+  {
+   "id": 15,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.996997,
+   "area_px": 127832
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "stimulus": "i2236128403",
+ "height": 1024,
+ "width": 683,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 101696
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.999872,
+   "area_px": 327259
+  },
+  {
+   "id": 2,
+   "label": "door-stuff",
+   "thing": false,
+   "score": 0.952328,
+   "area_px": 37224
+  },
+  {
+   "id": 3,
+   "label": "rug-merged",
+   "thing": false,
+   "score": 0.997494,
+   "area_px": 118010
+  },
+  {
+   "id": 4,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.990198,
+   "area_px": 36147
+  },
+  {
+   "id": 5,
+   "label": "cabinet-merged",
+   "thing": false,
+   "score": 0.906001,
+   "area_px": 15990
+  },
+  {
+   "id": 6,
+   "label": "couch",
+   "thing": true,
+   "score": 0.818237,
+   "area_px": 63066
+  }
+ ]
+}

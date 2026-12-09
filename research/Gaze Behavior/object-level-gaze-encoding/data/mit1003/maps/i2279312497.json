@@ -1,0 +1,99 @@
+{
+ "stimulus": "i2279312497",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 14461
+  },
+  {
+   "id": 1,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.921543,
+   "area_px": 73126
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.999924,
+   "area_px": 133799
+  },
+  {
+   "id": 3,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.934128,
+   "area_px": 17887
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.9998,
+   "area_px": 95742
+  },
+  {
+   "id": 5,
+   "label": "wine glass",
+   "thing": true,
+   "score": 0.99931,
+   "area_px": 6402
+  },
+  {
+   "id": 6,
+   "label": "cell phone",
+   "thing": true,
+   "score": 0.799466,
+   "area_px": 2523
+  },
+  {
+   "id": 7,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.983786,
+   "area_px": 77286
+  },
+  {
+   "id": 8,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999382,
+   "area_px": 126742
+  },
+  {
+   "id": 9,
+   "label": "dirt-merged",
+   "thing": false,
+   "score": 0.898208,
+   "area_px": 36042
+  },
+  {
+   "id": 10,
+   "label": "wine glass",
+   "thing": true,
+   "score": 0.963352,
+   "area_px": 2872
+  },
+  {
+   "id": 11,
+   "label": "mountain-merged",
+   "thing": false,
+   "score": 0.978763,
+   "area_px": 6205
+  },
+  {
+   "id": 12,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.992203,
+   "area_px": 193345
+  }
+ ]
+}

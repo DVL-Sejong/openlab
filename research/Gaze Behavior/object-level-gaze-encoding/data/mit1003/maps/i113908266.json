@@ -1,0 +1,316 @@
+{
+ "stimulus": "i113908266",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 22298
+  },
+  {
+   "id": 1,
+   "label": "car",
+   "thing": true,
+   "score": 0.850714,
+   "area_px": 594
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.98039,
+   "area_px": 415
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.994578,
+   "area_px": 752
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.990529,
+   "area_px": 407
+  },
+  {
+   "id": 5,
+   "label": "car",
+   "thing": true,
+   "score": 0.810519,
+   "area_px": 252
+  },
+  {
+   "id": 6,
+   "label": "car",
+   "thing": true,
+   "score": 0.990673,
+   "area_px": 660
+  },
+  {
+   "id": 7,
+   "label": "car",
+   "thing": true,
+   "score": 0.998649,
+   "area_px": 1670
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.98827,
+   "area_px": 962
+  },
+  {
+   "id": 9,
+   "label": "car",
+   "thing": true,
+   "score": 0.909424,
+   "area_px": 232
+  },
+  {
+   "id": 10,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.989363,
+   "area_px": 86148
+  },
+  {
+   "id": 11,
+   "label": "traffic light",
+   "thing": true,
+   "score": 0.983864,
+   "area_px": 686
+  },
+  {
+   "id": 12,
+   "label": "person",
+   "thing": true,
+   "score": 0.996636,
+   "area_px": 1621
+  },
+  {
+   "id": 13,
+   "label": "truck",
+   "thing": true,
+   "score": 0.784727,
+   "area_px": 1046
+  },
+  {
+   "id": 14,
+   "label": "person",
+   "thing": true,
+   "score": 0.967027,
+   "area_px": 286
+  },
+  {
+   "id": 15,
+   "label": "person",
+   "thing": true,
+   "score": 0.954465,
+   "area_px": 390
+  },
+  {
+   "id": 16,
+   "label": "person",
+   "thing": true,
+   "score": 0.999745,
+   "area_px": 27031
+  },
+  {
+   "id": 17,
+   "label": "person",
+   "thing": true,
+   "score": 0.975519,
+   "area_px": 772
+  },
+  {
+   "id": 18,
+   "label": "car",
+   "thing": true,
+   "score": 0.9882,
+   "area_px": 421
+  },
+  {
+   "id": 19,
+   "label": "person",
+   "thing": true,
+   "score": 0.969979,
+   "area_px": 244
+  },
+  {
+   "id": 20,
+   "label": "cardboard",
+   "thing": false,
+   "score": 0.990462,
+   "area_px": 114838
+  },
+  {
+   "id": 21,
+   "label": "person",
+   "thing": true,
+   "score": 0.860538,
+   "area_px": 106
+  },
+  {
+   "id": 22,
+   "label": "person",
+   "thing": true,
+   "score": 0.999767,
+   "area_px": 73330
+  },
+  {
+   "id": 23,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.909614,
+   "area_px": 259
+  },
+  {
+   "id": 24,
+   "label": "road",
+   "thing": false,
+   "score": 0.99549,
+   "area_px": 165698
+  },
+  {
+   "id": 25,
+   "label": "person",
+   "thing": true,
+   "score": 0.999387,
+   "area_px": 3395
+  },
+  {
+   "id": 26,
+   "label": "traffic light",
+   "thing": true,
+   "score": 0.997153,
+   "area_px": 1730
+  },
+  {
+   "id": 27,
+   "label": "traffic light",
+   "thing": true,
+   "score": 0.9965,
+   "area_px": 512
+  },
+  {
+   "id": 28,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.985562,
+   "area_px": 15266
+  },
+  {
+   "id": 29,
+   "label": "person",
+   "thing": true,
+   "score": 0.955553,
+   "area_px": 252
+  },
+  {
+   "id": 30,
+   "label": "person",
+   "thing": true,
+   "score": 0.996327,
+   "area_px": 1928
+  },
+  {
+   "id": 31,
+   "label": "person",
+   "thing": true,
+   "score": 0.610649,
+   "area_px": 166
+  },
+  {
+   "id": 32,
+   "label": "car",
+   "thing": true,
+   "score": 0.770126,
+   "area_px": 162
+  },
+  {
+   "id": 33,
+   "label": "car",
+   "thing": true,
+   "score": 0.975579,
+   "area_px": 3036
+  },
+  {
+   "id": 34,
+   "label": "traffic light",
+   "thing": true,
+   "score": 0.998612,
+   "area_px": 1336
+  },
+  {
+   "id": 35,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.942692,
+   "area_px": 7099
+  },
+  {
+   "id": 36,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999531,
+   "area_px": 221373
+  },
+  {
+   "id": 37,
+   "label": "cup",
+   "thing": true,
+   "score": 0.560652,
+   "area_px": 1809
+  },
+  {
+   "id": 38,
+   "label": "car",
+   "thing": true,
+   "score": 0.966465,
+   "area_px": 712
+  },
+  {
+   "id": 39,
+   "label": "backpack",
+   "thing": true,
+   "score": 0.958869,
+   "area_px": 1638
+  },
+  {
+   "id": 40,
+   "label": "traffic light",
+   "thing": true,
+   "score": 0.996786,
+   "area_px": 1015
+  },
+  {
+   "id": 41,
+   "label": "car",
+   "thing": true,
+   "score": 0.892946,
+   "area_px": 135
+  },
+  {
+   "id": 42,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.99355,
+   "area_px": 23506
+  },
+  {
+   "id": 43,
+   "label": "car",
+   "thing": true,
+   "score": 0.848145,
+   "area_px": 244
+  }
+ ]
+}

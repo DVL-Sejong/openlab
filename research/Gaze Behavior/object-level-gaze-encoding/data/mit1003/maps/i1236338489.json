@@ -1,0 +1,120 @@
+{
+ "stimulus": "i1236338489",
+ "height": 683,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 12583
+  },
+  {
+   "id": 1,
+   "label": "truck",
+   "thing": true,
+   "score": 0.886366,
+   "area_px": 760
+  },
+  {
+   "id": 2,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.992986,
+   "area_px": 370443
+  },
+  {
+   "id": 3,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.988347,
+   "area_px": 6081
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.985812,
+   "area_px": 676
+  },
+  {
+   "id": 5,
+   "label": "road",
+   "thing": false,
+   "score": 0.998711,
+   "area_px": 75172
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.875178,
+   "area_px": 325
+  },
+  {
+   "id": 7,
+   "label": "truck",
+   "thing": true,
+   "score": 0.994717,
+   "area_px": 28734
+  },
+  {
+   "id": 8,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.993135,
+   "area_px": 15811
+  },
+  {
+   "id": 9,
+   "label": "truck",
+   "thing": true,
+   "score": 0.966576,
+   "area_px": 7873
+  },
+  {
+   "id": 10,
+   "label": "person",
+   "thing": true,
+   "score": 0.703615,
+   "area_px": 114
+  },
+  {
+   "id": 11,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.998895,
+   "area_px": 128696
+  },
+  {
+   "id": 12,
+   "label": "car",
+   "thing": true,
+   "score": 0.998422,
+   "area_px": 3031
+  },
+  {
+   "id": 13,
+   "label": "tent",
+   "thing": false,
+   "score": 0.977195,
+   "area_px": 10663
+  },
+  {
+   "id": 14,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.998561,
+   "area_px": 34394
+  },
+  {
+   "id": 15,
+   "label": "truck",
+   "thing": true,
+   "score": 0.948202,
+   "area_px": 4036
+  }
+ ]
+}

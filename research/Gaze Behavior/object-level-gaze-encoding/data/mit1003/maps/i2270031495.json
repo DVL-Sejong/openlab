@@ -1,0 +1,43 @@
+{
+ "stimulus": "i2270031495",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 14397
+  },
+  {
+   "id": 1,
+   "label": "pizza",
+   "thing": true,
+   "score": 0.99966,
+   "area_px": 527953
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.941559,
+   "area_px": 11854
+  },
+  {
+   "id": 3,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.961055,
+   "area_px": 218780
+  },
+  {
+   "id": 4,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.917039,
+   "area_px": 13448
+  }
+ ]
+}

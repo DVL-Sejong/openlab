@@ -1,0 +1,36 @@
+{
+ "stimulus": "i1801281281",
+ "height": 686,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 49016
+  },
+  {
+   "id": 1,
+   "label": "dog",
+   "thing": true,
+   "score": 0.999258,
+   "area_px": 190055
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.836931,
+   "area_px": 6566
+  },
+  {
+   "id": 3,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.920707,
+   "area_px": 456827
+  }
+ ]
+}

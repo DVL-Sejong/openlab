@@ -1,0 +1,43 @@
+{
+ "stimulus": "i1275003744",
+ "height": 683,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 49
+  },
+  {
+   "id": 1,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.995668,
+   "area_px": 284505
+  },
+  {
+   "id": 2,
+   "label": "river",
+   "thing": false,
+   "score": 0.930761,
+   "area_px": 199173
+  },
+  {
+   "id": 3,
+   "label": "wall-stone",
+   "thing": false,
+   "score": 0.737916,
+   "area_px": 69503
+  },
+  {
+   "id": 4,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.996705,
+   "area_px": 146162
+  }
+ ]
+}

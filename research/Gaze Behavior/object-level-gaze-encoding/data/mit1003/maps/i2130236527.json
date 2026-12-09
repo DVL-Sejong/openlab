@@ -1,0 +1,127 @@
+{
+ "stimulus": "i2130236527",
+ "height": 685,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 145726
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.916624,
+   "area_px": 21966
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.919059,
+   "area_px": 16317
+  },
+  {
+   "id": 3,
+   "label": "dog",
+   "thing": true,
+   "score": 0.961196,
+   "area_px": 7559
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.839086,
+   "area_px": 5128
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.645933,
+   "area_px": 8227
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.952609,
+   "area_px": 74406
+  },
+  {
+   "id": 7,
+   "label": "sand",
+   "thing": false,
+   "score": 0.682257,
+   "area_px": 142705
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.928635,
+   "area_px": 40646
+  },
+  {
+   "id": 9,
+   "label": "person",
+   "thing": true,
+   "score": 0.688445,
+   "area_px": 25081
+  },
+  {
+   "id": 10,
+   "label": "person",
+   "thing": true,
+   "score": 0.72944,
+   "area_px": 23558
+  },
+  {
+   "id": 11,
+   "label": "person",
+   "thing": true,
+   "score": 0.861573,
+   "area_px": 8031
+  },
+  {
+   "id": 12,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.940758,
+   "area_px": 30095
+  },
+  {
+   "id": 13,
+   "label": "house",
+   "thing": false,
+   "score": 0.935894,
+   "area_px": 35590
+  },
+  {
+   "id": 14,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.977772,
+   "area_px": 66815
+  },
+  {
+   "id": 15,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.975194,
+   "area_px": 46186
+  },
+  {
+   "id": 16,
+   "label": "light",
+   "thing": false,
+   "score": 0.973778,
+   "area_px": 3404
+  }
+ ]
+}

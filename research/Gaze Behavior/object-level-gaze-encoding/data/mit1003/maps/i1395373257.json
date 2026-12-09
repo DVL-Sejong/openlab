@@ -1,0 +1,50 @@
+{
+ "stimulus": "i1395373257",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 62949
+  },
+  {
+   "id": 1,
+   "label": "dirt-merged",
+   "thing": false,
+   "score": 0.947627,
+   "area_px": 419608
+  },
+  {
+   "id": 2,
+   "label": "cow",
+   "thing": true,
+   "score": 0.51396,
+   "area_px": 8647
+  },
+  {
+   "id": 3,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.879545,
+   "area_px": 155402
+  },
+  {
+   "id": 4,
+   "label": "dog",
+   "thing": true,
+   "score": 0.634854,
+   "area_px": 7751
+  },
+  {
+   "id": 5,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.952924,
+   "area_px": 132075
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "stimulus": "i1267668332",
+ "height": 683,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 42563
+  },
+  {
+   "id": 1,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.941901,
+   "area_px": 58725
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.999008,
+   "area_px": 27275
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.999665,
+   "area_px": 45226
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.99974,
+   "area_px": 58325
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.999773,
+   "area_px": 130593
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.99964,
+   "area_px": 98597
+  },
+  {
+   "id": 7,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.943935,
+   "area_px": 150306
+  },
+  {
+   "id": 8,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.914786,
+   "area_px": 13797
+  },
+  {
+   "id": 9,
+   "label": "person",
+   "thing": true,
+   "score": 0.581339,
+   "area_px": 2089
+  },
+  {
+   "id": 10,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.996118,
+   "area_px": 63865
+  },
+  {
+   "id": 11,
+   "label": "light",
+   "thing": false,
+   "score": 0.933248,
+   "area_px": 8031
+  }
+ ]
+}

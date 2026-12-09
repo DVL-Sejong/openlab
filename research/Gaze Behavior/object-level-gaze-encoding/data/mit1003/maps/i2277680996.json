@@ -1,0 +1,57 @@
+{
+ "stimulus": "i2277680996",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 151486
+  },
+  {
+   "id": 1,
+   "label": "blanket",
+   "thing": false,
+   "score": 0.812695,
+   "area_px": 4594
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.999893,
+   "area_px": 238701
+  },
+  {
+   "id": 3,
+   "label": "floor-wood",
+   "thing": false,
+   "score": 0.993808,
+   "area_px": 44903
+  },
+  {
+   "id": 4,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.850715,
+   "area_px": 18191
+  },
+  {
+   "id": 5,
+   "label": "bed",
+   "thing": true,
+   "score": 0.501457,
+   "area_px": 166023
+  },
+  {
+   "id": 6,
+   "label": "rug-merged",
+   "thing": false,
+   "score": 0.992311,
+   "area_px": 162534
+  }
+ ]
+}

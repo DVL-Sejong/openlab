@@ -1,0 +1,176 @@
+{
+ "stimulus": "i1176114117",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 72059
+  },
+  {
+   "id": 1,
+   "label": "chair",
+   "thing": true,
+   "score": 0.99788,
+   "area_px": 17919
+  },
+  {
+   "id": 2,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.919411,
+   "area_px": 1510
+  },
+  {
+   "id": 3,
+   "label": "floor-other-merged",
+   "thing": false,
+   "score": 0.939138,
+   "area_px": 11189
+  },
+  {
+   "id": 4,
+   "label": "chair",
+   "thing": true,
+   "score": 0.981795,
+   "area_px": 3322
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.999832,
+   "area_px": 144809
+  },
+  {
+   "id": 6,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.944735,
+   "area_px": 3318
+  },
+  {
+   "id": 7,
+   "label": "chair",
+   "thing": true,
+   "score": 0.99767,
+   "area_px": 28851
+  },
+  {
+   "id": 8,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.988125,
+   "area_px": 20426
+  },
+  {
+   "id": 9,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.902746,
+   "area_px": 2244
+  },
+  {
+   "id": 10,
+   "label": "cardboard",
+   "thing": false,
+   "score": 0.769212,
+   "area_px": 21125
+  },
+  {
+   "id": 11,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.977151,
+   "area_px": 21769
+  },
+  {
+   "id": 12,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.848548,
+   "area_px": 4576
+  },
+  {
+   "id": 13,
+   "label": "chair",
+   "thing": true,
+   "score": 0.610772,
+   "area_px": 4598
+  },
+  {
+   "id": 14,
+   "label": "chair",
+   "thing": true,
+   "score": 0.998926,
+   "area_px": 31881
+  },
+  {
+   "id": 15,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.94687,
+   "area_px": 1761
+  },
+  {
+   "id": 16,
+   "label": "rug-merged",
+   "thing": false,
+   "score": 0.950491,
+   "area_px": 44866
+  },
+  {
+   "id": 17,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.989916,
+   "area_px": 36999
+  },
+  {
+   "id": 18,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.962488,
+   "area_px": 301336
+  },
+  {
+   "id": 19,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.895924,
+   "area_px": 2119
+  },
+  {
+   "id": 20,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.900039,
+   "area_px": 4060
+  },
+  {
+   "id": 21,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.947485,
+   "area_px": 1866
+  },
+  {
+   "id": 22,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.890876,
+   "area_px": 2291
+  },
+  {
+   "id": 23,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.83753,
+   "area_px": 1538
+  }
+ ]
+}

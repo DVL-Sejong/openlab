@@ -1,0 +1,78 @@
+{
+ "stimulus": "i2266104683",
+ "height": 769,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 34725
+  },
+  {
+   "id": 1,
+   "label": "airplane",
+   "thing": true,
+   "score": 0.999533,
+   "area_px": 107159
+  },
+  {
+   "id": 2,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.993639,
+   "area_px": 20108
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.994961,
+   "area_px": 1961
+  },
+  {
+   "id": 4,
+   "label": "airplane",
+   "thing": true,
+   "score": 0.602236,
+   "area_px": 421
+  },
+  {
+   "id": 5,
+   "label": "road",
+   "thing": false,
+   "score": 0.946356,
+   "area_px": 241538
+  },
+  {
+   "id": 6,
+   "label": "truck",
+   "thing": true,
+   "score": 0.994587,
+   "area_px": 29596
+  },
+  {
+   "id": 7,
+   "label": "airplane",
+   "thing": true,
+   "score": 0.829398,
+   "area_px": 526
+  },
+  {
+   "id": 8,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999666,
+   "area_px": 311515
+  },
+  {
+   "id": 9,
+   "label": "mountain-merged",
+   "thing": false,
+   "score": 0.946007,
+   "area_px": 39907
+  }
+ ]
+}

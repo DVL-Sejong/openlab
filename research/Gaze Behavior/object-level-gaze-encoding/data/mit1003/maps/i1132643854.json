@@ -1,0 +1,211 @@
+{
+ "stimulus": "i1132643854",
+ "height": 683,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 92733
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.995824,
+   "area_px": 14968
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.979371,
+   "area_px": 9949
+  },
+  {
+   "id": 3,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.981277,
+   "area_px": 79612
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.967066,
+   "area_px": 1855
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.997634,
+   "area_px": 6576
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.998896,
+   "area_px": 8700
+  },
+  {
+   "id": 7,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.521883,
+   "area_px": 1376
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.96515,
+   "area_px": 11884
+  },
+  {
+   "id": 9,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.917284,
+   "area_px": 6620
+  },
+  {
+   "id": 10,
+   "label": "person",
+   "thing": true,
+   "score": 0.934744,
+   "area_px": 2099
+  },
+  {
+   "id": 11,
+   "label": "person",
+   "thing": true,
+   "score": 0.997134,
+   "area_px": 42248
+  },
+  {
+   "id": 12,
+   "label": "sheep",
+   "thing": true,
+   "score": 0.565448,
+   "area_px": 5799
+  },
+  {
+   "id": 13,
+   "label": "person",
+   "thing": true,
+   "score": 0.994908,
+   "area_px": 2571
+  },
+  {
+   "id": 14,
+   "label": "person",
+   "thing": true,
+   "score": 0.995021,
+   "area_px": 6412
+  },
+  {
+   "id": 15,
+   "label": "person",
+   "thing": true,
+   "score": 0.94808,
+   "area_px": 1099
+  },
+  {
+   "id": 16,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.987026,
+   "area_px": 110653
+  },
+  {
+   "id": 17,
+   "label": "person",
+   "thing": true,
+   "score": 0.986171,
+   "area_px": 2041
+  },
+  {
+   "id": 18,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.988735,
+   "area_px": 46034
+  },
+  {
+   "id": 19,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999535,
+   "area_px": 136851
+  },
+  {
+   "id": 20,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.953933,
+   "area_px": 1046
+  },
+  {
+   "id": 21,
+   "label": "bowl",
+   "thing": true,
+   "score": 0.977399,
+   "area_px": 499
+  },
+  {
+   "id": 22,
+   "label": "person",
+   "thing": true,
+   "score": 0.930609,
+   "area_px": 3223
+  },
+  {
+   "id": 23,
+   "label": "person",
+   "thing": true,
+   "score": 0.976547,
+   "area_px": 6573
+  },
+  {
+   "id": 24,
+   "label": "tent",
+   "thing": false,
+   "score": 0.983966,
+   "area_px": 76878
+  },
+  {
+   "id": 25,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.641524,
+   "area_px": 1294
+  },
+  {
+   "id": 26,
+   "label": "sheep",
+   "thing": true,
+   "score": 0.797696,
+   "area_px": 14744
+  },
+  {
+   "id": 27,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.989332,
+   "area_px": 2139
+  },
+  {
+   "id": 28,
+   "label": "blanket",
+   "thing": false,
+   "score": 0.748919,
+   "area_px": 2916
+  }
+ ]
+}

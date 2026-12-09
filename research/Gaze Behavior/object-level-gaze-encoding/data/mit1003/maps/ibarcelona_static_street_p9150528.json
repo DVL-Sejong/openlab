@@ -1,0 +1,295 @@
+{
+ "stimulus": "ibarcelona_static_street_p9150528",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 70277
+  },
+  {
+   "id": 1,
+   "label": "motorcycle",
+   "thing": true,
+   "score": 0.991137,
+   "area_px": 11296
+  },
+  {
+   "id": 2,
+   "label": "truck",
+   "thing": true,
+   "score": 0.95189,
+   "area_px": 2043
+  },
+  {
+   "id": 3,
+   "label": "motorcycle",
+   "thing": true,
+   "score": 0.925293,
+   "area_px": 2446
+  },
+  {
+   "id": 4,
+   "label": "chair",
+   "thing": true,
+   "score": 0.995344,
+   "area_px": 6167
+  },
+  {
+   "id": 5,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.98163,
+   "area_px": 1117
+  },
+  {
+   "id": 6,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.93726,
+   "area_px": 2293
+  },
+  {
+   "id": 7,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.945684,
+   "area_px": 11750
+  },
+  {
+   "id": 8,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.971617,
+   "area_px": 1408
+  },
+  {
+   "id": 9,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.935428,
+   "area_px": 2910
+  },
+  {
+   "id": 10,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.981227,
+   "area_px": 159931
+  },
+  {
+   "id": 11,
+   "label": "traffic light",
+   "thing": true,
+   "score": 0.99441,
+   "area_px": 451
+  },
+  {
+   "id": 12,
+   "label": "traffic light",
+   "thing": true,
+   "score": 0.981434,
+   "area_px": 229
+  },
+  {
+   "id": 13,
+   "label": "person",
+   "thing": true,
+   "score": 0.719111,
+   "area_px": 367
+  },
+  {
+   "id": 14,
+   "label": "person",
+   "thing": true,
+   "score": 0.999303,
+   "area_px": 2143
+  },
+  {
+   "id": 15,
+   "label": "chair",
+   "thing": true,
+   "score": 0.994673,
+   "area_px": 5442
+  },
+  {
+   "id": 16,
+   "label": "person",
+   "thing": true,
+   "score": 0.99932,
+   "area_px": 1752
+  },
+  {
+   "id": 17,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.995545,
+   "area_px": 2704
+  },
+  {
+   "id": 18,
+   "label": "road",
+   "thing": false,
+   "score": 0.961941,
+   "area_px": 2519
+  },
+  {
+   "id": 19,
+   "label": "car",
+   "thing": true,
+   "score": 0.818076,
+   "area_px": 143
+  },
+  {
+   "id": 20,
+   "label": "car",
+   "thing": true,
+   "score": 0.977123,
+   "area_px": 871
+  },
+  {
+   "id": 21,
+   "label": "car",
+   "thing": true,
+   "score": 0.953144,
+   "area_px": 277
+  },
+  {
+   "id": 22,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.977436,
+   "area_px": 199273
+  },
+  {
+   "id": 23,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.921713,
+   "area_px": 2209
+  },
+  {
+   "id": 24,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.914494,
+   "area_px": 2385
+  },
+  {
+   "id": 25,
+   "label": "car",
+   "thing": true,
+   "score": 0.993213,
+   "area_px": 2411
+  },
+  {
+   "id": 26,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.988182,
+   "area_px": 1695
+  },
+  {
+   "id": 27,
+   "label": "car",
+   "thing": true,
+   "score": 0.609616,
+   "area_px": 4525
+  },
+  {
+   "id": 28,
+   "label": "shelf",
+   "thing": false,
+   "score": 0.872072,
+   "area_px": 20636
+  },
+  {
+   "id": 29,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.996611,
+   "area_px": 15760
+  },
+  {
+   "id": 30,
+   "label": "chair",
+   "thing": true,
+   "score": 0.990928,
+   "area_px": 11000
+  },
+  {
+   "id": 31,
+   "label": "dirt-merged",
+   "thing": false,
+   "score": 0.815789,
+   "area_px": 1173
+  },
+  {
+   "id": 32,
+   "label": "car",
+   "thing": true,
+   "score": 0.987951,
+   "area_px": 1565
+  },
+  {
+   "id": 33,
+   "label": "car",
+   "thing": true,
+   "score": 0.986069,
+   "area_px": 1222
+  },
+  {
+   "id": 34,
+   "label": "truck",
+   "thing": true,
+   "score": 0.950785,
+   "area_px": 21428
+  },
+  {
+   "id": 35,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.674169,
+   "area_px": 1434
+  },
+  {
+   "id": 36,
+   "label": "traffic light",
+   "thing": true,
+   "score": 0.840749,
+   "area_px": 179
+  },
+  {
+   "id": 37,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.999103,
+   "area_px": 203855
+  },
+  {
+   "id": 38,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.694143,
+   "area_px": 1832
+  },
+  {
+   "id": 39,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.986825,
+   "area_px": 3196
+  },
+  {
+   "id": 40,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.957863,
+   "area_px": 2118
+  }
+ ]
+}

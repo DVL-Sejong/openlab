@@ -1,0 +1,29 @@
+{
+ "stimulus": "i134694966",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 11296
+  },
+  {
+   "id": 1,
+   "label": "train",
+   "thing": true,
+   "score": 0.524373,
+   "area_px": 758112
+  },
+  {
+   "id": 2,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.900172,
+   "area_px": 17024
+  }
+ ]
+}

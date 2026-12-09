@@ -1,0 +1,36 @@
+{
+ "stimulus": "i2200457814",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 307265
+  },
+  {
+   "id": 1,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.984551,
+   "area_px": 27692
+  },
+  {
+   "id": 2,
+   "label": "tv",
+   "thing": true,
+   "score": 0.934492,
+   "area_px": 375242
+  },
+  {
+   "id": 3,
+   "label": "paper-merged",
+   "thing": false,
+   "score": 0.992413,
+   "area_px": 76233
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "stimulus": "i1032358",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 261740
+  },
+  {
+   "id": 1,
+   "label": "car",
+   "thing": true,
+   "score": 0.998901,
+   "area_px": 34126
+  },
+  {
+   "id": 2,
+   "label": "door-stuff",
+   "thing": false,
+   "score": 0.94153,
+   "area_px": 5448
+  },
+  {
+   "id": 3,
+   "label": "mountain-merged",
+   "thing": false,
+   "score": 0.944095,
+   "area_px": 6879
+  },
+  {
+   "id": 4,
+   "label": "road",
+   "thing": false,
+   "score": 0.958221,
+   "area_px": 40167
+  },
+  {
+   "id": 5,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.973023,
+   "area_px": 58056
+  },
+  {
+   "id": 6,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.811405,
+   "area_px": 43050
+  },
+  {
+   "id": 7,
+   "label": "wall-stone",
+   "thing": false,
+   "score": 0.934669,
+   "area_px": 71753
+  },
+  {
+   "id": 8,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.955925,
+   "area_px": 5609
+  },
+  {
+   "id": 9,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.998125,
+   "area_px": 19909
+  },
+  {
+   "id": 10,
+   "label": "roof",
+   "thing": false,
+   "score": 0.918876,
+   "area_px": 43093
+  },
+  {
+   "id": 11,
+   "label": "window-other",
+   "thing": false,
+   "score": 0.899543,
+   "area_px": 4215
+  },
+  {
+   "id": 12,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.987434,
+   "area_px": 192387
+  }
+ ]
+}

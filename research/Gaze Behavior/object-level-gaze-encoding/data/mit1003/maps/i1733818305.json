@@ -1,0 +1,71 @@
+{
+ "stimulus": "i1733818305",
+ "height": 1024,
+ "width": 724,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 315463
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.99952,
+   "area_px": 30108
+  },
+  {
+   "id": 2,
+   "label": "platform",
+   "thing": false,
+   "score": 0.533313,
+   "area_px": 59903
+  },
+  {
+   "id": 3,
+   "label": "ceiling-merged",
+   "thing": false,
+   "score": 0.968557,
+   "area_px": 16857
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.991859,
+   "area_px": 15488
+  },
+  {
+   "id": 5,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.733238,
+   "area_px": 28861
+  },
+  {
+   "id": 6,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.7908,
+   "area_px": 193128
+  },
+  {
+   "id": 7,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.987973,
+   "area_px": 79410
+  },
+  {
+   "id": 8,
+   "label": "light",
+   "thing": false,
+   "score": 0.86476,
+   "area_px": 2158
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "stimulus": "i2280425561",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 82678
+  },
+  {
+   "id": 1,
+   "label": "ceiling-merged",
+   "thing": false,
+   "score": 0.956095,
+   "area_px": 326848
+  },
+  {
+   "id": 2,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.919494,
+   "area_px": 184187
+  },
+  {
+   "id": 3,
+   "label": "light",
+   "thing": false,
+   "score": 0.996843,
+   "area_px": 192719
+  }
+ ]
+}

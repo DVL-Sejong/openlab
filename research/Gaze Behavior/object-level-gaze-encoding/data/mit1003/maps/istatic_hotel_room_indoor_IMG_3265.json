@@ -1,0 +1,78 @@
+{
+ "stimulus": "istatic_hotel_room_indoor_IMG_3265",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 91198
+  },
+  {
+   "id": 1,
+   "label": "bed",
+   "thing": true,
+   "score": 0.969858,
+   "area_px": 105012
+  },
+  {
+   "id": 2,
+   "label": "blanket",
+   "thing": false,
+   "score": 0.910771,
+   "area_px": 3217
+  },
+  {
+   "id": 3,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.847409,
+   "area_px": 82773
+  },
+  {
+   "id": 4,
+   "label": "book",
+   "thing": true,
+   "score": 0.555085,
+   "area_px": 5871
+  },
+  {
+   "id": 5,
+   "label": "rug-merged",
+   "thing": false,
+   "score": 0.994513,
+   "area_px": 31787
+  },
+  {
+   "id": 6,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.997378,
+   "area_px": 445654
+  },
+  {
+   "id": 7,
+   "label": "wall-wood",
+   "thing": false,
+   "score": 0.770894,
+   "area_px": 5910
+  },
+  {
+   "id": 8,
+   "label": "light",
+   "thing": false,
+   "score": 0.982414,
+   "area_px": 13821
+  },
+  {
+   "id": 9,
+   "label": "paper-merged",
+   "thing": false,
+   "score": 0.799146,
+   "area_px": 1189
+  }
+ ]
+}

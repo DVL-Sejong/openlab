@@ -1,0 +1,57 @@
+{
+ "stimulus": "i1117616565",
+ "height": 1024,
+ "width": 768,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 89491
+  },
+  {
+   "id": 1,
+   "label": "cup",
+   "thing": true,
+   "score": 0.996089,
+   "area_px": 459794
+  },
+  {
+   "id": 2,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.975431,
+   "area_px": 161106
+  },
+  {
+   "id": 3,
+   "label": "road",
+   "thing": false,
+   "score": 0.568891,
+   "area_px": 30099
+  },
+  {
+   "id": 4,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.997823,
+   "area_px": 24343
+  },
+  {
+   "id": 5,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.695155,
+   "area_px": 16231
+  },
+  {
+   "id": 6,
+   "label": "light",
+   "thing": false,
+   "score": 0.966595,
+   "area_px": 5368
+  }
+ ]
+}

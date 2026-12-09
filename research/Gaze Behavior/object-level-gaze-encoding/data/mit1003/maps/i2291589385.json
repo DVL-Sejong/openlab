@@ -1,0 +1,99 @@
+{
+ "stimulus": "i2291589385",
+ "height": 688,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 215206
+  },
+  {
+   "id": 1,
+   "label": "truck",
+   "thing": true,
+   "score": 0.971587,
+   "area_px": 172569
+  },
+  {
+   "id": 2,
+   "label": "cardboard",
+   "thing": false,
+   "score": 0.862774,
+   "area_px": 12068
+  },
+  {
+   "id": 3,
+   "label": "bus",
+   "thing": true,
+   "score": 0.998849,
+   "area_px": 80384
+  },
+  {
+   "id": 4,
+   "label": "traffic light",
+   "thing": true,
+   "score": 0.970301,
+   "area_px": 958
+  },
+  {
+   "id": 5,
+   "label": "traffic light",
+   "thing": true,
+   "score": 0.975212,
+   "area_px": 1222
+  },
+  {
+   "id": 6,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.990061,
+   "area_px": 154790
+  },
+  {
+   "id": 7,
+   "label": "car",
+   "thing": true,
+   "score": 0.993815,
+   "area_px": 20580
+  },
+  {
+   "id": 8,
+   "label": "traffic light",
+   "thing": true,
+   "score": 0.984536,
+   "area_px": 1151
+  },
+  {
+   "id": 9,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.96259,
+   "area_px": 19669
+  },
+  {
+   "id": 10,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.99464,
+   "area_px": 18939
+  },
+  {
+   "id": 11,
+   "label": "cup",
+   "thing": true,
+   "score": 0.932138,
+   "area_px": 437
+  },
+  {
+   "id": 12,
+   "label": "paper-merged",
+   "thing": false,
+   "score": 0.958771,
+   "area_px": 6539
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "stimulus": "i1784751720",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 64739
+  },
+  {
+   "id": 1,
+   "label": "chair",
+   "thing": true,
+   "score": 0.978501,
+   "area_px": 273186
+  },
+  {
+   "id": 2,
+   "label": "door-stuff",
+   "thing": false,
+   "score": 0.916537,
+   "area_px": 154691
+  },
+  {
+   "id": 3,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.97218,
+   "area_px": 216548
+  },
+  {
+   "id": 4,
+   "label": "cat",
+   "thing": true,
+   "score": 0.998834,
+   "area_px": 77268
+  }
+ ]
+}

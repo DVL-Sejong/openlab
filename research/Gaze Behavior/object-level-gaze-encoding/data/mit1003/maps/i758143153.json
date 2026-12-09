@@ -1,0 +1,50 @@
+{
+ "stimulus": "i758143153",
+ "height": 683,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 56865
+  },
+  {
+   "id": 1,
+   "label": "backpack",
+   "thing": true,
+   "score": 0.977899,
+   "area_px": 13103
+  },
+  {
+   "id": 2,
+   "label": "bowl",
+   "thing": true,
+   "score": 0.745394,
+   "area_px": 12836
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.999806,
+   "area_px": 34901
+  },
+  {
+   "id": 4,
+   "label": "sand",
+   "thing": false,
+   "score": 0.902618,
+   "area_px": 573824
+  },
+  {
+   "id": 5,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.925356,
+   "area_px": 7863
+  }
+ ]
+}

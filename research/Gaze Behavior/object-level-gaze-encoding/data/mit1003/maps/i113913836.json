@@ -1,0 +1,113 @@
+{
+ "stimulus": "i113913836",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 189332
+  },
+  {
+   "id": 1,
+   "label": "carrot",
+   "thing": true,
+   "score": 0.905131,
+   "area_px": 631
+  },
+  {
+   "id": 2,
+   "label": "carrot",
+   "thing": true,
+   "score": 0.799797,
+   "area_px": 430
+  },
+  {
+   "id": 3,
+   "label": "carrot",
+   "thing": true,
+   "score": 0.892824,
+   "area_px": 751
+  },
+  {
+   "id": 4,
+   "label": "carrot",
+   "thing": true,
+   "score": 0.955314,
+   "area_px": 1652
+  },
+  {
+   "id": 5,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.89817,
+   "area_px": 331444
+  },
+  {
+   "id": 6,
+   "label": "carrot",
+   "thing": true,
+   "score": 0.918852,
+   "area_px": 813
+  },
+  {
+   "id": 7,
+   "label": "carrot",
+   "thing": true,
+   "score": 0.856735,
+   "area_px": 1115
+  },
+  {
+   "id": 8,
+   "label": "carrot",
+   "thing": true,
+   "score": 0.980736,
+   "area_px": 1442
+  },
+  {
+   "id": 9,
+   "label": "carrot",
+   "thing": true,
+   "score": 0.918091,
+   "area_px": 3193
+  },
+  {
+   "id": 10,
+   "label": "carrot",
+   "thing": true,
+   "score": 0.962228,
+   "area_px": 1700
+  },
+  {
+   "id": 11,
+   "label": "carrot",
+   "thing": true,
+   "score": 0.964535,
+   "area_px": 2140
+  },
+  {
+   "id": 12,
+   "label": "food-other-merged",
+   "thing": false,
+   "score": 0.890514,
+   "area_px": 248895
+  },
+  {
+   "id": 13,
+   "label": "carrot",
+   "thing": true,
+   "score": 0.963054,
+   "area_px": 1539
+  },
+  {
+   "id": 14,
+   "label": "carrot",
+   "thing": true,
+   "score": 0.943348,
+   "area_px": 1355
+  }
+ ]
+}

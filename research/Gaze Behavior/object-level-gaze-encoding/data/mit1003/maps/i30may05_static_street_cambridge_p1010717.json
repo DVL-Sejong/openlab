@@ -1,0 +1,120 @@
+{
+ "stimulus": "i30may05_static_street_cambridge_p1010717",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 81664
+  },
+  {
+   "id": 1,
+   "label": "car",
+   "thing": true,
+   "score": 0.979201,
+   "area_px": 711
+  },
+  {
+   "id": 2,
+   "label": "car",
+   "thing": true,
+   "score": 0.792435,
+   "area_px": 138
+  },
+  {
+   "id": 3,
+   "label": "fire hydrant",
+   "thing": true,
+   "score": 0.997671,
+   "area_px": 1234
+  },
+  {
+   "id": 4,
+   "label": "car",
+   "thing": true,
+   "score": 0.99797,
+   "area_px": 6486
+  },
+  {
+   "id": 5,
+   "label": "car",
+   "thing": true,
+   "score": 0.994957,
+   "area_px": 3484
+  },
+  {
+   "id": 6,
+   "label": "wall-brick",
+   "thing": false,
+   "score": 0.888736,
+   "area_px": 1474
+  },
+  {
+   "id": 7,
+   "label": "road",
+   "thing": false,
+   "score": 0.998139,
+   "area_px": 224096
+  },
+  {
+   "id": 8,
+   "label": "car",
+   "thing": true,
+   "score": 0.998533,
+   "area_px": 1144
+  },
+  {
+   "id": 9,
+   "label": "stop sign",
+   "thing": true,
+   "score": 0.886621,
+   "area_px": 505
+  },
+  {
+   "id": 10,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.992374,
+   "area_px": 23107
+  },
+  {
+   "id": 11,
+   "label": "house",
+   "thing": false,
+   "score": 0.90233,
+   "area_px": 130946
+  },
+  {
+   "id": 12,
+   "label": "car",
+   "thing": true,
+   "score": 0.998039,
+   "area_px": 2152
+  },
+  {
+   "id": 13,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.94598,
+   "area_px": 15859
+  },
+  {
+   "id": 14,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999404,
+   "area_px": 111098
+  },
+  {
+   "id": 15,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.999539,
+   "area_px": 182334
+  }
+ ]
+}

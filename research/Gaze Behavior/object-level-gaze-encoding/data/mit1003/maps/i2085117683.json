@@ -1,0 +1,260 @@
+{
+ "stimulus": "i2085117683",
+ "height": 754,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 116464
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.884538,
+   "area_px": 6760
+  },
+  {
+   "id": 2,
+   "label": "umbrella",
+   "thing": true,
+   "score": 0.717388,
+   "area_px": 1128
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.915766,
+   "area_px": 7103
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.869747,
+   "area_px": 6049
+  },
+  {
+   "id": 5,
+   "label": "fruit",
+   "thing": false,
+   "score": 0.933524,
+   "area_px": 29332
+  },
+  {
+   "id": 6,
+   "label": "umbrella",
+   "thing": true,
+   "score": 0.995529,
+   "area_px": 3822
+  },
+  {
+   "id": 7,
+   "label": "umbrella",
+   "thing": true,
+   "score": 0.995491,
+   "area_px": 3207
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.966096,
+   "area_px": 7497
+  },
+  {
+   "id": 9,
+   "label": "umbrella",
+   "thing": true,
+   "score": 0.746493,
+   "area_px": 449
+  },
+  {
+   "id": 10,
+   "label": "umbrella",
+   "thing": true,
+   "score": 0.825796,
+   "area_px": 857
+  },
+  {
+   "id": 11,
+   "label": "person",
+   "thing": true,
+   "score": 0.978156,
+   "area_px": 7117
+  },
+  {
+   "id": 12,
+   "label": "person",
+   "thing": true,
+   "score": 0.986796,
+   "area_px": 367516
+  },
+  {
+   "id": 13,
+   "label": "umbrella",
+   "thing": true,
+   "score": 0.996481,
+   "area_px": 8650
+  },
+  {
+   "id": 14,
+   "label": "person",
+   "thing": true,
+   "score": 0.85057,
+   "area_px": 9710
+  },
+  {
+   "id": 15,
+   "label": "person",
+   "thing": true,
+   "score": 0.856651,
+   "area_px": 5867
+  },
+  {
+   "id": 16,
+   "label": "person",
+   "thing": true,
+   "score": 0.953787,
+   "area_px": 9951
+  },
+  {
+   "id": 17,
+   "label": "person",
+   "thing": true,
+   "score": 0.830111,
+   "area_px": 7264
+  },
+  {
+   "id": 18,
+   "label": "person",
+   "thing": true,
+   "score": 0.926226,
+   "area_px": 13311
+  },
+  {
+   "id": 19,
+   "label": "umbrella",
+   "thing": true,
+   "score": 0.993882,
+   "area_px": 2062
+  },
+  {
+   "id": 20,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.861985,
+   "area_px": 75771
+  },
+  {
+   "id": 21,
+   "label": "umbrella",
+   "thing": true,
+   "score": 0.907352,
+   "area_px": 899
+  },
+  {
+   "id": 22,
+   "label": "person",
+   "thing": true,
+   "score": 0.932522,
+   "area_px": 12832
+  },
+  {
+   "id": 23,
+   "label": "umbrella",
+   "thing": true,
+   "score": 0.81771,
+   "area_px": 1048
+  },
+  {
+   "id": 24,
+   "label": "umbrella",
+   "thing": true,
+   "score": 0.995057,
+   "area_px": 2174
+  },
+  {
+   "id": 25,
+   "label": "umbrella",
+   "thing": true,
+   "score": 0.985828,
+   "area_px": 1648
+  },
+  {
+   "id": 26,
+   "label": "person",
+   "thing": true,
+   "score": 0.896432,
+   "area_px": 7171
+  },
+  {
+   "id": 27,
+   "label": "food-other-merged",
+   "thing": false,
+   "score": 0.738219,
+   "area_px": 7665
+  },
+  {
+   "id": 28,
+   "label": "umbrella",
+   "thing": true,
+   "score": 0.994694,
+   "area_px": 1691
+  },
+  {
+   "id": 29,
+   "label": "person",
+   "thing": true,
+   "score": 0.815152,
+   "area_px": 3222
+  },
+  {
+   "id": 30,
+   "label": "roof",
+   "thing": false,
+   "score": 0.954209,
+   "area_px": 5685
+  },
+  {
+   "id": 31,
+   "label": "window-other",
+   "thing": false,
+   "score": 0.831345,
+   "area_px": 3644
+  },
+  {
+   "id": 32,
+   "label": "umbrella",
+   "thing": true,
+   "score": 0.959415,
+   "area_px": 1131
+  },
+  {
+   "id": 33,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.958078,
+   "area_px": 32335
+  },
+  {
+   "id": 34,
+   "label": "umbrella",
+   "thing": true,
+   "score": 0.832818,
+   "area_px": 422
+  },
+  {
+   "id": 35,
+   "label": "umbrella",
+   "thing": true,
+   "score": 0.942427,
+   "area_px": 642
+  }
+ ]
+}

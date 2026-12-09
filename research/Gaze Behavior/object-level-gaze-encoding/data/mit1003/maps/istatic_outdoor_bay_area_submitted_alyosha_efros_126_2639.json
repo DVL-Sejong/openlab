@@ -1,0 +1,36 @@
+{
+ "stimulus": "istatic_outdoor_bay_area_submitted_alyosha_efros_126_2639",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 29479
+  },
+  {
+   "id": 1,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.990266,
+   "area_px": 85557
+  },
+  {
+   "id": 2,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999034,
+   "area_px": 609711
+  },
+  {
+   "id": 3,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.996636,
+   "area_px": 61685
+  }
+ ]
+}

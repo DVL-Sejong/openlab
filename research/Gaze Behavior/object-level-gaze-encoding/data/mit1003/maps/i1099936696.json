@@ -1,0 +1,134 @@
+{
+ "stimulus": "i1099936696",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 10545
+  },
+  {
+   "id": 1,
+   "label": "car",
+   "thing": true,
+   "score": 0.99842,
+   "area_px": 162514
+  },
+  {
+   "id": 2,
+   "label": "car",
+   "thing": true,
+   "score": 0.998717,
+   "area_px": 2878
+  },
+  {
+   "id": 3,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.993279,
+   "area_px": 106433
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.999542,
+   "area_px": 2479
+  },
+  {
+   "id": 5,
+   "label": "car",
+   "thing": true,
+   "score": 0.808527,
+   "area_px": 160
+  },
+  {
+   "id": 6,
+   "label": "gravel",
+   "thing": false,
+   "score": 0.96817,
+   "area_px": 354884
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.999775,
+   "area_px": 29812
+  },
+  {
+   "id": 8,
+   "label": "car",
+   "thing": true,
+   "score": 0.989698,
+   "area_px": 527
+  },
+  {
+   "id": 9,
+   "label": "road",
+   "thing": false,
+   "score": 0.950724,
+   "area_px": 12658
+  },
+  {
+   "id": 10,
+   "label": "truck",
+   "thing": true,
+   "score": 0.941966,
+   "area_px": 4289
+  },
+  {
+   "id": 11,
+   "label": "car",
+   "thing": true,
+   "score": 0.97761,
+   "area_px": 259
+  },
+  {
+   "id": 12,
+   "label": "rock-merged",
+   "thing": false,
+   "score": 0.532932,
+   "area_px": 10283
+  },
+  {
+   "id": 13,
+   "label": "car",
+   "thing": true,
+   "score": 0.999436,
+   "area_px": 8536
+  },
+  {
+   "id": 14,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999176,
+   "area_px": 28622
+  },
+  {
+   "id": 15,
+   "label": "dirt-merged",
+   "thing": false,
+   "score": 0.877726,
+   "area_px": 5243
+  },
+  {
+   "id": 16,
+   "label": "mountain-merged",
+   "thing": false,
+   "score": 0.98864,
+   "area_px": 16169
+  },
+  {
+   "id": 17,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.99855,
+   "area_px": 30141
+  }
+ ]
+}

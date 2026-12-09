@@ -1,0 +1,43 @@
+{
+ "stimulus": "i2244474095",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 89341
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.998865,
+   "area_px": 337236
+  },
+  {
+   "id": 2,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.980227,
+   "area_px": 208954
+  },
+  {
+   "id": 3,
+   "label": "window-other",
+   "thing": false,
+   "score": 0.935505,
+   "area_px": 62853
+  },
+  {
+   "id": 4,
+   "label": "bench",
+   "thing": true,
+   "score": 0.98643,
+   "area_px": 88048
+  }
+ ]
+}

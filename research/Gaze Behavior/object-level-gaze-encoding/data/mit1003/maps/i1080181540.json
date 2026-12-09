@@ -1,0 +1,99 @@
+{
+ "stimulus": "i1080181540",
+ "height": 574,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 56679
+  },
+  {
+   "id": 1,
+   "label": "backpack",
+   "thing": true,
+   "score": 0.999107,
+   "area_px": 9352
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.998189,
+   "area_px": 30060
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.999717,
+   "area_px": 21243
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.999381,
+   "area_px": 19405
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.994669,
+   "area_px": 7413
+  },
+  {
+   "id": 6,
+   "label": "backpack",
+   "thing": true,
+   "score": 0.999526,
+   "area_px": 10644
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.937813,
+   "area_px": 3465
+  },
+  {
+   "id": 8,
+   "label": "sheep",
+   "thing": true,
+   "score": 0.966272,
+   "area_px": 9655
+  },
+  {
+   "id": 9,
+   "label": "backpack",
+   "thing": true,
+   "score": 0.999646,
+   "area_px": 9152
+  },
+  {
+   "id": 10,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.654511,
+   "area_px": 547
+  },
+  {
+   "id": 11,
+   "label": "mountain-merged",
+   "thing": false,
+   "score": 0.980617,
+   "area_px": 361369
+  },
+  {
+   "id": 12,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.988064,
+   "area_px": 48792
+  }
+ ]
+}

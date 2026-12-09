@@ -1,0 +1,99 @@
+{
+ "stimulus": "i2256363400",
+ "height": 1024,
+ "width": 683,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 122769
+  },
+  {
+   "id": 1,
+   "label": "floor-other-merged",
+   "thing": false,
+   "score": 0.706566,
+   "area_px": 4616
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.999728,
+   "area_px": 10746
+  },
+  {
+   "id": 3,
+   "label": "wall-brick",
+   "thing": false,
+   "score": 0.958254,
+   "area_px": 172514
+  },
+  {
+   "id": 4,
+   "label": "door-stuff",
+   "thing": false,
+   "score": 0.946349,
+   "area_px": 59441
+  },
+  {
+   "id": 5,
+   "label": "fork",
+   "thing": true,
+   "score": 0.948309,
+   "area_px": 1283
+  },
+  {
+   "id": 6,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.988537,
+   "area_px": 81532
+  },
+  {
+   "id": 7,
+   "label": "stairs",
+   "thing": false,
+   "score": 0.983661,
+   "area_px": 52063
+  },
+  {
+   "id": 8,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.936142,
+   "area_px": 147674
+  },
+  {
+   "id": 9,
+   "label": "knife",
+   "thing": true,
+   "score": 0.591334,
+   "area_px": 502
+  },
+  {
+   "id": 10,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.970498,
+   "area_px": 40069
+  },
+  {
+   "id": 11,
+   "label": "window-other",
+   "thing": false,
+   "score": 0.967947,
+   "area_px": 4294
+  },
+  {
+   "id": 12,
+   "label": "light",
+   "thing": false,
+   "score": 0.936587,
+   "area_px": 1889
+  }
+ ]
+}

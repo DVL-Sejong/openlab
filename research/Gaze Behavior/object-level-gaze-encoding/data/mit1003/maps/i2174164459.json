@@ -1,0 +1,71 @@
+{
+ "stimulus": "i2174164459",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 45452
+  },
+  {
+   "id": 1,
+   "label": "wall-brick",
+   "thing": false,
+   "score": 0.909263,
+   "area_px": 170016
+  },
+  {
+   "id": 2,
+   "label": "ceiling-merged",
+   "thing": false,
+   "score": 0.973922,
+   "area_px": 481775
+  },
+  {
+   "id": 3,
+   "label": "door-stuff",
+   "thing": false,
+   "score": 0.981573,
+   "area_px": 21415
+  },
+  {
+   "id": 4,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.878406,
+   "area_px": 5010
+  },
+  {
+   "id": 5,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.952666,
+   "area_px": 16966
+  },
+  {
+   "id": 6,
+   "label": "house",
+   "thing": false,
+   "score": 0.892274,
+   "area_px": 5502
+  },
+  {
+   "id": 7,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.969454,
+   "area_px": 8544
+  },
+  {
+   "id": 8,
+   "label": "window-other",
+   "thing": false,
+   "score": 0.961963,
+   "area_px": 31752
+  }
+ ]
+}

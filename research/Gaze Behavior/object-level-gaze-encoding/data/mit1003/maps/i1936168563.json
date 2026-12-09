@@ -1,0 +1,85 @@
+{
+ "stimulus": "i1936168563",
+ "height": 683,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 35425
+  },
+  {
+   "id": 1,
+   "label": "bus",
+   "thing": true,
+   "score": 0.986536,
+   "area_px": 2275
+  },
+  {
+   "id": 2,
+   "label": "banner",
+   "thing": false,
+   "score": 0.569173,
+   "area_px": 10342
+  },
+  {
+   "id": 3,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.85449,
+   "area_px": 2776
+  },
+  {
+   "id": 4,
+   "label": "road",
+   "thing": false,
+   "score": 0.993185,
+   "area_px": 107390
+  },
+  {
+   "id": 5,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.957248,
+   "area_px": 22662
+  },
+  {
+   "id": 6,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.870675,
+   "area_px": 20126
+  },
+  {
+   "id": 7,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999387,
+   "area_px": 459340
+  },
+  {
+   "id": 8,
+   "label": "car",
+   "thing": true,
+   "score": 0.923503,
+   "area_px": 497
+  },
+  {
+   "id": 9,
+   "label": "mountain-merged",
+   "thing": false,
+   "score": 0.988142,
+   "area_px": 30714
+  },
+  {
+   "id": 10,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.85096,
+   "area_px": 7845
+  }
+ ]
+}

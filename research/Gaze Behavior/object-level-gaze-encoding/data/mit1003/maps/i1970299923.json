@@ -1,0 +1,99 @@
+{
+ "stimulus": "i1970299923",
+ "height": 576,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 33154
+  },
+  {
+   "id": 1,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.885188,
+   "area_px": 1006
+  },
+  {
+   "id": 2,
+   "label": "bench",
+   "thing": true,
+   "score": 0.921999,
+   "area_px": 3586
+  },
+  {
+   "id": 3,
+   "label": "boat",
+   "thing": true,
+   "score": 0.960363,
+   "area_px": 195689
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.999913,
+   "area_px": 11642
+  },
+  {
+   "id": 5,
+   "label": "sea",
+   "thing": false,
+   "score": 0.974405,
+   "area_px": 46057
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.998935,
+   "area_px": 6091
+  },
+  {
+   "id": 7,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.722963,
+   "area_px": 624
+  },
+  {
+   "id": 8,
+   "label": "bench",
+   "thing": true,
+   "score": 0.869078,
+   "area_px": 2319
+  },
+  {
+   "id": 9,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999396,
+   "area_px": 227101
+  },
+  {
+   "id": 10,
+   "label": "bench",
+   "thing": true,
+   "score": 0.888106,
+   "area_px": 1430
+  },
+  {
+   "id": 11,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.993134,
+   "area_px": 57994
+  },
+  {
+   "id": 12,
+   "label": "light",
+   "thing": false,
+   "score": 0.684376,
+   "area_px": 3131
+  }
+ ]
+}

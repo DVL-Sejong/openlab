@@ -1,0 +1,43 @@
+{
+ "stimulus": "i1496991666",
+ "height": 1024,
+ "width": 686,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 16941
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.999931,
+   "area_px": 288925
+  },
+  {
+   "id": 2,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.993464,
+   "area_px": 123524
+  },
+  {
+   "id": 3,
+   "label": "chair",
+   "thing": true,
+   "score": 0.825024,
+   "area_px": 7665
+  },
+  {
+   "id": 4,
+   "label": "window-other",
+   "thing": false,
+   "score": 0.987796,
+   "area_px": 265409
+  }
+ ]
+}

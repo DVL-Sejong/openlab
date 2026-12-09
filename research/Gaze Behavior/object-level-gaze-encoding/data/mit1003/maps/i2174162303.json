@@ -1,0 +1,64 @@
+{
+ "stimulus": "i2174162303",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 31052
+  },
+  {
+   "id": 1,
+   "label": "door-stuff",
+   "thing": false,
+   "score": 0.995558,
+   "area_px": 33316
+  },
+  {
+   "id": 2,
+   "label": "road",
+   "thing": false,
+   "score": 0.93829,
+   "area_px": 3892
+  },
+  {
+   "id": 3,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.971584,
+   "area_px": 537597
+  },
+  {
+   "id": 4,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.932886,
+   "area_px": 146458
+  },
+  {
+   "id": 5,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.99735,
+   "area_px": 6993
+  },
+  {
+   "id": 6,
+   "label": "window-other",
+   "thing": false,
+   "score": 0.972768,
+   "area_px": 18650
+  },
+  {
+   "id": 7,
+   "label": "rug-merged",
+   "thing": false,
+   "score": 0.89868,
+   "area_px": 8474
+  }
+ ]
+}

@@ -1,0 +1,232 @@
+{
+ "stimulus": "istatic_barcelona_street_city_outdoor_2005_img_0561",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 16065
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.973477,
+   "area_px": 21111
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.949897,
+   "area_px": 2443
+  },
+  {
+   "id": 3,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.978736,
+   "area_px": 3197
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.992811,
+   "area_px": 5143
+  },
+  {
+   "id": 5,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.989931,
+   "area_px": 86737
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.984507,
+   "area_px": 6714
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.95771,
+   "area_px": 2763
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.998794,
+   "area_px": 16841
+  },
+  {
+   "id": 9,
+   "label": "person",
+   "thing": true,
+   "score": 0.986303,
+   "area_px": 47612
+  },
+  {
+   "id": 10,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.98544,
+   "area_px": 767
+  },
+  {
+   "id": 11,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.984439,
+   "area_px": 530
+  },
+  {
+   "id": 12,
+   "label": "person",
+   "thing": true,
+   "score": 0.989624,
+   "area_px": 26728
+  },
+  {
+   "id": 13,
+   "label": "person",
+   "thing": true,
+   "score": 0.983376,
+   "area_px": 6575
+  },
+  {
+   "id": 14,
+   "label": "person",
+   "thing": true,
+   "score": 0.757339,
+   "area_px": 1302
+  },
+  {
+   "id": 15,
+   "label": "person",
+   "thing": true,
+   "score": 0.967218,
+   "area_px": 21516
+  },
+  {
+   "id": 16,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.966428,
+   "area_px": 3167
+  },
+  {
+   "id": 17,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.987911,
+   "area_px": 255158
+  },
+  {
+   "id": 18,
+   "label": "person",
+   "thing": true,
+   "score": 0.989072,
+   "area_px": 15847
+  },
+  {
+   "id": 19,
+   "label": "car",
+   "thing": true,
+   "score": 0.905257,
+   "area_px": 785
+  },
+  {
+   "id": 20,
+   "label": "backpack",
+   "thing": true,
+   "score": 0.924814,
+   "area_px": 505
+  },
+  {
+   "id": 21,
+   "label": "person",
+   "thing": true,
+   "score": 0.896171,
+   "area_px": 4162
+  },
+  {
+   "id": 22,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.913522,
+   "area_px": 273
+  },
+  {
+   "id": 23,
+   "label": "person",
+   "thing": true,
+   "score": 0.984677,
+   "area_px": 8783
+  },
+  {
+   "id": 24,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.998387,
+   "area_px": 29139
+  },
+  {
+   "id": 25,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.721525,
+   "area_px": 908
+  },
+  {
+   "id": 26,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.9975,
+   "area_px": 1732
+  },
+  {
+   "id": 27,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.960307,
+   "area_px": 419
+  },
+  {
+   "id": 28,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.962525,
+   "area_px": 1378
+  },
+  {
+   "id": 29,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.999126,
+   "area_px": 193914
+  },
+  {
+   "id": 30,
+   "label": "light",
+   "thing": false,
+   "score": 0.926654,
+   "area_px": 3675
+  },
+  {
+   "id": 31,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.965222,
+   "area_px": 543
+  }
+ ]
+}

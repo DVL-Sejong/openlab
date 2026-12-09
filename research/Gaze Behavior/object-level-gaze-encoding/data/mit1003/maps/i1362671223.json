@@ -1,0 +1,337 @@
+{
+ "stimulus": "i1362671223",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 64508
+  },
+  {
+   "id": 1,
+   "label": "cup",
+   "thing": true,
+   "score": 0.777493,
+   "area_px": 253
+  },
+  {
+   "id": 2,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.960184,
+   "area_px": 2865
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.99381,
+   "area_px": 19413
+  },
+  {
+   "id": 4,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.808467,
+   "area_px": 1815
+  },
+  {
+   "id": 5,
+   "label": "cup",
+   "thing": true,
+   "score": 0.985351,
+   "area_px": 816
+  },
+  {
+   "id": 6,
+   "label": "bowl",
+   "thing": true,
+   "score": 0.762881,
+   "area_px": 1492
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.983296,
+   "area_px": 22077
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.999905,
+   "area_px": 196017
+  },
+  {
+   "id": 9,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.762667,
+   "area_px": 22164
+  },
+  {
+   "id": 10,
+   "label": "cup",
+   "thing": true,
+   "score": 0.972029,
+   "area_px": 697
+  },
+  {
+   "id": 11,
+   "label": "cup",
+   "thing": true,
+   "score": 0.962178,
+   "area_px": 811
+  },
+  {
+   "id": 12,
+   "label": "person",
+   "thing": true,
+   "score": 0.927098,
+   "area_px": 7675
+  },
+  {
+   "id": 13,
+   "label": "cup",
+   "thing": true,
+   "score": 0.83928,
+   "area_px": 339
+  },
+  {
+   "id": 14,
+   "label": "cup",
+   "thing": true,
+   "score": 0.593952,
+   "area_px": 198
+  },
+  {
+   "id": 15,
+   "label": "floor-other-merged",
+   "thing": false,
+   "score": 0.906178,
+   "area_px": 7402
+  },
+  {
+   "id": 16,
+   "label": "cup",
+   "thing": true,
+   "score": 0.923855,
+   "area_px": 383
+  },
+  {
+   "id": 17,
+   "label": "person",
+   "thing": true,
+   "score": 0.999481,
+   "area_px": 148539
+  },
+  {
+   "id": 18,
+   "label": "counter",
+   "thing": false,
+   "score": 0.855087,
+   "area_px": 28342
+  },
+  {
+   "id": 19,
+   "label": "person",
+   "thing": true,
+   "score": 0.999592,
+   "area_px": 85050
+  },
+  {
+   "id": 20,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.950695,
+   "area_px": 3801
+  },
+  {
+   "id": 21,
+   "label": "cup",
+   "thing": true,
+   "score": 0.90733,
+   "area_px": 489
+  },
+  {
+   "id": 22,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.827757,
+   "area_px": 879
+  },
+  {
+   "id": 23,
+   "label": "person",
+   "thing": true,
+   "score": 0.759619,
+   "area_px": 3875
+  },
+  {
+   "id": 24,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.997835,
+   "area_px": 7210
+  },
+  {
+   "id": 25,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.874727,
+   "area_px": 8498
+  },
+  {
+   "id": 26,
+   "label": "cup",
+   "thing": true,
+   "score": 0.692062,
+   "area_px": 415
+  },
+  {
+   "id": 27,
+   "label": "mirror-stuff",
+   "thing": false,
+   "score": 0.662281,
+   "area_px": 20415
+  },
+  {
+   "id": 28,
+   "label": "person",
+   "thing": true,
+   "score": 0.864614,
+   "area_px": 8472
+  },
+  {
+   "id": 29,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.979006,
+   "area_px": 2042
+  },
+  {
+   "id": 30,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.920408,
+   "area_px": 2765
+  },
+  {
+   "id": 31,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.974532,
+   "area_px": 2110
+  },
+  {
+   "id": 32,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.879272,
+   "area_px": 972
+  },
+  {
+   "id": 33,
+   "label": "cabinet-merged",
+   "thing": false,
+   "score": 0.98195,
+   "area_px": 44627
+  },
+  {
+   "id": 34,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.975504,
+   "area_px": 2316
+  },
+  {
+   "id": 35,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.976032,
+   "area_px": 2352
+  },
+  {
+   "id": 36,
+   "label": "cup",
+   "thing": true,
+   "score": 0.856344,
+   "area_px": 528
+  },
+  {
+   "id": 37,
+   "label": "shelf",
+   "thing": false,
+   "score": 0.716272,
+   "area_px": 34116
+  },
+  {
+   "id": 38,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.968815,
+   "area_px": 3188
+  },
+  {
+   "id": 39,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.961678,
+   "area_px": 1990
+  },
+  {
+   "id": 40,
+   "label": "cup",
+   "thing": true,
+   "score": 0.767761,
+   "area_px": 244
+  },
+  {
+   "id": 41,
+   "label": "cup",
+   "thing": true,
+   "score": 0.942815,
+   "area_px": 528
+  },
+  {
+   "id": 42,
+   "label": "cup",
+   "thing": true,
+   "score": 0.776086,
+   "area_px": 252
+  },
+  {
+   "id": 43,
+   "label": "cup",
+   "thing": true,
+   "score": 0.838334,
+   "area_px": 234
+  },
+  {
+   "id": 44,
+   "label": "cup",
+   "thing": true,
+   "score": 0.776602,
+   "area_px": 276
+  },
+  {
+   "id": 45,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.96678,
+   "area_px": 2404
+  },
+  {
+   "id": 46,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.870785,
+   "area_px": 20578
+  }
+ ]
+}

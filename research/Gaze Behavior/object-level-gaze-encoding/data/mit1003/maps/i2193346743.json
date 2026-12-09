@@ -1,0 +1,36 @@
+{
+ "stimulus": "i2193346743",
+ "height": 771,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 540792
+  },
+  {
+   "id": 1,
+   "label": "cardboard",
+   "thing": false,
+   "score": 0.774939,
+   "area_px": 28555
+  },
+  {
+   "id": 2,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.93772,
+   "area_px": 169109
+  },
+  {
+   "id": 3,
+   "label": "frisbee",
+   "thing": true,
+   "score": 0.907285,
+   "area_px": 51048
+  }
+ ]
+}

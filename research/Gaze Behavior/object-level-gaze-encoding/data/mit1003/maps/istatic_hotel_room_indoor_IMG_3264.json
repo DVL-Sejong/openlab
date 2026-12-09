@@ -1,0 +1,78 @@
+{
+ "stimulus": "istatic_hotel_room_indoor_IMG_3264",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 43367
+  },
+  {
+   "id": 1,
+   "label": "bed",
+   "thing": true,
+   "score": 0.991416,
+   "area_px": 369438
+  },
+  {
+   "id": 2,
+   "label": "blanket",
+   "thing": false,
+   "score": 0.733547,
+   "area_px": 1844
+  },
+  {
+   "id": 3,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.757957,
+   "area_px": 5683
+  },
+  {
+   "id": 4,
+   "label": "rug-merged",
+   "thing": false,
+   "score": 0.995394,
+   "area_px": 123354
+  },
+  {
+   "id": 5,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.997716,
+   "area_px": 133014
+  },
+  {
+   "id": 6,
+   "label": "cabinet-merged",
+   "thing": false,
+   "score": 0.778339,
+   "area_px": 16645
+  },
+  {
+   "id": 7,
+   "label": "chair",
+   "thing": true,
+   "score": 0.937789,
+   "area_px": 30503
+  },
+  {
+   "id": 8,
+   "label": "curtain",
+   "thing": false,
+   "score": 0.996786,
+   "area_px": 59378
+  },
+  {
+   "id": 9,
+   "label": "light",
+   "thing": false,
+   "score": 0.976053,
+   "area_px": 3206
+  }
+ ]
+}

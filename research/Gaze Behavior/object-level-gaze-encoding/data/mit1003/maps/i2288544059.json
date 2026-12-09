@@ -1,0 +1,36 @@
+{
+ "stimulus": "i2288544059",
+ "height": 793,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 509511
+  },
+  {
+   "id": 1,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.555473,
+   "area_px": 5391
+  },
+  {
+   "id": 2,
+   "label": "bird",
+   "thing": true,
+   "score": 0.999012,
+   "area_px": 161655
+  },
+  {
+   "id": 3,
+   "label": "wall-wood",
+   "thing": false,
+   "score": 0.789933,
+   "area_px": 135475
+  }
+ ]
+}

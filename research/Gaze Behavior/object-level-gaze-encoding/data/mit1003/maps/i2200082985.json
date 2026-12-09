@@ -1,0 +1,71 @@
+{
+ "stimulus": "i2200082985",
+ "height": 682,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 47722
+  },
+  {
+   "id": 1,
+   "label": "car",
+   "thing": true,
+   "score": 0.985584,
+   "area_px": 5342
+  },
+  {
+   "id": 2,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.990379,
+   "area_px": 203022
+  },
+  {
+   "id": 3,
+   "label": "road",
+   "thing": false,
+   "score": 0.995962,
+   "area_px": 88370
+  },
+  {
+   "id": 4,
+   "label": "car",
+   "thing": true,
+   "score": 0.998736,
+   "area_px": 22223
+  },
+  {
+   "id": 5,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.995618,
+   "area_px": 55300
+  },
+  {
+   "id": 6,
+   "label": "car",
+   "thing": true,
+   "score": 0.993775,
+   "area_px": 28859
+  },
+  {
+   "id": 7,
+   "label": "car",
+   "thing": true,
+   "score": 0.999334,
+   "area_px": 16931
+  },
+  {
+   "id": 8,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.987601,
+   "area_px": 230599
+  }
+ ]
+}

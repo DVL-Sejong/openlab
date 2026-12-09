@@ -1,0 +1,106 @@
+{
+ "stimulus": "istatic_barcelona_street_city_outdoor_2_2005_dsc04121",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 4962
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.933711,
+   "area_px": 224
+  },
+  {
+   "id": 2,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.995159,
+   "area_px": 503885
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.999089,
+   "area_px": 3413
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.999297,
+   "area_px": 3918
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.998555,
+   "area_px": 6915
+  },
+  {
+   "id": 6,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.960468,
+   "area_px": 448
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.999207,
+   "area_px": 3792
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.999151,
+   "area_px": 9856
+  },
+  {
+   "id": 9,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.973487,
+   "area_px": 28476
+  },
+  {
+   "id": 10,
+   "label": "person",
+   "thing": true,
+   "score": 0.999111,
+   "area_px": 7576
+  },
+  {
+   "id": 11,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.769205,
+   "area_px": 542
+  },
+  {
+   "id": 12,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.998185,
+   "area_px": 135872
+  },
+  {
+   "id": 13,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.991378,
+   "area_px": 76553
+  }
+ ]
+}

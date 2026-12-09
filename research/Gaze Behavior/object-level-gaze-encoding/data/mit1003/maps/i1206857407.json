@@ -1,0 +1,99 @@
+{
+ "stimulus": "i1206857407",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 1478
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.986947,
+   "area_px": 224
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.970541,
+   "area_px": 160
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.95984,
+   "area_px": 194
+  },
+  {
+   "id": 4,
+   "label": "boat",
+   "thing": true,
+   "score": 0.996569,
+   "area_px": 37125
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.9623,
+   "area_px": 335
+  },
+  {
+   "id": 6,
+   "label": "sea",
+   "thing": false,
+   "score": 0.998531,
+   "area_px": 276854
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.980139,
+   "area_px": 267
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.983585,
+   "area_px": 204
+  },
+  {
+   "id": 9,
+   "label": "person",
+   "thing": true,
+   "score": 0.986885,
+   "area_px": 233
+  },
+  {
+   "id": 10,
+   "label": "bird",
+   "thing": true,
+   "score": 0.996475,
+   "area_px": 677
+  },
+  {
+   "id": 11,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999654,
+   "area_px": 468456
+  },
+  {
+   "id": 12,
+   "label": "person",
+   "thing": true,
+   "score": 0.931103,
+   "area_px": 225
+  }
+ ]
+}

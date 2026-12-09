@@ -1,0 +1,57 @@
+{
+ "stimulus": "i2287732726",
+ "height": 680,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 15617
+  },
+  {
+   "id": 1,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.993511,
+   "area_px": 354188
+  },
+  {
+   "id": 2,
+   "label": "bowl",
+   "thing": true,
+   "score": 0.921097,
+   "area_px": 1326
+  },
+  {
+   "id": 3,
+   "label": "road",
+   "thing": false,
+   "score": 0.86442,
+   "area_px": 58456
+  },
+  {
+   "id": 4,
+   "label": "car",
+   "thing": true,
+   "score": 0.981155,
+   "area_px": 245790
+  },
+  {
+   "id": 5,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.921419,
+   "area_px": 9629
+  },
+  {
+   "id": 6,
+   "label": "dog",
+   "thing": true,
+   "score": 0.997905,
+   "area_px": 11314
+  }
+ ]
+}

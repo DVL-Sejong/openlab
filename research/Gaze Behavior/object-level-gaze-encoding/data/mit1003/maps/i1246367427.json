@@ -1,0 +1,85 @@
+{
+ "stimulus": "i1246367427",
+ "height": 1024,
+ "width": 768,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 131963
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.954709,
+   "area_px": 103408
+  },
+  {
+   "id": 2,
+   "label": "platform",
+   "thing": false,
+   "score": 0.943286,
+   "area_px": 59272
+  },
+  {
+   "id": 3,
+   "label": "floor-other-merged",
+   "thing": false,
+   "score": 0.98809,
+   "area_px": 211175
+  },
+  {
+   "id": 4,
+   "label": "door-stuff",
+   "thing": false,
+   "score": 0.938754,
+   "area_px": 19445
+  },
+  {
+   "id": 5,
+   "label": "ceiling-merged",
+   "thing": false,
+   "score": 0.62164,
+   "area_px": 14573
+  },
+  {
+   "id": 6,
+   "label": "window-other",
+   "thing": false,
+   "score": 0.658137,
+   "area_px": 5480
+  },
+  {
+   "id": 7,
+   "label": "stairs",
+   "thing": false,
+   "score": 0.996024,
+   "area_px": 30279
+  },
+  {
+   "id": 8,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.958996,
+   "area_px": 197270
+  },
+  {
+   "id": 9,
+   "label": "light",
+   "thing": false,
+   "score": 0.909201,
+   "area_px": 8129
+  },
+  {
+   "id": 10,
+   "label": "paper-merged",
+   "thing": false,
+   "score": 0.810926,
+   "area_px": 5438
+  }
+ ]
+}

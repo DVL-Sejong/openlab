@@ -1,0 +1,99 @@
+{
+ "stimulus": "i130022388",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 85908
+  },
+  {
+   "id": 1,
+   "label": "chair",
+   "thing": true,
+   "score": 0.998986,
+   "area_px": 10670
+  },
+  {
+   "id": 2,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.837143,
+   "area_px": 24510
+  },
+  {
+   "id": 3,
+   "label": "ceiling-merged",
+   "thing": false,
+   "score": 0.933138,
+   "area_px": 28160
+  },
+  {
+   "id": 4,
+   "label": "floor-other-merged",
+   "thing": false,
+   "score": 0.966102,
+   "area_px": 16883
+  },
+  {
+   "id": 5,
+   "label": "chair",
+   "thing": true,
+   "score": 0.998468,
+   "area_px": 9052
+  },
+  {
+   "id": 6,
+   "label": "chair",
+   "thing": true,
+   "score": 0.924146,
+   "area_px": 2989
+  },
+  {
+   "id": 7,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.986814,
+   "area_px": 541532
+  },
+  {
+   "id": 8,
+   "label": "chair",
+   "thing": true,
+   "score": 0.984537,
+   "area_px": 4725
+  },
+  {
+   "id": 9,
+   "label": "chair",
+   "thing": true,
+   "score": 0.99831,
+   "area_px": 12176
+  },
+  {
+   "id": 10,
+   "label": "chair",
+   "thing": true,
+   "score": 0.86306,
+   "area_px": 2519
+  },
+  {
+   "id": 11,
+   "label": "light",
+   "thing": false,
+   "score": 0.986197,
+   "area_px": 18110
+  },
+  {
+   "id": 12,
+   "label": "paper-merged",
+   "thing": false,
+   "score": 0.875699,
+   "area_px": 29198
+  }
+ ]
+}

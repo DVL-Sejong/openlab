@@ -1,0 +1,22 @@
+{
+ "stimulus": "i2201034412",
+ "height": 683,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 647
+  },
+  {
+   "id": 1,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.792511,
+   "area_px": 698745
+  }
+ ]
+}

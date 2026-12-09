@@ -56,6 +56,37 @@ class Measures(unittest.TestCase):
         s = og.transition_scores([1, 2, 1, 3], [1, 3])
         self.assertEqual((s['lcs'], s['ed'], s['nlcs'], s['ned']), (2, 2, 0.5, 0.5))
 
+    def test_precision(self):
+        self.assertEqual(og.transition_scores([1, 2, 1, 3], [1, 3, 4, 5])['precision'], 0.5)
+        self.assertIsNone(og.transition_scores([1, 2], [])['precision'])
+
+    def test_direct_comparison(self):
+        c = og.compare_sequences([1, 2, 1, 3], [1, 3])
+        self.assertEqual((c['identical'], c['same_set'], c['lcs_over_longer']), (False, False, 0.5))
+        c = og.compare_sequences([1, 2, 1], [2, 1])
+        self.assertEqual((c['identical'], c['same_set']), (False, True))
+        self.assertIsNone(og.compare_sequences([1, 2], [])['lcs_over_longer'])
+
+    def test_sequence_measures(self):
+        self.assertEqual(og.sequence_measures([1, 2, 1, 3, 1]), dict(units=3, transitions=4, revisits=2))
+        self.assertEqual(og.sequence_measures([]), dict(units=0, transitions=0, revisits=0))
+
+    def test_dwell_times(self):
+        events = [og.Fixation(0, 20_000, 0.0, 0.0, 4, 3), og.Fixation(50_000, 50_000, 0.0, 0.0, 7, 1),
+                  og.Fixation(80_000, 100_000, 0.0, 0.0, 4, 3)]
+        d = og.dwell_times(events, 10_000.0)
+        self.assertEqual(d, {4: 60_000.0, 7: 10_000.0})
+        self.assertEqual(og.longest_dwell([d, {7: 70_000.0}]), 7)
+        self.assertIsNone(og.longest_dwell([]))
+
+    def test_transitions_over_observers(self):
+        a = og.transition_counts([[1, 2, 1, 3], [2, 1]])
+        self.assertEqual(a[frozenset((1, 2))], 3)
+        self.assertEqual(og.most_frequent_transitions(a), {frozenset((1, 2))})
+        self.assertEqual(og.transition_counts([[1, 2, 1]], ordered=True), {(1, 2): 1, (2, 1): 1})
+        b = og.transition_counts([[1, 3, 1, 2]])
+        self.assertAlmostEqual(og.distribution_overlap(a, b), 0.25 + 1 / 3)
+
     def test_identical_paths(self):
         pts = [(2.0, 2.0), (10.0, 2.0), (10.0, 8.0)]
         g = og.path_geometry(pts, pts, (10, 20), 2.0)

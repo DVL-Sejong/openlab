@@ -1,0 +1,99 @@
+{
+ "stimulus": "i2230355522",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 58727
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.960532,
+   "area_px": 30
+  },
+  {
+   "id": 2,
+   "label": "boat",
+   "thing": true,
+   "score": 0.99974,
+   "area_px": 30386
+  },
+  {
+   "id": 3,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.978706,
+   "area_px": 125500
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.838621,
+   "area_px": 2046
+  },
+  {
+   "id": 5,
+   "label": "sea",
+   "thing": false,
+   "score": 0.984969,
+   "area_px": 224577
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.944953,
+   "area_px": 48
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.901183,
+   "area_px": 53
+  },
+  {
+   "id": 8,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.889313,
+   "area_px": 8467
+  },
+  {
+   "id": 9,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999625,
+   "area_px": 199372
+  },
+  {
+   "id": 10,
+   "label": "person",
+   "thing": true,
+   "score": 0.933473,
+   "area_px": 75
+  },
+  {
+   "id": 11,
+   "label": "mountain-merged",
+   "thing": false,
+   "score": 0.80415,
+   "area_px": 9120
+  },
+  {
+   "id": 12,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.967039,
+   "area_px": 128031
+  }
+ ]
+}

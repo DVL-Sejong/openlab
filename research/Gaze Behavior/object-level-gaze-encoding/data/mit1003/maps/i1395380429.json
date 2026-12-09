@@ -1,0 +1,141 @@
+{
+ "stimulus": "i1395380429",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 71964
+  },
+  {
+   "id": 1,
+   "label": "fruit",
+   "thing": false,
+   "score": 0.91156,
+   "area_px": 15132
+  },
+  {
+   "id": 2,
+   "label": "backpack",
+   "thing": true,
+   "score": 0.758998,
+   "area_px": 8128
+  },
+  {
+   "id": 3,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.90064,
+   "area_px": 157305
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.999631,
+   "area_px": 14152
+  },
+  {
+   "id": 5,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.577394,
+   "area_px": 7668
+  },
+  {
+   "id": 6,
+   "label": "floor-other-merged",
+   "thing": false,
+   "score": 0.869808,
+   "area_px": 4997
+  },
+  {
+   "id": 7,
+   "label": "door-stuff",
+   "thing": false,
+   "score": 0.979928,
+   "area_px": 16769
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.851883,
+   "area_px": 247129
+  },
+  {
+   "id": 9,
+   "label": "dirt-merged",
+   "thing": false,
+   "score": 0.96006,
+   "area_px": 18559
+  },
+  {
+   "id": 10,
+   "label": "person",
+   "thing": true,
+   "score": 0.719554,
+   "area_px": 680
+  },
+  {
+   "id": 11,
+   "label": "rock-merged",
+   "thing": false,
+   "score": 0.967195,
+   "area_px": 49845
+  },
+  {
+   "id": 12,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.993764,
+   "area_px": 4749
+  },
+  {
+   "id": 13,
+   "label": "food-other-merged",
+   "thing": false,
+   "score": 0.979259,
+   "area_px": 7997
+  },
+  {
+   "id": 14,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999234,
+   "area_px": 104167
+  },
+  {
+   "id": 15,
+   "label": "window-other",
+   "thing": false,
+   "score": 0.874563,
+   "area_px": 3787
+  },
+  {
+   "id": 16,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.983779,
+   "area_px": 24811
+  },
+  {
+   "id": 17,
+   "label": "paper-merged",
+   "thing": false,
+   "score": 0.725676,
+   "area_px": 27911
+  },
+  {
+   "id": 18,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.881974,
+   "area_px": 682
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "stimulus": "i1040585936",
+ "height": 1024,
+ "width": 682,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 30079
+  },
+  {
+   "id": 1,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.96556,
+   "area_px": 3965
+  },
+  {
+   "id": 2,
+   "label": "bowl",
+   "thing": true,
+   "score": 0.997978,
+   "area_px": 33394
+  },
+  {
+   "id": 3,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.998048,
+   "area_px": 7032
+  },
+  {
+   "id": 4,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.969722,
+   "area_px": 8171
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.999862,
+   "area_px": 139096
+  },
+  {
+   "id": 6,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.949416,
+   "area_px": 253148
+  },
+  {
+   "id": 7,
+   "label": "wall-brick",
+   "thing": false,
+   "score": 0.959458,
+   "area_px": 16307
+  },
+  {
+   "id": 8,
+   "label": "cup",
+   "thing": true,
+   "score": 0.731607,
+   "area_px": 1694
+  },
+  {
+   "id": 9,
+   "label": "window-blind",
+   "thing": false,
+   "score": 0.977891,
+   "area_px": 63410
+  },
+  {
+   "id": 10,
+   "label": "wine glass",
+   "thing": true,
+   "score": 0.848026,
+   "area_px": 21737
+  },
+  {
+   "id": 11,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.996915,
+   "area_px": 7954
+  },
+  {
+   "id": 12,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.970822,
+   "area_px": 46639
+  },
+  {
+   "id": 13,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.978871,
+   "area_px": 2532
+  },
+  {
+   "id": 14,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.770552,
+   "area_px": 3781
+  },
+  {
+   "id": 15,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.999359,
+   "area_px": 46414
+  },
+  {
+   "id": 16,
+   "label": "spoon",
+   "thing": true,
+   "score": 0.964807,
+   "area_px": 814
+  },
+  {
+   "id": 17,
+   "label": "knife",
+   "thing": true,
+   "score": 0.986199,
+   "area_px": 6517
+  },
+  {
+   "id": 18,
+   "label": "fork",
+   "thing": true,
+   "score": 0.935427,
+   "area_px": 5684
+  }
+ ]
+}

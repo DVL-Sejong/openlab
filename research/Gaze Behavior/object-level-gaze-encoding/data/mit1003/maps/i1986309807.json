@@ -1,0 +1,99 @@
+{
+ "stimulus": "i1986309807",
+ "height": 1024,
+ "width": 768,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 10827
+  },
+  {
+   "id": 1,
+   "label": "laptop",
+   "thing": true,
+   "score": 0.972385,
+   "area_px": 40152
+  },
+  {
+   "id": 2,
+   "label": "vase",
+   "thing": true,
+   "score": 0.952895,
+   "area_px": 2448
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.999924,
+   "area_px": 257869
+  },
+  {
+   "id": 4,
+   "label": "flower",
+   "thing": false,
+   "score": 0.945687,
+   "area_px": 1650
+  },
+  {
+   "id": 5,
+   "label": "backpack",
+   "thing": true,
+   "score": 0.991681,
+   "area_px": 35016
+  },
+  {
+   "id": 6,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.749146,
+   "area_px": 4810
+  },
+  {
+   "id": 7,
+   "label": "floor-other-merged",
+   "thing": false,
+   "score": 0.975402,
+   "area_px": 251016
+  },
+  {
+   "id": 8,
+   "label": "laptop",
+   "thing": true,
+   "score": 0.998739,
+   "area_px": 49319
+  },
+  {
+   "id": 9,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.980949,
+   "area_px": 100141
+  },
+  {
+   "id": 10,
+   "label": "vase",
+   "thing": true,
+   "score": 0.957096,
+   "area_px": 2633
+  },
+  {
+   "id": 11,
+   "label": "window-other",
+   "thing": false,
+   "score": 0.882418,
+   "area_px": 5844
+  },
+  {
+   "id": 12,
+   "label": "paper-merged",
+   "thing": false,
+   "score": 0.838137,
+   "area_px": 24707
+  }
+ ]
+}

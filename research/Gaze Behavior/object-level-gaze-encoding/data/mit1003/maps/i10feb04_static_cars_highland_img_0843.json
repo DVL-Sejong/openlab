@@ -1,0 +1,64 @@
+{
+ "stimulus": "i10feb04_static_cars_highland_img_0843",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 12792
+  },
+  {
+   "id": 1,
+   "label": "car",
+   "thing": true,
+   "score": 0.974268,
+   "area_px": 61536
+  },
+  {
+   "id": 2,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.955142,
+   "area_px": 101639
+  },
+  {
+   "id": 3,
+   "label": "snow",
+   "thing": false,
+   "score": 0.990036,
+   "area_px": 23845
+  },
+  {
+   "id": 4,
+   "label": "door-stuff",
+   "thing": false,
+   "score": 0.969685,
+   "area_px": 5309
+  },
+  {
+   "id": 5,
+   "label": "road",
+   "thing": false,
+   "score": 0.977007,
+   "area_px": 578142
+  },
+  {
+   "id": 6,
+   "label": "car",
+   "thing": true,
+   "score": 0.980345,
+   "area_px": 847
+  },
+  {
+   "id": 7,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.966292,
+   "area_px": 2322
+  }
+ ]
+}

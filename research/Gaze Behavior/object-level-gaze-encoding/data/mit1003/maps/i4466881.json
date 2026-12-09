@@ -1,0 +1,43 @@
+{
+ "stimulus": "i4466881",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 1793
+  },
+  {
+   "id": 1,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.976927,
+   "area_px": 739353
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.999771,
+   "area_px": 28866
+  },
+  {
+   "id": 3,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.991998,
+   "area_px": 3895
+  },
+  {
+   "id": 4,
+   "label": "window-other",
+   "thing": false,
+   "score": 0.953352,
+   "area_px": 12525
+  }
+ ]
+}

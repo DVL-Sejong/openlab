@@ -1,10 +1,9 @@
 #!/usr/bin/env python3
-"""Encode every observation of a recording and report the fidelity of each encoding.
+"""Encode every observation of a recording and score each encoding against the reference sequence.
 
-    python3 examples/evaluate_recording.py free_viewing
     python3 examples/evaluate_recording.py visual_search --workers 4
-    python3 examples/evaluate_recording.py free_viewing --no-path-geometry
-    python3 examples/evaluate_recording.py free_viewing --csv scores.csv
+    python3 examples/evaluate_recording.py mit1003 --workers 4 --no-path-geometry
+    python3 examples/evaluate_recording.py visual_search --csv scores.csv
 """
 from __future__ import annotations
 import argparse, csv, json, statistics, sys
@@ -14,7 +13,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import olgaze as og
 
-ENCODINGS = ('object-level', 'majority-after', 'I-VT')
+ENCODINGS = ('proposed', 'I-VT, mode', 'I-VT')
 
 
 def evaluate_observation(task):
@@ -26,8 +25,8 @@ def evaluate_observation(task):
     if len(t) == 0:
         return dict(observation=row['observation'], evaluated=False, reference=[], rows=out)
     events = {
-        'object-level': og.encode_object_level(t, x, y, unit_map, rec.radius_px, rec.theta_px_per_ms),
-        'majority-after': og.encode_coordinate_level(t, x, y, unit_map, rec.theta_px_per_ms, 'majority', rec.radius_px),
+        'proposed': og.encode_object_level(t, x, y, unit_map, rec.radius_px, rec.theta_px_per_ms),
+        'I-VT, mode': og.encode_coordinate_level(t, x, y, unit_map, rec.theta_px_per_ms, 'mode', rec.radius_px),
         'I-VT': og.encode_coordinate_level(t, x, y, unit_map, rec.theta_px_per_ms, 'centroid'),
     }
     reference = og.reference_sequence(x, y, unit_map, rec.radius_px)
@@ -81,20 +80,20 @@ def main():
     rec = og.RECORDINGS[a.recording]
     print(f"{a.recording}: {s['observations']} observations, {s['evaluation_set']} in the evaluation set, "
           f"median reference length {s['median_reference_length']:g}")
-    print(f"threshold {rec.theta_deg_per_s:.3f} deg/s, stabilization radius {rec.radius_deg} deg ({rec.radius_px:.2f} px)")
+    print(f"velocity threshold {rec.theta_deg_per_s:.3f} deg/s, selected radius {rec.radius_deg} deg ({rec.radius_px:.2f} px)")
     print(f"{'encoding':16s} {'scored':>7s} {'excl.':>6s} {'LCS':>7s} {'ED':>7s} {'Jaccard':>8s} {'DTW':>9s} {'Frechet':>8s}")
     f = lambda v, fmt: '-' if v is None else format(v, fmt)
     for name, e in s['encodings'].items():
         print(f"{name:16s} {e['scored']:7d} {e['excluded']:6d} {f(e['nlcs'], '.3f'):>7s} {f(e['ned'], '.3f'):>7s} "
-              f"{f(e['jaccard'], '.3f'):>8s} {f(e['dtw'], ',.0f'):>9s} {f(e['frechet'], '.1f'):>8s}")
+              f"{f(e['jaccard'], '.3f'):>8s} {f(e['dtw'], ',.1f'):>9s} {f(e['frechet'], '.1f'):>8s}")
     if a.csv:
         rows = [q for r in results for q in r['rows']]
         with open(a.csv, 'w', newline='') as fh:
             w = csv.DictWriter(fh, fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)
         print('written', a.csv)
     exp = Path(__file__).resolve().parent.parent / 'expected' / 'summary.json'
-    if exp.exists():
-        want = json.loads(exp.read_text())[a.recording]
+    want = json.loads(exp.read_text()).get(a.recording) if exp.exists() else None
+    if want:
         ok = want['evaluation_set'] == s['evaluation_set']
         for name, e in s['encodings'].items():
             for k, v in want['encodings'][name].items():

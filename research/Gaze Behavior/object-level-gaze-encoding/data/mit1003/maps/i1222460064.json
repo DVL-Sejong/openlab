@@ -1,0 +1,211 @@
+{
+ "stimulus": "i1222460064",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 71266
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.970479,
+   "area_px": 348
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.95606,
+   "area_px": 2388
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.801135,
+   "area_px": 192
+  },
+  {
+   "id": 4,
+   "label": "chair",
+   "thing": true,
+   "score": 0.882434,
+   "area_px": 2118
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.986844,
+   "area_px": 4218
+  },
+  {
+   "id": 6,
+   "label": "floor-other-merged",
+   "thing": false,
+   "score": 0.966989,
+   "area_px": 36431
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.962981,
+   "area_px": 5441
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.910728,
+   "area_px": 2086
+  },
+  {
+   "id": 9,
+   "label": "person",
+   "thing": true,
+   "score": 0.998166,
+   "area_px": 7876
+  },
+  {
+   "id": 10,
+   "label": "wall-tile",
+   "thing": false,
+   "score": 0.989117,
+   "area_px": 69356
+  },
+  {
+   "id": 11,
+   "label": "cardboard",
+   "thing": false,
+   "score": 0.842188,
+   "area_px": 1455
+  },
+  {
+   "id": 12,
+   "label": "door-stuff",
+   "thing": false,
+   "score": 0.988312,
+   "area_px": 80535
+  },
+  {
+   "id": 13,
+   "label": "person",
+   "thing": true,
+   "score": 0.994498,
+   "area_px": 3782
+  },
+  {
+   "id": 14,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.989216,
+   "area_px": 1991
+  },
+  {
+   "id": 15,
+   "label": "road",
+   "thing": false,
+   "score": 0.973256,
+   "area_px": 22792
+  },
+  {
+   "id": 16,
+   "label": "person",
+   "thing": true,
+   "score": 0.992876,
+   "area_px": 3648
+  },
+  {
+   "id": 17,
+   "label": "person",
+   "thing": true,
+   "score": 0.978317,
+   "area_px": 412
+  },
+  {
+   "id": 18,
+   "label": "umbrella",
+   "thing": true,
+   "score": 0.936125,
+   "area_px": 419
+  },
+  {
+   "id": 19,
+   "label": "person",
+   "thing": true,
+   "score": 0.819777,
+   "area_px": 213
+  },
+  {
+   "id": 20,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.974343,
+   "area_px": 55186
+  },
+  {
+   "id": 21,
+   "label": "chair",
+   "thing": true,
+   "score": 0.843672,
+   "area_px": 1604
+  },
+  {
+   "id": 22,
+   "label": "wall-wood",
+   "thing": false,
+   "score": 0.584301,
+   "area_px": 3478
+  },
+  {
+   "id": 23,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.958671,
+   "area_px": 290648
+  },
+  {
+   "id": 24,
+   "label": "chair",
+   "thing": true,
+   "score": 0.925067,
+   "area_px": 1603
+  },
+  {
+   "id": 25,
+   "label": "book",
+   "thing": true,
+   "score": 0.765222,
+   "area_px": 327
+  },
+  {
+   "id": 26,
+   "label": "umbrella",
+   "thing": true,
+   "score": 0.89355,
+   "area_px": 1097
+  },
+  {
+   "id": 27,
+   "label": "book",
+   "thing": true,
+   "score": 0.851774,
+   "area_px": 242
+  },
+  {
+   "id": 28,
+   "label": "window-other",
+   "thing": false,
+   "score": 0.958978,
+   "area_px": 115280
+  }
+ ]
+}

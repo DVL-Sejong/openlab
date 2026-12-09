@@ -1,0 +1,169 @@
+{
+ "stimulus": "istatic_street_outdoor_palma_mallorca_spain_IMG_0714",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 31393
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.9459,
+   "area_px": 206
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.990692,
+   "area_px": 540
+  },
+  {
+   "id": 3,
+   "label": "dog",
+   "thing": true,
+   "score": 0.678229,
+   "area_px": 308
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.902343,
+   "area_px": 610
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.997294,
+   "area_px": 787
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.996574,
+   "area_px": 922
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.902514,
+   "area_px": 913
+  },
+  {
+   "id": 8,
+   "label": "dirt-merged",
+   "thing": false,
+   "score": 0.959763,
+   "area_px": 263795
+  },
+  {
+   "id": 9,
+   "label": "person",
+   "thing": true,
+   "score": 0.995704,
+   "area_px": 1931
+  },
+  {
+   "id": 10,
+   "label": "bench",
+   "thing": true,
+   "score": 0.92336,
+   "area_px": 417
+  },
+  {
+   "id": 11,
+   "label": "person",
+   "thing": true,
+   "score": 0.914615,
+   "area_px": 300
+  },
+  {
+   "id": 12,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.801234,
+   "area_px": 5501
+  },
+  {
+   "id": 13,
+   "label": "person",
+   "thing": true,
+   "score": 0.985082,
+   "area_px": 572
+  },
+  {
+   "id": 14,
+   "label": "person",
+   "thing": true,
+   "score": 0.965992,
+   "area_px": 329
+  },
+  {
+   "id": 15,
+   "label": "person",
+   "thing": true,
+   "score": 0.966236,
+   "area_px": 539
+  },
+  {
+   "id": 16,
+   "label": "person",
+   "thing": true,
+   "score": 0.985456,
+   "area_px": 380
+  },
+  {
+   "id": 17,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.554463,
+   "area_px": 680
+  },
+  {
+   "id": 18,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999559,
+   "area_px": 216620
+  },
+  {
+   "id": 19,
+   "label": "bench",
+   "thing": true,
+   "score": 0.65453,
+   "area_px": 99
+  },
+  {
+   "id": 20,
+   "label": "bench",
+   "thing": true,
+   "score": 0.89944,
+   "area_px": 1191
+  },
+  {
+   "id": 21,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.998955,
+   "area_px": 258019
+  },
+  {
+   "id": 22,
+   "label": "bench",
+   "thing": true,
+   "score": 0.6005,
+   "area_px": 380
+  }
+ ]
+}

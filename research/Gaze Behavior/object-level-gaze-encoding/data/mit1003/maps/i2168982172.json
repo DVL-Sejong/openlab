@@ -1,0 +1,50 @@
+{
+ "stimulus": "i2168982172",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 7469
+  },
+  {
+   "id": 1,
+   "label": "bed",
+   "thing": true,
+   "score": 0.962641,
+   "area_px": 387716
+  },
+  {
+   "id": 2,
+   "label": "floor-other-merged",
+   "thing": false,
+   "score": 0.925605,
+   "area_px": 138644
+  },
+  {
+   "id": 3,
+   "label": "dog",
+   "thing": true,
+   "score": 0.998455,
+   "area_px": 141074
+  },
+  {
+   "id": 4,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.966212,
+   "area_px": 12242
+  },
+  {
+   "id": 5,
+   "label": "dog",
+   "thing": true,
+   "score": 0.998271,
+   "area_px": 99287
+  }
+ ]
+}

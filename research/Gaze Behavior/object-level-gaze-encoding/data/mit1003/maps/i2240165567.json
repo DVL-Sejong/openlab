@@ -1,0 +1,127 @@
+{
+ "stimulus": "i2240165567",
+ "height": 1024,
+ "width": 768,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 94206
+  },
+  {
+   "id": 1,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.940011,
+   "area_px": 15846
+  },
+  {
+   "id": 2,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.991706,
+   "area_px": 7051
+  },
+  {
+   "id": 3,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.995571,
+   "area_px": 21092
+  },
+  {
+   "id": 4,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.533094,
+   "area_px": 11453
+  },
+  {
+   "id": 5,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.996081,
+   "area_px": 20366
+  },
+  {
+   "id": 6,
+   "label": "door-stuff",
+   "thing": false,
+   "score": 0.991598,
+   "area_px": 42461
+  },
+  {
+   "id": 7,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.97599,
+   "area_px": 94012
+  },
+  {
+   "id": 8,
+   "label": "rug-merged",
+   "thing": false,
+   "score": 0.987962,
+   "area_px": 148698
+  },
+  {
+   "id": 9,
+   "label": "stairs",
+   "thing": false,
+   "score": 0.789751,
+   "area_px": 16820
+  },
+  {
+   "id": 10,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.987107,
+   "area_px": 27100
+  },
+  {
+   "id": 11,
+   "label": "cabinet-merged",
+   "thing": false,
+   "score": 0.598925,
+   "area_px": 9135
+  },
+  {
+   "id": 12,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.997527,
+   "area_px": 14020
+  },
+  {
+   "id": 13,
+   "label": "shelf",
+   "thing": false,
+   "score": 0.931502,
+   "area_px": 230288
+  },
+  {
+   "id": 14,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.992633,
+   "area_px": 7798
+  },
+  {
+   "id": 15,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.901811,
+   "area_px": 18957
+  },
+  {
+   "id": 16,
+   "label": "paper-merged",
+   "thing": false,
+   "score": 0.827918,
+   "area_px": 7129
+  }
+ ]
+}

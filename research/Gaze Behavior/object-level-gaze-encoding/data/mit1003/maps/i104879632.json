@@ -1,0 +1,78 @@
+{
+ "stimulus": "i104879632",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 284211
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.963417,
+   "area_px": 2325
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.999894,
+   "area_px": 15272
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.998189,
+   "area_px": 12753
+  },
+  {
+   "id": 4,
+   "label": "sand",
+   "thing": false,
+   "score": 0.944919,
+   "area_px": 163569
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.999084,
+   "area_px": 8453
+  },
+  {
+   "id": 6,
+   "label": "dirt-merged",
+   "thing": false,
+   "score": 0.840289,
+   "area_px": 17001
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.999882,
+   "area_px": 13602
+  },
+  {
+   "id": 8,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.998976,
+   "area_px": 230731
+  },
+  {
+   "id": 9,
+   "label": "tent",
+   "thing": false,
+   "score": 0.983265,
+   "area_px": 38515
+  }
+ ]
+}

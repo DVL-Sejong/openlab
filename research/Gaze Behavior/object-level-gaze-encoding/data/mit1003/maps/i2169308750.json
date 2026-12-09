@@ -1,0 +1,43 @@
+{
+ "stimulus": "i2169308750",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 6338
+  },
+  {
+   "id": 1,
+   "label": "snow",
+   "thing": false,
+   "score": 0.994957,
+   "area_px": 247043
+  },
+  {
+   "id": 2,
+   "label": "horse",
+   "thing": true,
+   "score": 0.986816,
+   "area_px": 135495
+  },
+  {
+   "id": 3,
+   "label": "gravel",
+   "thing": false,
+   "score": 0.720742,
+   "area_px": 87030
+  },
+  {
+   "id": 4,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.996895,
+   "area_px": 310526
+  }
+ ]
+}

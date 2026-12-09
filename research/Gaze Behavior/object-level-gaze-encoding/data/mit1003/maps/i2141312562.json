@@ -1,0 +1,43 @@
+{
+ "stimulus": "i2141312562",
+ "height": 1024,
+ "width": 768,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 4042
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.997899,
+   "area_px": 318985
+  },
+  {
+   "id": 2,
+   "label": "towel",
+   "thing": false,
+   "score": 0.968081,
+   "area_px": 278020
+  },
+  {
+   "id": 3,
+   "label": "door-stuff",
+   "thing": false,
+   "score": 0.972618,
+   "area_px": 22242
+  },
+  {
+   "id": 4,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.996966,
+   "area_px": 163143
+  }
+ ]
+}

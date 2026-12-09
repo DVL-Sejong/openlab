@@ -1,0 +1,43 @@
+{
+ "stimulus": "i2199632150",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 81044
+  },
+  {
+   "id": 1,
+   "label": "cup",
+   "thing": true,
+   "score": 0.964573,
+   "area_px": 147233
+  },
+  {
+   "id": 2,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.963179,
+   "area_px": 516478
+  },
+  {
+   "id": 3,
+   "label": "fruit",
+   "thing": false,
+   "score": 0.573829,
+   "area_px": 30768
+  },
+  {
+   "id": 4,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.912978,
+   "area_px": 10909
+  }
+ ]
+}

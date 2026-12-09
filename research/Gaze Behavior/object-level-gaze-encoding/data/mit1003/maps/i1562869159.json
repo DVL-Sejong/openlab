@@ -1,0 +1,36 @@
+{
+ "stimulus": "i1562869159",
+ "height": 691,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 20073
+  },
+  {
+   "id": 1,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.996274,
+   "area_px": 451816
+  },
+  {
+   "id": 2,
+   "label": "road",
+   "thing": false,
+   "score": 0.902981,
+   "area_px": 43919
+  },
+  {
+   "id": 3,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.999306,
+   "area_px": 191776
+  }
+ ]
+}

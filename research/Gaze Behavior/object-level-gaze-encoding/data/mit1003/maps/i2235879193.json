@@ -1,0 +1,57 @@
+{
+ "stimulus": "i2235879193",
+ "height": 1024,
+ "width": 768,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 147503
+  },
+  {
+   "id": 1,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.964974,
+   "area_px": 34966
+  },
+  {
+   "id": 2,
+   "label": "river",
+   "thing": false,
+   "score": 0.881532,
+   "area_px": 224307
+  },
+  {
+   "id": 3,
+   "label": "bird",
+   "thing": true,
+   "score": 0.997336,
+   "area_px": 4562
+  },
+  {
+   "id": 4,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.918285,
+   "area_px": 32814
+  },
+  {
+   "id": 5,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999367,
+   "area_px": 274776
+  },
+  {
+   "id": 6,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.99477,
+   "area_px": 67504
+  }
+ ]
+}

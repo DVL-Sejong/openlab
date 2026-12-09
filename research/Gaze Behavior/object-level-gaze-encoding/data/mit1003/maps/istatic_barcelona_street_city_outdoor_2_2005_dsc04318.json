@@ -1,0 +1,141 @@
+{
+ "stimulus": "istatic_barcelona_street_city_outdoor_2_2005_dsc04318",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 17078
+  },
+  {
+   "id": 1,
+   "label": "truck",
+   "thing": true,
+   "score": 0.969333,
+   "area_px": 4970
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.960969,
+   "area_px": 631
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.993611,
+   "area_px": 802
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.977841,
+   "area_px": 709
+  },
+  {
+   "id": 5,
+   "label": "bench",
+   "thing": true,
+   "score": 0.996883,
+   "area_px": 2221
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.993216,
+   "area_px": 1424
+  },
+  {
+   "id": 7,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.961681,
+   "area_px": 212560
+  },
+  {
+   "id": 8,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.939305,
+   "area_px": 8464
+  },
+  {
+   "id": 9,
+   "label": "person",
+   "thing": true,
+   "score": 0.996323,
+   "area_px": 1415
+  },
+  {
+   "id": 10,
+   "label": "person",
+   "thing": true,
+   "score": 0.996561,
+   "area_px": 1655
+  },
+  {
+   "id": 11,
+   "label": "door-stuff",
+   "thing": false,
+   "score": 0.944477,
+   "area_px": 11412
+  },
+  {
+   "id": 12,
+   "label": "person",
+   "thing": true,
+   "score": 0.995704,
+   "area_px": 866
+  },
+  {
+   "id": 13,
+   "label": "road",
+   "thing": false,
+   "score": 0.762267,
+   "area_px": 546
+  },
+  {
+   "id": 14,
+   "label": "person",
+   "thing": true,
+   "score": 0.829915,
+   "area_px": 374
+  },
+  {
+   "id": 15,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.990863,
+   "area_px": 127498
+  },
+  {
+   "id": 16,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.924312,
+   "area_px": 35001
+  },
+  {
+   "id": 17,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.999439,
+   "area_px": 358581
+  },
+  {
+   "id": 18,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.599731,
+   "area_px": 225
+  }
+ ]
+}

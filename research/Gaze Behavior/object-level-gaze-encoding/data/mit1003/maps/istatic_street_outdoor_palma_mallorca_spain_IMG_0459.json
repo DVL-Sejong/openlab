@@ -1,0 +1,50 @@
+{
+ "stimulus": "istatic_street_outdoor_palma_mallorca_spain_IMG_0459",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 21380
+  },
+  {
+   "id": 1,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.963137,
+   "area_px": 515449
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.939555,
+   "area_px": 1956
+  },
+  {
+   "id": 3,
+   "label": "door-stuff",
+   "thing": false,
+   "score": 0.937791,
+   "area_px": 88970
+  },
+  {
+   "id": 4,
+   "label": "road",
+   "thing": false,
+   "score": 0.995884,
+   "area_px": 91336
+  },
+  {
+   "id": 5,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.987112,
+   "area_px": 67341
+  }
+ ]
+}

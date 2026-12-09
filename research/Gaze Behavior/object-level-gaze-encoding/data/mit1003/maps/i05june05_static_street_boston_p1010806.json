@@ -1,0 +1,162 @@
+{
+ "stimulus": "i05june05_static_street_boston_p1010806",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 50747
+  },
+  {
+   "id": 1,
+   "label": "bench",
+   "thing": true,
+   "score": 0.821891,
+   "area_px": 741
+  },
+  {
+   "id": 2,
+   "label": "bench",
+   "thing": true,
+   "score": 0.874907,
+   "area_px": 175
+  },
+  {
+   "id": 3,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.993231,
+   "area_px": 617
+  },
+  {
+   "id": 4,
+   "label": "bench",
+   "thing": true,
+   "score": 0.95415,
+   "area_px": 16561
+  },
+  {
+   "id": 5,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.980863,
+   "area_px": 275
+  },
+  {
+   "id": 6,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.993567,
+   "area_px": 313210
+  },
+  {
+   "id": 7,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.954564,
+   "area_px": 10680
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.999631,
+   "area_px": 2719
+  },
+  {
+   "id": 9,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.999047,
+   "area_px": 6950
+  },
+  {
+   "id": 10,
+   "label": "ceiling-merged",
+   "thing": false,
+   "score": 0.812582,
+   "area_px": 44107
+  },
+  {
+   "id": 11,
+   "label": "door-stuff",
+   "thing": false,
+   "score": 0.936176,
+   "area_px": 3834
+  },
+  {
+   "id": 12,
+   "label": "person",
+   "thing": true,
+   "score": 0.99966,
+   "area_px": 2796
+  },
+  {
+   "id": 13,
+   "label": "bench",
+   "thing": true,
+   "score": 0.925925,
+   "area_px": 441
+  },
+  {
+   "id": 14,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.996453,
+   "area_px": 485
+  },
+  {
+   "id": 15,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.993506,
+   "area_px": 200359
+  },
+  {
+   "id": 16,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.998926,
+   "area_px": 6494
+  },
+  {
+   "id": 17,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.986085,
+   "area_px": 725
+  },
+  {
+   "id": 18,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.706375,
+   "area_px": 5245
+  },
+  {
+   "id": 19,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.998877,
+   "area_px": 56936
+  },
+  {
+   "id": 20,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.917598,
+   "area_px": 332
+  },
+  {
+   "id": 21,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.999172,
+   "area_px": 62003
+  }
+ ]
+}

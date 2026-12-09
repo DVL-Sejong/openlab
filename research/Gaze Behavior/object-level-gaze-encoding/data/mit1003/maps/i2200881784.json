@@ -1,0 +1,71 @@
+{
+ "stimulus": "i2200881784",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 74246
+  },
+  {
+   "id": 1,
+   "label": "airplane",
+   "thing": true,
+   "score": 0.998673,
+   "area_px": 274643
+  },
+  {
+   "id": 2,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.877894,
+   "area_px": 40786
+  },
+  {
+   "id": 3,
+   "label": "ceiling-merged",
+   "thing": false,
+   "score": 0.969565,
+   "area_px": 102278
+  },
+  {
+   "id": 4,
+   "label": "floor-other-merged",
+   "thing": false,
+   "score": 0.98829,
+   "area_px": 231902
+  },
+  {
+   "id": 5,
+   "label": "airplane",
+   "thing": true,
+   "score": 0.971794,
+   "area_px": 20021
+  },
+  {
+   "id": 6,
+   "label": "stairs",
+   "thing": false,
+   "score": 0.752772,
+   "area_px": 7542
+  },
+  {
+   "id": 7,
+   "label": "airplane",
+   "thing": true,
+   "score": 0.727926,
+   "area_px": 16944
+  },
+  {
+   "id": 8,
+   "label": "window-other",
+   "thing": false,
+   "score": 0.926516,
+   "area_px": 18070
+  }
+ ]
+}

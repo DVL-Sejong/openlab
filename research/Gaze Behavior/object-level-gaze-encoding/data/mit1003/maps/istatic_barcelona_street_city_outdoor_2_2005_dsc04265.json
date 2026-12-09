@@ -1,0 +1,155 @@
+{
+ "stimulus": "istatic_barcelona_street_city_outdoor_2_2005_dsc04265",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 26611
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.97616,
+   "area_px": 783
+  },
+  {
+   "id": 2,
+   "label": "truck",
+   "thing": true,
+   "score": 0.898,
+   "area_px": 61225
+  },
+  {
+   "id": 3,
+   "label": "car",
+   "thing": true,
+   "score": 0.999408,
+   "area_px": 24828
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.962878,
+   "area_px": 435
+  },
+  {
+   "id": 5,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.992193,
+   "area_px": 430659
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.949294,
+   "area_px": 409
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.972651,
+   "area_px": 739
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.997721,
+   "area_px": 1721
+  },
+  {
+   "id": 9,
+   "label": "car",
+   "thing": true,
+   "score": 0.975375,
+   "area_px": 23559
+  },
+  {
+   "id": 10,
+   "label": "person",
+   "thing": true,
+   "score": 0.993202,
+   "area_px": 731
+  },
+  {
+   "id": 11,
+   "label": "person",
+   "thing": true,
+   "score": 0.99216,
+   "area_px": 1194
+  },
+  {
+   "id": 12,
+   "label": "road",
+   "thing": false,
+   "score": 0.996576,
+   "area_px": 42992
+  },
+  {
+   "id": 13,
+   "label": "person",
+   "thing": true,
+   "score": 0.997165,
+   "area_px": 1487
+  },
+  {
+   "id": 14,
+   "label": "bus",
+   "thing": true,
+   "score": 0.93054,
+   "area_px": 2644
+  },
+  {
+   "id": 15,
+   "label": "person",
+   "thing": true,
+   "score": 0.965692,
+   "area_px": 384
+  },
+  {
+   "id": 16,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.989316,
+   "area_px": 9119
+  },
+  {
+   "id": 17,
+   "label": "person",
+   "thing": true,
+   "score": 0.956171,
+   "area_px": 636
+  },
+  {
+   "id": 18,
+   "label": "car",
+   "thing": true,
+   "score": 0.997881,
+   "area_px": 5301
+  },
+  {
+   "id": 19,
+   "label": "car",
+   "thing": true,
+   "score": 0.971255,
+   "area_px": 3963
+  },
+  {
+   "id": 20,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.997516,
+   "area_px": 147012
+  }
+ ]
+}

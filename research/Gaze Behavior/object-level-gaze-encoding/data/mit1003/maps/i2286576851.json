@@ -1,0 +1,260 @@
+{
+ "stimulus": "i2286576851",
+ "height": 680,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 29435
+  },
+  {
+   "id": 1,
+   "label": "car",
+   "thing": true,
+   "score": 0.985352,
+   "area_px": 1394
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.917056,
+   "area_px": 1112
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.918436,
+   "area_px": 830
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.922397,
+   "area_px": 3113
+  },
+  {
+   "id": 5,
+   "label": "car",
+   "thing": true,
+   "score": 0.993809,
+   "area_px": 963
+  },
+  {
+   "id": 6,
+   "label": "bench",
+   "thing": true,
+   "score": 0.96232,
+   "area_px": 495
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.992866,
+   "area_px": 21793
+  },
+  {
+   "id": 8,
+   "label": "car",
+   "thing": true,
+   "score": 0.849079,
+   "area_px": 606
+  },
+  {
+   "id": 9,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.767023,
+   "area_px": 1711
+  },
+  {
+   "id": 10,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.988306,
+   "area_px": 247684
+  },
+  {
+   "id": 11,
+   "label": "person",
+   "thing": true,
+   "score": 0.994113,
+   "area_px": 4692
+  },
+  {
+   "id": 12,
+   "label": "person",
+   "thing": true,
+   "score": 0.981791,
+   "area_px": 2441
+  },
+  {
+   "id": 13,
+   "label": "person",
+   "thing": true,
+   "score": 0.999722,
+   "area_px": 49123
+  },
+  {
+   "id": 14,
+   "label": "car",
+   "thing": true,
+   "score": 0.971659,
+   "area_px": 624
+  },
+  {
+   "id": 15,
+   "label": "person",
+   "thing": true,
+   "score": 0.913333,
+   "area_px": 2637
+  },
+  {
+   "id": 16,
+   "label": "person",
+   "thing": true,
+   "score": 0.996531,
+   "area_px": 64156
+  },
+  {
+   "id": 17,
+   "label": "person",
+   "thing": true,
+   "score": 0.991718,
+   "area_px": 35551
+  },
+  {
+   "id": 18,
+   "label": "car",
+   "thing": true,
+   "score": 0.994944,
+   "area_px": 2705
+  },
+  {
+   "id": 19,
+   "label": "person",
+   "thing": true,
+   "score": 0.948261,
+   "area_px": 708
+  },
+  {
+   "id": 20,
+   "label": "person",
+   "thing": true,
+   "score": 0.917566,
+   "area_px": 2057
+  },
+  {
+   "id": 21,
+   "label": "person",
+   "thing": true,
+   "score": 0.987291,
+   "area_px": 15206
+  },
+  {
+   "id": 22,
+   "label": "car",
+   "thing": true,
+   "score": 0.992266,
+   "area_px": 1139
+  },
+  {
+   "id": 23,
+   "label": "person",
+   "thing": true,
+   "score": 0.982502,
+   "area_px": 18176
+  },
+  {
+   "id": 24,
+   "label": "car",
+   "thing": true,
+   "score": 0.912696,
+   "area_px": 904
+  },
+  {
+   "id": 25,
+   "label": "house",
+   "thing": false,
+   "score": 0.965348,
+   "area_px": 4178
+  },
+  {
+   "id": 26,
+   "label": "car",
+   "thing": true,
+   "score": 0.961788,
+   "area_px": 1936
+  },
+  {
+   "id": 27,
+   "label": "car",
+   "thing": true,
+   "score": 0.986015,
+   "area_px": 1967
+  },
+  {
+   "id": 28,
+   "label": "person",
+   "thing": true,
+   "score": 0.923046,
+   "area_px": 3793
+  },
+  {
+   "id": 29,
+   "label": "person",
+   "thing": true,
+   "score": 0.915872,
+   "area_px": 438
+  },
+  {
+   "id": 30,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.998901,
+   "area_px": 10784
+  },
+  {
+   "id": 31,
+   "label": "car",
+   "thing": true,
+   "score": 0.937963,
+   "area_px": 2300
+  },
+  {
+   "id": 32,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.995378,
+   "area_px": 5267
+  },
+  {
+   "id": 33,
+   "label": "car",
+   "thing": true,
+   "score": 0.958777,
+   "area_px": 1474
+  },
+  {
+   "id": 34,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.998455,
+   "area_px": 152179
+  },
+  {
+   "id": 35,
+   "label": "paper-merged",
+   "thing": false,
+   "score": 0.881367,
+   "area_px": 2749
+  }
+ ]
+}

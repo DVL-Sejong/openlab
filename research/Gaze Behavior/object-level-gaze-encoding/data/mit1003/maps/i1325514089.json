@@ -1,0 +1,29 @@
+{
+ "stimulus": "i1325514089",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 381198
+  },
+  {
+   "id": 1,
+   "label": "book",
+   "thing": true,
+   "score": 0.80973,
+   "area_px": 352624
+  },
+  {
+   "id": 2,
+   "label": "bird",
+   "thing": true,
+   "score": 0.893275,
+   "area_px": 52610
+  }
+ ]
+}

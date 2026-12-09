@@ -1,0 +1,43 @@
+{
+ "stimulus": "i391150010",
+ "height": 740,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 1345
+  },
+  {
+   "id": 1,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.993471,
+   "area_px": 133054
+  },
+  {
+   "id": 2,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.97812,
+   "area_px": 64456
+  },
+  {
+   "id": 3,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999539,
+   "area_px": 544745
+  },
+  {
+   "id": 4,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.994393,
+   "area_px": 14160
+  }
+ ]
+}

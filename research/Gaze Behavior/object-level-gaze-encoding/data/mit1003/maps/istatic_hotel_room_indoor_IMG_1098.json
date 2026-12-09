@@ -1,0 +1,64 @@
+{
+ "stimulus": "istatic_hotel_room_indoor_IMG_1098",
+ "height": 1024,
+ "width": 768,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 121247
+  },
+  {
+   "id": 1,
+   "label": "cell phone",
+   "thing": true,
+   "score": 0.80463,
+   "area_px": 4646
+  },
+  {
+   "id": 2,
+   "label": "book",
+   "thing": true,
+   "score": 0.997769,
+   "area_px": 16543
+  },
+  {
+   "id": 3,
+   "label": "rug-merged",
+   "thing": false,
+   "score": 0.970672,
+   "area_px": 79958
+  },
+  {
+   "id": 4,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.996979,
+   "area_px": 304374
+  },
+  {
+   "id": 5,
+   "label": "wall-wood",
+   "thing": false,
+   "score": 0.948916,
+   "area_px": 9972
+  },
+  {
+   "id": 6,
+   "label": "cabinet-merged",
+   "thing": false,
+   "score": 0.922734,
+   "area_px": 157135
+  },
+  {
+   "id": 7,
+   "label": "light",
+   "thing": false,
+   "score": 0.991404,
+   "area_px": 92557
+  }
+ ]
+}

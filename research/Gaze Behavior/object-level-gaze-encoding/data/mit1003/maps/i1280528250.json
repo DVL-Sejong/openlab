@@ -1,0 +1,92 @@
+{
+ "stimulus": "i1280528250",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 23165
+  },
+  {
+   "id": 1,
+   "label": "train",
+   "thing": true,
+   "score": 0.998059,
+   "area_px": 485399
+  },
+  {
+   "id": 2,
+   "label": "banner",
+   "thing": false,
+   "score": 0.95942,
+   "area_px": 78640
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.99726,
+   "area_px": 5286
+  },
+  {
+   "id": 4,
+   "label": "chair",
+   "thing": true,
+   "score": 0.961768,
+   "area_px": 1981
+  },
+  {
+   "id": 5,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.970693,
+   "area_px": 7491
+  },
+  {
+   "id": 6,
+   "label": "ceiling-merged",
+   "thing": false,
+   "score": 0.974515,
+   "area_px": 51611
+  },
+  {
+   "id": 7,
+   "label": "floor-other-merged",
+   "thing": false,
+   "score": 0.923203,
+   "area_px": 20734
+  },
+  {
+   "id": 8,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.989493,
+   "area_px": 92760
+  },
+  {
+   "id": 9,
+   "label": "chair",
+   "thing": true,
+   "score": 0.89524,
+   "area_px": 496
+  },
+  {
+   "id": 10,
+   "label": "light",
+   "thing": false,
+   "score": 0.987715,
+   "area_px": 6162
+  },
+  {
+   "id": 11,
+   "label": "railroad",
+   "thing": false,
+   "score": 0.596245,
+   "area_px": 12707
+  }
+ ]
+}

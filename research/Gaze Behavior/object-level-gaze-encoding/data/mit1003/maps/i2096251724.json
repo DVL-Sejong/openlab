@@ -1,0 +1,106 @@
+{
+ "stimulus": "i2096251724",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 70128
+  },
+  {
+   "id": 1,
+   "label": "bench",
+   "thing": true,
+   "score": 0.852412,
+   "area_px": 475
+  },
+  {
+   "id": 2,
+   "label": "banner",
+   "thing": false,
+   "score": 0.940499,
+   "area_px": 21607
+  },
+  {
+   "id": 3,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.99346,
+   "area_px": 58393
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.974285,
+   "area_px": 11712
+  },
+  {
+   "id": 5,
+   "label": "ceiling-merged",
+   "thing": false,
+   "score": 0.978211,
+   "area_px": 45713
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.877105,
+   "area_px": 569
+  },
+  {
+   "id": 7,
+   "label": "bench",
+   "thing": true,
+   "score": 0.990628,
+   "area_px": 4635
+  },
+  {
+   "id": 8,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.975634,
+   "area_px": 237753
+  },
+  {
+   "id": 9,
+   "label": "boat",
+   "thing": true,
+   "score": 0.981844,
+   "area_px": 6476
+  },
+  {
+   "id": 10,
+   "label": "bench",
+   "thing": true,
+   "score": 0.985982,
+   "area_px": 2194
+  },
+  {
+   "id": 11,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.997598,
+   "area_px": 277898
+  },
+  {
+   "id": 12,
+   "label": "light",
+   "thing": false,
+   "score": 0.990643,
+   "area_px": 6467
+  },
+  {
+   "id": 13,
+   "label": "bridge",
+   "thing": false,
+   "score": 0.941287,
+   "area_px": 42412
+  }
+ ]
+}

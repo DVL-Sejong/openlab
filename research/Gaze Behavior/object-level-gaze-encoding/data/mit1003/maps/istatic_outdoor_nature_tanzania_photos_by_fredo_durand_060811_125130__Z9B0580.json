@@ -1,0 +1,29 @@
+{
+ "stimulus": "istatic_outdoor_nature_tanzania_photos_by_fredo_durand_060811_125130__Z9B0580",
+ "height": 683,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 3
+  },
+  {
+   "id": 1,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.99399,
+   "area_px": 501092
+  },
+  {
+   "id": 2,
+   "label": "cat",
+   "thing": true,
+   "score": 0.9994,
+   "area_px": 198297
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "stimulus": "i1388275624",
+ "height": 655,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 78340
+  },
+  {
+   "id": 1,
+   "label": "book",
+   "thing": true,
+   "score": 0.864566,
+   "area_px": 6221
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.999406,
+   "area_px": 151191
+  },
+  {
+   "id": 3,
+   "label": "ceiling-merged",
+   "thing": false,
+   "score": 0.995529,
+   "area_px": 269047
+  },
+  {
+   "id": 4,
+   "label": "book",
+   "thing": true,
+   "score": 0.7616,
+   "area_px": 11080
+  },
+  {
+   "id": 5,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.985959,
+   "area_px": 81730
+  },
+  {
+   "id": 6,
+   "label": "tie",
+   "thing": true,
+   "score": 0.996877,
+   "area_px": 7019
+  },
+  {
+   "id": 7,
+   "label": "shelf",
+   "thing": false,
+   "score": 0.669132,
+   "area_px": 6861
+  },
+  {
+   "id": 8,
+   "label": "curtain",
+   "thing": false,
+   "score": 0.993417,
+   "area_px": 59231
+  }
+ ]
+}

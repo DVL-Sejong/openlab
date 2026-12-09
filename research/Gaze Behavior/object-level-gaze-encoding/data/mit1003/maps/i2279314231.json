@@ -1,0 +1,99 @@
+{
+ "stimulus": "i2279314231",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 7131
+  },
+  {
+   "id": 1,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.996627,
+   "area_px": 15221
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.999742,
+   "area_px": 305042
+  },
+  {
+   "id": 3,
+   "label": "ceiling-merged",
+   "thing": false,
+   "score": 0.978854,
+   "area_px": 15112
+  },
+  {
+   "id": 4,
+   "label": "floor-other-merged",
+   "thing": false,
+   "score": 0.949472,
+   "area_px": 45634
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.961813,
+   "area_px": 5512
+  },
+  {
+   "id": 6,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.996374,
+   "area_px": 23305
+  },
+  {
+   "id": 7,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.994622,
+   "area_px": 313254
+  },
+  {
+   "id": 8,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.772195,
+   "area_px": 980
+  },
+  {
+   "id": 9,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.990577,
+   "area_px": 4494
+  },
+  {
+   "id": 10,
+   "label": "window-other",
+   "thing": false,
+   "score": 0.978294,
+   "area_px": 15042
+  },
+  {
+   "id": 11,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.852474,
+   "area_px": 33873
+  },
+  {
+   "id": 12,
+   "label": "light",
+   "thing": false,
+   "score": 0.921653,
+   "area_px": 1832
+  }
+ ]
+}

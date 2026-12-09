@@ -1,0 +1,57 @@
+{
+ "stimulus": "i191788956",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 7204
+  },
+  {
+   "id": 1,
+   "label": "boat",
+   "thing": true,
+   "score": 0.99957,
+   "area_px": 57433
+  },
+  {
+   "id": 2,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.992557,
+   "area_px": 16659
+  },
+  {
+   "id": 3,
+   "label": "sea",
+   "thing": false,
+   "score": 0.978394,
+   "area_px": 339125
+  },
+  {
+   "id": 4,
+   "label": "rock-merged",
+   "thing": false,
+   "score": 0.900113,
+   "area_px": 13541
+  },
+  {
+   "id": 5,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.998865,
+   "area_px": 339106
+  },
+  {
+   "id": 6,
+   "label": "mountain-merged",
+   "thing": false,
+   "score": 0.997898,
+   "area_px": 13364
+  }
+ ]
+}

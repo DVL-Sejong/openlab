@@ -1,0 +1,29 @@
+{
+ "stimulus": "i2310025483",
+ "height": 1024,
+ "width": 680,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 83974
+  },
+  {
+   "id": 1,
+   "label": "bird",
+   "thing": true,
+   "score": 0.734043,
+   "area_px": 330
+  },
+  {
+   "id": 2,
+   "label": "rock-merged",
+   "thing": false,
+   "score": 0.894116,
+   "area_px": 612016
+  }
+ ]
+}

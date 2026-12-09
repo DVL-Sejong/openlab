@@ -1,0 +1,36 @@
+{
+ "stimulus": "i111373642",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 232
+  },
+  {
+   "id": 1,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.994128,
+   "area_px": 544392
+  },
+  {
+   "id": 2,
+   "label": "cow",
+   "thing": true,
+   "score": 0.94346,
+   "area_px": 49875
+  },
+  {
+   "id": 3,
+   "label": "mountain-merged",
+   "thing": false,
+   "score": 0.993276,
+   "area_px": 191933
+  }
+ ]
+}

@@ -1,0 +1,267 @@
+{
+ "stimulus": "i10941198",
+ "height": 766,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 113906
+  },
+  {
+   "id": 1,
+   "label": "book",
+   "thing": true,
+   "score": 0.920595,
+   "area_px": 1163
+  },
+  {
+   "id": 2,
+   "label": "book",
+   "thing": true,
+   "score": 0.82769,
+   "area_px": 616
+  },
+  {
+   "id": 3,
+   "label": "book",
+   "thing": true,
+   "score": 0.940781,
+   "area_px": 642
+  },
+  {
+   "id": 4,
+   "label": "book",
+   "thing": true,
+   "score": 0.844846,
+   "area_px": 1031
+  },
+  {
+   "id": 5,
+   "label": "book",
+   "thing": true,
+   "score": 0.63024,
+   "area_px": 800
+  },
+  {
+   "id": 6,
+   "label": "floor-other-merged",
+   "thing": false,
+   "score": 0.909394,
+   "area_px": 8786
+  },
+  {
+   "id": 7,
+   "label": "cup",
+   "thing": true,
+   "score": 0.986461,
+   "area_px": 906
+  },
+  {
+   "id": 8,
+   "label": "book",
+   "thing": true,
+   "score": 0.970836,
+   "area_px": 37424
+  },
+  {
+   "id": 9,
+   "label": "chair",
+   "thing": true,
+   "score": 0.996373,
+   "area_px": 23515
+  },
+  {
+   "id": 10,
+   "label": "book",
+   "thing": true,
+   "score": 0.770989,
+   "area_px": 4810
+  },
+  {
+   "id": 11,
+   "label": "cardboard",
+   "thing": false,
+   "score": 0.905999,
+   "area_px": 4410
+  },
+  {
+   "id": 12,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.994719,
+   "area_px": 60337
+  },
+  {
+   "id": 13,
+   "label": "ceiling-merged",
+   "thing": false,
+   "score": 0.790169,
+   "area_px": 502
+  },
+  {
+   "id": 14,
+   "label": "book",
+   "thing": true,
+   "score": 0.768565,
+   "area_px": 1031
+  },
+  {
+   "id": 15,
+   "label": "teddy bear",
+   "thing": true,
+   "score": 0.823609,
+   "area_px": 2266
+  },
+  {
+   "id": 16,
+   "label": "cup",
+   "thing": true,
+   "score": 0.938984,
+   "area_px": 381
+  },
+  {
+   "id": 17,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.941011,
+   "area_px": 8248
+  },
+  {
+   "id": 18,
+   "label": "book",
+   "thing": true,
+   "score": 0.895202,
+   "area_px": 579
+  },
+  {
+   "id": 19,
+   "label": "rug-merged",
+   "thing": false,
+   "score": 0.977013,
+   "area_px": 28291
+  },
+  {
+   "id": 20,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.997192,
+   "area_px": 283679
+  },
+  {
+   "id": 21,
+   "label": "book",
+   "thing": true,
+   "score": 0.877301,
+   "area_px": 718
+  },
+  {
+   "id": 22,
+   "label": "book",
+   "thing": true,
+   "score": 0.817194,
+   "area_px": 489
+  },
+  {
+   "id": 23,
+   "label": "cup",
+   "thing": true,
+   "score": 0.724055,
+   "area_px": 749
+  },
+  {
+   "id": 24,
+   "label": "book",
+   "thing": true,
+   "score": 0.910057,
+   "area_px": 705
+  },
+  {
+   "id": 25,
+   "label": "tv",
+   "thing": true,
+   "score": 0.917217,
+   "area_px": 10161
+  },
+  {
+   "id": 26,
+   "label": "book",
+   "thing": true,
+   "score": 0.888528,
+   "area_px": 420
+  },
+  {
+   "id": 27,
+   "label": "shelf",
+   "thing": false,
+   "score": 0.981288,
+   "area_px": 48366
+  },
+  {
+   "id": 28,
+   "label": "book",
+   "thing": true,
+   "score": 0.911729,
+   "area_px": 391
+  },
+  {
+   "id": 29,
+   "label": "mouse",
+   "thing": true,
+   "score": 0.996996,
+   "area_px": 425
+  },
+  {
+   "id": 30,
+   "label": "window-other",
+   "thing": false,
+   "score": 0.969518,
+   "area_px": 79823
+  },
+  {
+   "id": 31,
+   "label": "book",
+   "thing": true,
+   "score": 0.860672,
+   "area_px": 876
+  },
+  {
+   "id": 32,
+   "label": "book",
+   "thing": true,
+   "score": 0.910476,
+   "area_px": 1167
+  },
+  {
+   "id": 33,
+   "label": "light",
+   "thing": false,
+   "score": 0.982304,
+   "area_px": 8279
+  },
+  {
+   "id": 34,
+   "label": "paper-merged",
+   "thing": false,
+   "score": 0.942816,
+   "area_px": 45241
+  },
+  {
+   "id": 35,
+   "label": "keyboard",
+   "thing": true,
+   "score": 0.988804,
+   "area_px": 2174
+  },
+  {
+   "id": 36,
+   "label": "book",
+   "thing": true,
+   "score": 0.842252,
+   "area_px": 1077
+  }
+ ]
+}

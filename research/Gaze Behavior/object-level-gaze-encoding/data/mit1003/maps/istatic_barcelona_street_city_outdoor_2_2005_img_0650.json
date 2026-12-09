@@ -1,0 +1,281 @@
+{
+ "stimulus": "istatic_barcelona_street_city_outdoor_2_2005_img_0650",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 37370
+  },
+  {
+   "id": 1,
+   "label": "chair",
+   "thing": true,
+   "score": 0.98728,
+   "area_px": 998
+  },
+  {
+   "id": 2,
+   "label": "car",
+   "thing": true,
+   "score": 0.989106,
+   "area_px": 4737
+  },
+  {
+   "id": 3,
+   "label": "chair",
+   "thing": true,
+   "score": 0.993694,
+   "area_px": 1567
+  },
+  {
+   "id": 4,
+   "label": "chair",
+   "thing": true,
+   "score": 0.935512,
+   "area_px": 752
+  },
+  {
+   "id": 5,
+   "label": "chair",
+   "thing": true,
+   "score": 0.994634,
+   "area_px": 2001
+  },
+  {
+   "id": 6,
+   "label": "chair",
+   "thing": true,
+   "score": 0.963714,
+   "area_px": 665
+  },
+  {
+   "id": 7,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.834654,
+   "area_px": 241
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.972224,
+   "area_px": 822
+  },
+  {
+   "id": 9,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.980191,
+   "area_px": 382382
+  },
+  {
+   "id": 10,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.781517,
+   "area_px": 12390
+  },
+  {
+   "id": 11,
+   "label": "person",
+   "thing": true,
+   "score": 0.979548,
+   "area_px": 275
+  },
+  {
+   "id": 12,
+   "label": "person",
+   "thing": true,
+   "score": 0.988916,
+   "area_px": 382
+  },
+  {
+   "id": 13,
+   "label": "person",
+   "thing": true,
+   "score": 0.999642,
+   "area_px": 7630
+  },
+  {
+   "id": 14,
+   "label": "chair",
+   "thing": true,
+   "score": 0.994156,
+   "area_px": 1306
+  },
+  {
+   "id": 15,
+   "label": "chair",
+   "thing": true,
+   "score": 0.752447,
+   "area_px": 451
+  },
+  {
+   "id": 16,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.959677,
+   "area_px": 184
+  },
+  {
+   "id": 17,
+   "label": "person",
+   "thing": true,
+   "score": 0.998943,
+   "area_px": 1452
+  },
+  {
+   "id": 18,
+   "label": "chair",
+   "thing": true,
+   "score": 0.989059,
+   "area_px": 985
+  },
+  {
+   "id": 19,
+   "label": "road",
+   "thing": false,
+   "score": 0.896627,
+   "area_px": 473
+  },
+  {
+   "id": 20,
+   "label": "person",
+   "thing": true,
+   "score": 0.999716,
+   "area_px": 11212
+  },
+  {
+   "id": 21,
+   "label": "umbrella",
+   "thing": true,
+   "score": 0.999178,
+   "area_px": 6539
+  },
+  {
+   "id": 22,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.961869,
+   "area_px": 152
+  },
+  {
+   "id": 23,
+   "label": "chair",
+   "thing": true,
+   "score": 0.887931,
+   "area_px": 301
+  },
+  {
+   "id": 24,
+   "label": "chair",
+   "thing": true,
+   "score": 0.913145,
+   "area_px": 491
+  },
+  {
+   "id": 25,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.989001,
+   "area_px": 273495
+  },
+  {
+   "id": 26,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.977599,
+   "area_px": 308
+  },
+  {
+   "id": 27,
+   "label": "car",
+   "thing": true,
+   "score": 0.988491,
+   "area_px": 4445
+  },
+  {
+   "id": 28,
+   "label": "person",
+   "thing": true,
+   "score": 0.999159,
+   "area_px": 7284
+  },
+  {
+   "id": 29,
+   "label": "umbrella",
+   "thing": true,
+   "score": 0.999128,
+   "area_px": 6954
+  },
+  {
+   "id": 30,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.99869,
+   "area_px": 10863
+  },
+  {
+   "id": 31,
+   "label": "chair",
+   "thing": true,
+   "score": 0.884384,
+   "area_px": 578
+  },
+  {
+   "id": 32,
+   "label": "chair",
+   "thing": true,
+   "score": 0.991907,
+   "area_px": 1154
+  },
+  {
+   "id": 33,
+   "label": "car",
+   "thing": true,
+   "score": 0.982126,
+   "area_px": 2223
+  },
+  {
+   "id": 34,
+   "label": "chair",
+   "thing": true,
+   "score": 0.929815,
+   "area_px": 461
+  },
+  {
+   "id": 35,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.973945,
+   "area_px": 179
+  },
+  {
+   "id": 36,
+   "label": "parking meter",
+   "thing": true,
+   "score": 0.666216,
+   "area_px": 1711
+  },
+  {
+   "id": 37,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.976249,
+   "area_px": 329
+  },
+  {
+   "id": 38,
+   "label": "chair",
+   "thing": true,
+   "score": 0.934295,
+   "area_px": 690
+  }
+ ]
+}

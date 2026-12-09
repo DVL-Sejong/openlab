@@ -1,0 +1,78 @@
+{
+ "stimulus": "i2145105890",
+ "height": 685,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 40580
+  },
+  {
+   "id": 1,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.992629,
+   "area_px": 105228
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.921055,
+   "area_px": 230
+  },
+  {
+   "id": 3,
+   "label": "flower",
+   "thing": false,
+   "score": 0.989176,
+   "area_px": 171774
+  },
+  {
+   "id": 4,
+   "label": "water-other",
+   "thing": false,
+   "score": 0.79011,
+   "area_px": 1431
+  },
+  {
+   "id": 5,
+   "label": "ceiling-merged",
+   "thing": false,
+   "score": 0.961594,
+   "area_px": 117328
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.944885,
+   "area_px": 168
+  },
+  {
+   "id": 7,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.971298,
+   "area_px": 17327
+  },
+  {
+   "id": 8,
+   "label": "window-other",
+   "thing": false,
+   "score": 0.958183,
+   "area_px": 6062
+  },
+  {
+   "id": 9,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.994095,
+   "area_px": 241312
+  }
+ ]
+}

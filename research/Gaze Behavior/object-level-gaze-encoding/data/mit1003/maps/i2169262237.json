@@ -1,0 +1,43 @@
+{
+ "stimulus": "i2169262237",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 64646
+  },
+  {
+   "id": 1,
+   "label": "platform",
+   "thing": false,
+   "score": 0.98396,
+   "area_px": 36912
+  },
+  {
+   "id": 2,
+   "label": "ceiling-merged",
+   "thing": false,
+   "score": 0.947284,
+   "area_px": 110477
+  },
+  {
+   "id": 3,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.86618,
+   "area_px": 430974
+  },
+  {
+   "id": 4,
+   "label": "railroad",
+   "thing": false,
+   "score": 0.976657,
+   "area_px": 143423
+  }
+ ]
+}

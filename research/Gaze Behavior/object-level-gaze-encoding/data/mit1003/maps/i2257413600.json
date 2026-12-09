@@ -1,0 +1,176 @@
+{
+ "stimulus": "i2257413600",
+ "height": 1024,
+ "width": 768,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 80600
+  },
+  {
+   "id": 1,
+   "label": "chair",
+   "thing": true,
+   "score": 0.831959,
+   "area_px": 10954
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.798344,
+   "area_px": 1770
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.748445,
+   "area_px": 929
+  },
+  {
+   "id": 4,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.998205,
+   "area_px": 12291
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.998625,
+   "area_px": 35137
+  },
+  {
+   "id": 6,
+   "label": "chair",
+   "thing": true,
+   "score": 0.979201,
+   "area_px": 79768
+  },
+  {
+   "id": 7,
+   "label": "floor-wood",
+   "thing": false,
+   "score": 0.838554,
+   "area_px": 6033
+  },
+  {
+   "id": 8,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.94812,
+   "area_px": 21370
+  },
+  {
+   "id": 9,
+   "label": "person",
+   "thing": true,
+   "score": 0.690748,
+   "area_px": 1415
+  },
+  {
+   "id": 10,
+   "label": "door-stuff",
+   "thing": false,
+   "score": 0.724857,
+   "area_px": 10662
+  },
+  {
+   "id": 11,
+   "label": "person",
+   "thing": true,
+   "score": 0.998498,
+   "area_px": 42873
+  },
+  {
+   "id": 12,
+   "label": "chair",
+   "thing": true,
+   "score": 0.855764,
+   "area_px": 3005
+  },
+  {
+   "id": 13,
+   "label": "person",
+   "thing": true,
+   "score": 0.998984,
+   "area_px": 28843
+  },
+  {
+   "id": 14,
+   "label": "person",
+   "thing": true,
+   "score": 0.839454,
+   "area_px": 1224
+  },
+  {
+   "id": 15,
+   "label": "person",
+   "thing": true,
+   "score": 0.661691,
+   "area_px": 1673
+  },
+  {
+   "id": 16,
+   "label": "bowl",
+   "thing": true,
+   "score": 0.68979,
+   "area_px": 453
+  },
+  {
+   "id": 17,
+   "label": "wall-wood",
+   "thing": false,
+   "score": 0.827203,
+   "area_px": 106485
+  },
+  {
+   "id": 18,
+   "label": "mirror-stuff",
+   "thing": false,
+   "score": 0.988034,
+   "area_px": 296281
+  },
+  {
+   "id": 19,
+   "label": "chair",
+   "thing": true,
+   "score": 0.988016,
+   "area_px": 9950
+  },
+  {
+   "id": 20,
+   "label": "person",
+   "thing": true,
+   "score": 0.794149,
+   "area_px": 879
+  },
+  {
+   "id": 21,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.998729,
+   "area_px": 8656
+  },
+  {
+   "id": 22,
+   "label": "paper-merged",
+   "thing": false,
+   "score": 0.773916,
+   "area_px": 21762
+  },
+  {
+   "id": 23,
+   "label": "light",
+   "thing": false,
+   "score": 0.839613,
+   "area_px": 3419
+  }
+ ]
+}

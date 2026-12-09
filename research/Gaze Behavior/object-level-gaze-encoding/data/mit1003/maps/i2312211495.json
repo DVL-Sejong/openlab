@@ -1,0 +1,50 @@
+{
+ "stimulus": "i2312211495",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 17504
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.999891,
+   "area_px": 129702
+  },
+  {
+   "id": 2,
+   "label": "river",
+   "thing": false,
+   "score": 0.987297,
+   "area_px": 29587
+  },
+  {
+   "id": 3,
+   "label": "wall-stone",
+   "thing": false,
+   "score": 0.953132,
+   "area_px": 122279
+  },
+  {
+   "id": 4,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999605,
+   "area_px": 345309
+  },
+  {
+   "id": 5,
+   "label": "mountain-merged",
+   "thing": false,
+   "score": 0.998529,
+   "area_px": 142051
+  }
+ ]
+}

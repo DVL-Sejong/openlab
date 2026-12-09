@@ -1,0 +1,92 @@
+{
+ "stimulus": "i2184058853",
+ "height": 683,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 186311
+  },
+  {
+   "id": 1,
+   "label": "cell phone",
+   "thing": true,
+   "score": 0.627281,
+   "area_px": 1310
+  },
+  {
+   "id": 2,
+   "label": "banner",
+   "thing": false,
+   "score": 0.773772,
+   "area_px": 173922
+  },
+  {
+   "id": 3,
+   "label": "cardboard",
+   "thing": false,
+   "score": 0.646604,
+   "area_px": 3731
+  },
+  {
+   "id": 4,
+   "label": "door-stuff",
+   "thing": false,
+   "score": 0.969514,
+   "area_px": 58098
+  },
+  {
+   "id": 5,
+   "label": "tv",
+   "thing": true,
+   "score": 0.998329,
+   "area_px": 28501
+  },
+  {
+   "id": 6,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.961637,
+   "area_px": 155902
+  },
+  {
+   "id": 7,
+   "label": "shelf",
+   "thing": false,
+   "score": 0.637034,
+   "area_px": 6544
+  },
+  {
+   "id": 8,
+   "label": "book",
+   "thing": true,
+   "score": 0.800572,
+   "area_px": 4213
+  },
+  {
+   "id": 9,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.84276,
+   "area_px": 13678
+  },
+  {
+   "id": 10,
+   "label": "light",
+   "thing": false,
+   "score": 0.925723,
+   "area_px": 37290
+  },
+  {
+   "id": 11,
+   "label": "paper-merged",
+   "thing": false,
+   "score": 0.808104,
+   "area_px": 29892
+  }
+ ]
+}

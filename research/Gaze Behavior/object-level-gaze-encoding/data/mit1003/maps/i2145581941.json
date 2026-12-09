@@ -1,0 +1,113 @@
+{
+ "stimulus": "i2145581941",
+ "height": 685,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 31076
+  },
+  {
+   "id": 1,
+   "label": "couch",
+   "thing": true,
+   "score": 0.989585,
+   "area_px": 18002
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.999862,
+   "area_px": 117252
+  },
+  {
+   "id": 3,
+   "label": "floor-wood",
+   "thing": false,
+   "score": 0.777445,
+   "area_px": 1993
+  },
+  {
+   "id": 4,
+   "label": "cardboard",
+   "thing": false,
+   "score": 0.95414,
+   "area_px": 3551
+  },
+  {
+   "id": 5,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.843364,
+   "area_px": 3700
+  },
+  {
+   "id": 6,
+   "label": "door-stuff",
+   "thing": false,
+   "score": 0.88649,
+   "area_px": 10115
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.999726,
+   "area_px": 87217
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.999639,
+   "area_px": 173065
+  },
+  {
+   "id": 9,
+   "label": "rug-merged",
+   "thing": false,
+   "score": 0.761559,
+   "area_px": 1449
+  },
+  {
+   "id": 10,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.97127,
+   "area_px": 181295
+  },
+  {
+   "id": 11,
+   "label": "remote",
+   "thing": true,
+   "score": 0.940483,
+   "area_px": 341
+  },
+  {
+   "id": 12,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.715081,
+   "area_px": 20485
+  },
+  {
+   "id": 13,
+   "label": "window-other",
+   "thing": false,
+   "score": 0.963499,
+   "area_px": 41143
+  },
+  {
+   "id": 14,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.924427,
+   "area_px": 10756
+  }
+ ]
+}

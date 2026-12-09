@@ -1,0 +1,183 @@
+{
+ "stimulus": "i2011580182",
+ "height": 683,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 23984
+  },
+  {
+   "id": 1,
+   "label": "airplane",
+   "thing": true,
+   "score": 0.986183,
+   "area_px": 14439
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.988239,
+   "area_px": 1347
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.982245,
+   "area_px": 1419
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.976478,
+   "area_px": 2199
+  },
+  {
+   "id": 5,
+   "label": "airplane",
+   "thing": true,
+   "score": 0.999743,
+   "area_px": 14456
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.987644,
+   "area_px": 906
+  },
+  {
+   "id": 7,
+   "label": "airplane",
+   "thing": true,
+   "score": 0.974056,
+   "area_px": 4046
+  },
+  {
+   "id": 8,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.662697,
+   "area_px": 24112
+  },
+  {
+   "id": 9,
+   "label": "person",
+   "thing": true,
+   "score": 0.996394,
+   "area_px": 887
+  },
+  {
+   "id": 10,
+   "label": "person",
+   "thing": true,
+   "score": 0.99448,
+   "area_px": 1267
+  },
+  {
+   "id": 11,
+   "label": "person",
+   "thing": true,
+   "score": 0.987754,
+   "area_px": 731
+  },
+  {
+   "id": 12,
+   "label": "person",
+   "thing": true,
+   "score": 0.997992,
+   "area_px": 1836
+  },
+  {
+   "id": 13,
+   "label": "person",
+   "thing": true,
+   "score": 0.987822,
+   "area_px": 965
+  },
+  {
+   "id": 14,
+   "label": "road",
+   "thing": false,
+   "score": 0.976241,
+   "area_px": 239803
+  },
+  {
+   "id": 15,
+   "label": "airplane",
+   "thing": true,
+   "score": 0.998841,
+   "area_px": 19991
+  },
+  {
+   "id": 16,
+   "label": "person",
+   "thing": true,
+   "score": 0.992139,
+   "area_px": 745
+  },
+  {
+   "id": 17,
+   "label": "person",
+   "thing": true,
+   "score": 0.982077,
+   "area_px": 834
+  },
+  {
+   "id": 18,
+   "label": "person",
+   "thing": true,
+   "score": 0.8584,
+   "area_px": 739
+  },
+  {
+   "id": 19,
+   "label": "person",
+   "thing": true,
+   "score": 0.833795,
+   "area_px": 229
+  },
+  {
+   "id": 20,
+   "label": "airplane",
+   "thing": true,
+   "score": 0.995459,
+   "area_px": 6267
+  },
+  {
+   "id": 21,
+   "label": "person",
+   "thing": true,
+   "score": 0.988732,
+   "area_px": 953
+  },
+  {
+   "id": 22,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999733,
+   "area_px": 157592
+  },
+  {
+   "id": 23,
+   "label": "mountain-merged",
+   "thing": false,
+   "score": 0.996944,
+   "area_px": 160566
+  },
+  {
+   "id": 24,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.986956,
+   "area_px": 19079
+  }
+ ]
+}

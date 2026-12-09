@@ -1,0 +1,120 @@
+{
+ "stimulus": "istatic_houses_boston_2005_IMG_4108",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 45657
+  },
+  {
+   "id": 1,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.54284,
+   "area_px": 4155
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.999412,
+   "area_px": 5280
+  },
+  {
+   "id": 3,
+   "label": "floor-wood",
+   "thing": false,
+   "score": 0.919816,
+   "area_px": 2928
+  },
+  {
+   "id": 4,
+   "label": "door-stuff",
+   "thing": false,
+   "score": 0.992021,
+   "area_px": 42867
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.970074,
+   "area_px": 843
+  },
+  {
+   "id": 6,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.99215,
+   "area_px": 2885
+  },
+  {
+   "id": 7,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.967313,
+   "area_px": 47933
+  },
+  {
+   "id": 8,
+   "label": "stairs",
+   "thing": false,
+   "score": 0.980671,
+   "area_px": 32645
+  },
+  {
+   "id": 9,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.954503,
+   "area_px": 25640
+  },
+  {
+   "id": 10,
+   "label": "house",
+   "thing": false,
+   "score": 0.909623,
+   "area_px": 497325
+  },
+  {
+   "id": 11,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.937619,
+   "area_px": 36252
+  },
+  {
+   "id": 12,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.871729,
+   "area_px": 18796
+  },
+  {
+   "id": 13,
+   "label": "dirt-merged",
+   "thing": false,
+   "score": 0.955986,
+   "area_px": 21785
+  },
+  {
+   "id": 14,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.76489,
+   "area_px": 896
+  },
+  {
+   "id": 15,
+   "label": "light",
+   "thing": false,
+   "score": 0.888643,
+   "area_px": 545
+  }
+ ]
+}

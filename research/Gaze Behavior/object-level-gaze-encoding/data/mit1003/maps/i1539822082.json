@@ -1,0 +1,99 @@
+{
+ "stimulus": "i1539822082",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 361699
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.639654,
+   "area_px": 112336
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.995737,
+   "area_px": 13147
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.995545,
+   "area_px": 17117
+  },
+  {
+   "id": 4,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.717372,
+   "area_px": 39781
+  },
+  {
+   "id": 5,
+   "label": "ceiling-merged",
+   "thing": false,
+   "score": 0.950591,
+   "area_px": 73490
+  },
+  {
+   "id": 6,
+   "label": "floor-other-merged",
+   "thing": false,
+   "score": 0.81083,
+   "area_px": 7041
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.998482,
+   "area_px": 35039
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.968037,
+   "area_px": 12746
+  },
+  {
+   "id": 9,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.965789,
+   "area_px": 66079
+  },
+  {
+   "id": 10,
+   "label": "food-other-merged",
+   "thing": false,
+   "score": 0.572575,
+   "area_px": 9270
+  },
+  {
+   "id": 11,
+   "label": "shelf",
+   "thing": false,
+   "score": 0.921918,
+   "area_px": 35115
+  },
+  {
+   "id": 12,
+   "label": "light",
+   "thing": false,
+   "score": 0.969363,
+   "area_px": 3572
+  }
+ ]
+}

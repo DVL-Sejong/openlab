@@ -1,0 +1,232 @@
+{
+ "stimulus": "i2048557303",
+ "height": 683,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 187506
+  },
+  {
+   "id": 1,
+   "label": "book",
+   "thing": true,
+   "score": 0.884378,
+   "area_px": 1186
+  },
+  {
+   "id": 2,
+   "label": "book",
+   "thing": true,
+   "score": 0.93242,
+   "area_px": 1780
+  },
+  {
+   "id": 3,
+   "label": "book",
+   "thing": true,
+   "score": 0.924816,
+   "area_px": 1440
+  },
+  {
+   "id": 4,
+   "label": "book",
+   "thing": true,
+   "score": 0.707384,
+   "area_px": 5704
+  },
+  {
+   "id": 5,
+   "label": "book",
+   "thing": true,
+   "score": 0.660556,
+   "area_px": 4223
+  },
+  {
+   "id": 6,
+   "label": "book",
+   "thing": true,
+   "score": 0.859337,
+   "area_px": 1246
+  },
+  {
+   "id": 7,
+   "label": "book",
+   "thing": true,
+   "score": 0.881867,
+   "area_px": 989
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.999764,
+   "area_px": 43239
+  },
+  {
+   "id": 9,
+   "label": "book",
+   "thing": true,
+   "score": 0.975957,
+   "area_px": 60682
+  },
+  {
+   "id": 10,
+   "label": "book",
+   "thing": true,
+   "score": 0.955981,
+   "area_px": 7030
+  },
+  {
+   "id": 11,
+   "label": "book",
+   "thing": true,
+   "score": 0.707178,
+   "area_px": 75
+  },
+  {
+   "id": 12,
+   "label": "ceiling-merged",
+   "thing": false,
+   "score": 0.888477,
+   "area_px": 13871
+  },
+  {
+   "id": 13,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.925652,
+   "area_px": 12756
+  },
+  {
+   "id": 14,
+   "label": "window-blind",
+   "thing": false,
+   "score": 0.941162,
+   "area_px": 5834
+  },
+  {
+   "id": 15,
+   "label": "person",
+   "thing": true,
+   "score": 0.999825,
+   "area_px": 97948
+  },
+  {
+   "id": 16,
+   "label": "book",
+   "thing": true,
+   "score": 0.954394,
+   "area_px": 9281
+  },
+  {
+   "id": 17,
+   "label": "chair",
+   "thing": true,
+   "score": 0.525986,
+   "area_px": 13410
+  },
+  {
+   "id": 18,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.993729,
+   "area_px": 96520
+  },
+  {
+   "id": 19,
+   "label": "wall-wood",
+   "thing": false,
+   "score": 0.892728,
+   "area_px": 9214
+  },
+  {
+   "id": 20,
+   "label": "book",
+   "thing": true,
+   "score": 0.844216,
+   "area_px": 1749
+  },
+  {
+   "id": 21,
+   "label": "book",
+   "thing": true,
+   "score": 0.869253,
+   "area_px": 1225
+  },
+  {
+   "id": 22,
+   "label": "book",
+   "thing": true,
+   "score": 0.961609,
+   "area_px": 2898
+  },
+  {
+   "id": 23,
+   "label": "book",
+   "thing": true,
+   "score": 0.87056,
+   "area_px": 990
+  },
+  {
+   "id": 24,
+   "label": "book",
+   "thing": true,
+   "score": 0.807509,
+   "area_px": 2699
+  },
+  {
+   "id": 25,
+   "label": "shelf",
+   "thing": false,
+   "score": 0.977014,
+   "area_px": 84040
+  },
+  {
+   "id": 26,
+   "label": "book",
+   "thing": true,
+   "score": 0.910645,
+   "area_px": 1065
+  },
+  {
+   "id": 27,
+   "label": "book",
+   "thing": true,
+   "score": 0.747865,
+   "area_px": 1645
+  },
+  {
+   "id": 28,
+   "label": "book",
+   "thing": true,
+   "score": 0.931532,
+   "area_px": 6652
+  },
+  {
+   "id": 29,
+   "label": "book",
+   "thing": true,
+   "score": 0.866066,
+   "area_px": 2241
+  },
+  {
+   "id": 30,
+   "label": "light",
+   "thing": false,
+   "score": 0.985601,
+   "area_px": 5269
+  },
+  {
+   "id": 31,
+   "label": "paper-merged",
+   "thing": false,
+   "score": 0.97185,
+   "area_px": 14985
+  }
+ ]
+}

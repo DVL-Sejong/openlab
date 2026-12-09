@@ -1,0 +1,50 @@
+{
+ "stimulus": "iseq_stereo_office_stata_oct24_img_19_00001_left",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 18883
+  },
+  {
+   "id": 1,
+   "label": "keyboard",
+   "thing": true,
+   "score": 0.997144,
+   "area_px": 12966
+  },
+  {
+   "id": 2,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.993569,
+   "area_px": 19762
+  },
+  {
+   "id": 3,
+   "label": "tv",
+   "thing": true,
+   "score": 0.992514,
+   "area_px": 165801
+  },
+  {
+   "id": 4,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.998851,
+   "area_px": 476025
+  },
+  {
+   "id": 5,
+   "label": "paper-merged",
+   "thing": false,
+   "score": 0.991724,
+   "area_px": 92995
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "stimulus": "i2246191935",
+ "height": 1024,
+ "width": 764,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 90602
+  },
+  {
+   "id": 1,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.959451,
+   "area_px": 657288
+  },
+  {
+   "id": 2,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.808082,
+   "area_px": 34446
+  }
+ ]
+}

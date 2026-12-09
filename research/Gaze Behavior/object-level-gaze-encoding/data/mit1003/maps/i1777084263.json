@@ -1,0 +1,120 @@
+{
+ "stimulus": "i1777084263",
+ "height": 685,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 4746
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.991279,
+   "area_px": 168
+  },
+  {
+   "id": 2,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.984321,
+   "area_px": 186507
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.994043,
+   "area_px": 206
+  },
+  {
+   "id": 4,
+   "label": "house",
+   "thing": false,
+   "score": 0.815809,
+   "area_px": 5161
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.985599,
+   "area_px": 134
+  },
+  {
+   "id": 6,
+   "label": "sea",
+   "thing": false,
+   "score": 0.993012,
+   "area_px": 98830
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.986903,
+   "area_px": 378
+  },
+  {
+   "id": 8,
+   "label": "sand",
+   "thing": false,
+   "score": 0.945234,
+   "area_px": 3918
+  },
+  {
+   "id": 9,
+   "label": "person",
+   "thing": true,
+   "score": 0.995606,
+   "area_px": 276
+  },
+  {
+   "id": 10,
+   "label": "person",
+   "thing": true,
+   "score": 0.94787,
+   "area_px": 129
+  },
+  {
+   "id": 11,
+   "label": "person",
+   "thing": true,
+   "score": 0.964532,
+   "area_px": 156
+  },
+  {
+   "id": 12,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.99971,
+   "area_px": 356685
+  },
+  {
+   "id": 13,
+   "label": "person",
+   "thing": true,
+   "score": 0.928887,
+   "area_px": 260
+  },
+  {
+   "id": 14,
+   "label": "roof",
+   "thing": false,
+   "score": 0.826938,
+   "area_px": 17987
+  },
+  {
+   "id": 15,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.999264,
+   "area_px": 25899
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "stimulus": "i2285475491",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 159207
+  },
+  {
+   "id": 1,
+   "label": "ceiling-merged",
+   "thing": false,
+   "score": 0.980958,
+   "area_px": 32168
+  },
+  {
+   "id": 2,
+   "label": "floor-other-merged",
+   "thing": false,
+   "score": 0.994,
+   "area_px": 102757
+  },
+  {
+   "id": 3,
+   "label": "laptop",
+   "thing": true,
+   "score": 0.990884,
+   "area_px": 801
+  },
+  {
+   "id": 4,
+   "label": "stairs",
+   "thing": false,
+   "score": 0.928673,
+   "area_px": 9929
+  },
+  {
+   "id": 5,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.957469,
+   "area_px": 159403
+  },
+  {
+   "id": 6,
+   "label": "laptop",
+   "thing": true,
+   "score": 0.926592,
+   "area_px": 673
+  },
+  {
+   "id": 7,
+   "label": "curtain",
+   "thing": false,
+   "score": 0.995888,
+   "area_px": 313854
+  },
+  {
+   "id": 8,
+   "label": "window-other",
+   "thing": false,
+   "score": 0.889989,
+   "area_px": 6498
+  },
+  {
+   "id": 9,
+   "label": "light",
+   "thing": false,
+   "score": 0.960745,
+   "area_px": 1142
+  }
+ ]
+}

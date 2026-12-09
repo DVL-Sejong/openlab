@@ -1,0 +1,78 @@
+{
+ "stimulus": "i1163635870",
+ "height": 1024,
+ "width": 683,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 21045
+  },
+  {
+   "id": 1,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.982938,
+   "area_px": 2257
+  },
+  {
+   "id": 2,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.932629,
+   "area_px": 489195
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.997952,
+   "area_px": 1818
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.99799,
+   "area_px": 1347
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.999925,
+   "area_px": 19585
+  },
+  {
+   "id": 6,
+   "label": "floor-other-merged",
+   "thing": false,
+   "score": 0.759232,
+   "area_px": 93842
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.998922,
+   "area_px": 3229
+  },
+  {
+   "id": 8,
+   "label": "cell phone",
+   "thing": true,
+   "score": 0.618907,
+   "area_px": 167
+  },
+  {
+   "id": 9,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999358,
+   "area_px": 66907
+  }
+ ]
+}

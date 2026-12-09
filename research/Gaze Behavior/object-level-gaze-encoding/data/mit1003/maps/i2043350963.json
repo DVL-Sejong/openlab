@@ -1,0 +1,78 @@
+{
+ "stimulus": "i2043350963",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 13164
+  },
+  {
+   "id": 1,
+   "label": "car",
+   "thing": true,
+   "score": 0.99841,
+   "area_px": 3909
+  },
+  {
+   "id": 2,
+   "label": "car",
+   "thing": true,
+   "score": 0.922058,
+   "area_px": 5451
+  },
+  {
+   "id": 3,
+   "label": "car",
+   "thing": true,
+   "score": 0.999483,
+   "area_px": 74777
+  },
+  {
+   "id": 4,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.915089,
+   "area_px": 164254
+  },
+  {
+   "id": 5,
+   "label": "car",
+   "thing": true,
+   "score": 0.999538,
+   "area_px": 13815
+  },
+  {
+   "id": 6,
+   "label": "car",
+   "thing": true,
+   "score": 0.960136,
+   "area_px": 82968
+  },
+  {
+   "id": 7,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999559,
+   "area_px": 228701
+  },
+  {
+   "id": 8,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.991439,
+   "area_px": 197026
+  },
+  {
+   "id": 9,
+   "label": "light",
+   "thing": false,
+   "score": 0.920559,
+   "area_px": 2367
+  }
+ ]
+}

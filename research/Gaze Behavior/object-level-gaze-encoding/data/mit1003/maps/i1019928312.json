@@ -1,0 +1,197 @@
+{
+ "stimulus": "i1019928312",
+ "height": 685,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 50744
+  },
+  {
+   "id": 1,
+   "label": "chair",
+   "thing": true,
+   "score": 0.983599,
+   "area_px": 1589
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.998593,
+   "area_px": 2729
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.986474,
+   "area_px": 1454
+  },
+  {
+   "id": 4,
+   "label": "chair",
+   "thing": true,
+   "score": 0.99817,
+   "area_px": 14714
+  },
+  {
+   "id": 5,
+   "label": "banner",
+   "thing": false,
+   "score": 0.703907,
+   "area_px": 1748
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.998468,
+   "area_px": 7431
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.993321,
+   "area_px": 1803
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.999944,
+   "area_px": 75006
+  },
+  {
+   "id": 9,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.874395,
+   "area_px": 10672
+  },
+  {
+   "id": 10,
+   "label": "laptop",
+   "thing": true,
+   "score": 0.874881,
+   "area_px": 418
+  },
+  {
+   "id": 11,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.802936,
+   "area_px": 3204
+  },
+  {
+   "id": 12,
+   "label": "ceiling-merged",
+   "thing": false,
+   "score": 0.991274,
+   "area_px": 191442
+  },
+  {
+   "id": 13,
+   "label": "chair",
+   "thing": true,
+   "score": 0.940827,
+   "area_px": 499
+  },
+  {
+   "id": 14,
+   "label": "floor-other-merged",
+   "thing": false,
+   "score": 0.935129,
+   "area_px": 5138
+  },
+  {
+   "id": 15,
+   "label": "door-stuff",
+   "thing": false,
+   "score": 0.824,
+   "area_px": 8829
+  },
+  {
+   "id": 16,
+   "label": "person",
+   "thing": true,
+   "score": 0.999859,
+   "area_px": 63556
+  },
+  {
+   "id": 17,
+   "label": "person",
+   "thing": true,
+   "score": 0.999672,
+   "area_px": 114946
+  },
+  {
+   "id": 18,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.995029,
+   "area_px": 76644
+  },
+  {
+   "id": 19,
+   "label": "person",
+   "thing": true,
+   "score": 0.996904,
+   "area_px": 2288
+  },
+  {
+   "id": 20,
+   "label": "chair",
+   "thing": true,
+   "score": 0.963605,
+   "area_px": 503
+  },
+  {
+   "id": 21,
+   "label": "chair",
+   "thing": true,
+   "score": 0.995576,
+   "area_px": 23814
+  },
+  {
+   "id": 22,
+   "label": "chair",
+   "thing": true,
+   "score": 0.986125,
+   "area_px": 1402
+  },
+  {
+   "id": 23,
+   "label": "cup",
+   "thing": true,
+   "score": 0.723857,
+   "area_px": 746
+  },
+  {
+   "id": 24,
+   "label": "chair",
+   "thing": true,
+   "score": 0.996615,
+   "area_px": 27603
+  },
+  {
+   "id": 25,
+   "label": "curtain",
+   "thing": false,
+   "score": 0.991833,
+   "area_px": 11402
+  },
+  {
+   "id": 26,
+   "label": "paper-merged",
+   "thing": false,
+   "score": 0.824435,
+   "area_px": 1116
+  }
+ ]
+}

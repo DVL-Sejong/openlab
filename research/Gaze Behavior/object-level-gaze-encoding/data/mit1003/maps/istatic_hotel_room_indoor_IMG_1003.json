@@ -1,0 +1,29 @@
+{
+ "stimulus": "istatic_hotel_room_indoor_IMG_1003",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 4314
+  },
+  {
+   "id": 1,
+   "label": "door-stuff",
+   "thing": false,
+   "score": 0.998038,
+   "area_px": 581144
+  },
+  {
+   "id": 2,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.996514,
+   "area_px": 200974
+  }
+ ]
+}

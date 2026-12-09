@@ -1,0 +1,78 @@
+{
+ "stimulus": "i2067603576",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 6658
+  },
+  {
+   "id": 1,
+   "label": "train",
+   "thing": true,
+   "score": 0.999845,
+   "area_px": 314080
+  },
+  {
+   "id": 2,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.967379,
+   "area_px": 1683
+  },
+  {
+   "id": 3,
+   "label": "gravel",
+   "thing": false,
+   "score": 0.932087,
+   "area_px": 137548
+  },
+  {
+   "id": 4,
+   "label": "mountain-merged",
+   "thing": false,
+   "score": 0.909966,
+   "area_px": 1253
+  },
+  {
+   "id": 5,
+   "label": "train",
+   "thing": true,
+   "score": 0.973719,
+   "area_px": 87826
+  },
+  {
+   "id": 6,
+   "label": "truck",
+   "thing": true,
+   "score": 0.76869,
+   "area_px": 485
+  },
+  {
+   "id": 7,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.99889,
+   "area_px": 203689
+  },
+  {
+   "id": 8,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.951034,
+   "area_px": 6848
+  },
+  {
+   "id": 9,
+   "label": "railroad",
+   "thing": false,
+   "score": 0.973284,
+   "area_px": 26362
+  }
+ ]
+}

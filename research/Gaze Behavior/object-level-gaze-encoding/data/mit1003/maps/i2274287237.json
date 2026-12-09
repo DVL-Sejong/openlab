@@ -1,0 +1,127 @@
+{
+ "stimulus": "i2274287237",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 30122
+  },
+  {
+   "id": 1,
+   "label": "car",
+   "thing": true,
+   "score": 0.972395,
+   "area_px": 5476
+  },
+  {
+   "id": 2,
+   "label": "car",
+   "thing": true,
+   "score": 0.979844,
+   "area_px": 11017
+  },
+  {
+   "id": 3,
+   "label": "car",
+   "thing": true,
+   "score": 0.955953,
+   "area_px": 33427
+  },
+  {
+   "id": 4,
+   "label": "car",
+   "thing": true,
+   "score": 0.999314,
+   "area_px": 36711
+  },
+  {
+   "id": 5,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.987375,
+   "area_px": 314849
+  },
+  {
+   "id": 6,
+   "label": "truck",
+   "thing": true,
+   "score": 0.958664,
+   "area_px": 18049
+  },
+  {
+   "id": 7,
+   "label": "car",
+   "thing": true,
+   "score": 0.940739,
+   "area_px": 1623
+  },
+  {
+   "id": 8,
+   "label": "truck",
+   "thing": true,
+   "score": 0.940088,
+   "area_px": 57760
+  },
+  {
+   "id": 9,
+   "label": "clock",
+   "thing": true,
+   "score": 0.993849,
+   "area_px": 1066
+  },
+  {
+   "id": 10,
+   "label": "car",
+   "thing": true,
+   "score": 0.983538,
+   "area_px": 3011
+  },
+  {
+   "id": 11,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.996493,
+   "area_px": 23124
+  },
+  {
+   "id": 12,
+   "label": "truck",
+   "thing": true,
+   "score": 0.669155,
+   "area_px": 1136
+  },
+  {
+   "id": 13,
+   "label": "car",
+   "thing": true,
+   "score": 0.928624,
+   "area_px": 890
+  },
+  {
+   "id": 14,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999311,
+   "area_px": 76149
+  },
+  {
+   "id": 15,
+   "label": "car",
+   "thing": true,
+   "score": 0.999147,
+   "area_px": 10897
+  },
+  {
+   "id": 16,
+   "label": "window-other",
+   "thing": false,
+   "score": 0.917641,
+   "area_px": 161125
+  }
+ ]
+}

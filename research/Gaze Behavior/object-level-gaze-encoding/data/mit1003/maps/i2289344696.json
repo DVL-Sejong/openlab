@@ -1,0 +1,134 @@
+{
+ "stimulus": "i2289344696",
+ "height": 685,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 37302
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.993059,
+   "area_px": 8804
+  },
+  {
+   "id": 2,
+   "label": "cup",
+   "thing": true,
+   "score": 0.998936,
+   "area_px": 2550
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.993914,
+   "area_px": 5435
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.999842,
+   "area_px": 192511
+  },
+  {
+   "id": 5,
+   "label": "cup",
+   "thing": true,
+   "score": 0.998321,
+   "area_px": 3646
+  },
+  {
+   "id": 6,
+   "label": "tie",
+   "thing": true,
+   "score": 0.99931,
+   "area_px": 1292
+  },
+  {
+   "id": 7,
+   "label": "ceiling-merged",
+   "thing": false,
+   "score": 0.876926,
+   "area_px": 7079
+  },
+  {
+   "id": 8,
+   "label": "floor-other-merged",
+   "thing": false,
+   "score": 0.677072,
+   "area_px": 1390
+  },
+  {
+   "id": 9,
+   "label": "door-stuff",
+   "thing": false,
+   "score": 0.995194,
+   "area_px": 260026
+  },
+  {
+   "id": 10,
+   "label": "person",
+   "thing": true,
+   "score": 0.994528,
+   "area_px": 34361
+  },
+  {
+   "id": 11,
+   "label": "person",
+   "thing": true,
+   "score": 0.99926,
+   "area_px": 104515
+  },
+  {
+   "id": 12,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.972374,
+   "area_px": 1252
+  },
+  {
+   "id": 13,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.989723,
+   "area_px": 36701
+  },
+  {
+   "id": 14,
+   "label": "tie",
+   "thing": true,
+   "score": 0.991809,
+   "area_px": 151
+  },
+  {
+   "id": 15,
+   "label": "person",
+   "thing": true,
+   "score": 0.996637,
+   "area_px": 1378
+  },
+  {
+   "id": 16,
+   "label": "tie",
+   "thing": true,
+   "score": 0.994583,
+   "area_px": 695
+  },
+  {
+   "id": 17,
+   "label": "light",
+   "thing": false,
+   "score": 0.984595,
+   "area_px": 2352
+  }
+ ]
+}

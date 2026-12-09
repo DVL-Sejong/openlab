@@ -1,0 +1,99 @@
+{
+ "stimulus": "i2213103902",
+ "height": 1024,
+ "width": 768,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 385873
+  },
+  {
+   "id": 1,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.705102,
+   "area_px": 16624
+  },
+  {
+   "id": 2,
+   "label": "floor-other-merged",
+   "thing": false,
+   "score": 0.904542,
+   "area_px": 22173
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.999948,
+   "area_px": 175914
+  },
+  {
+   "id": 4,
+   "label": "ceiling-merged",
+   "thing": false,
+   "score": 0.979014,
+   "area_px": 43796
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.767357,
+   "area_px": 19445
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.970637,
+   "area_px": 17332
+  },
+  {
+   "id": 7,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.98012,
+   "area_px": 8762
+  },
+  {
+   "id": 8,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.811926,
+   "area_px": 88
+  },
+  {
+   "id": 9,
+   "label": "curtain",
+   "thing": false,
+   "score": 0.861187,
+   "area_px": 25330
+  },
+  {
+   "id": 10,
+   "label": "window-other",
+   "thing": false,
+   "score": 0.882322,
+   "area_px": 53743
+  },
+  {
+   "id": 11,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.837405,
+   "area_px": 15100
+  },
+  {
+   "id": 12,
+   "label": "light",
+   "thing": false,
+   "score": 0.975717,
+   "area_px": 2252
+  }
+ ]
+}

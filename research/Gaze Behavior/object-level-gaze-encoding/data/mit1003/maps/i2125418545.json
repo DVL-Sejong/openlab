@@ -1,0 +1,36 @@
+{
+ "stimulus": "i2125418545",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 17166
+  },
+  {
+   "id": 1,
+   "label": "car",
+   "thing": true,
+   "score": 0.973405,
+   "area_px": 16195
+  },
+  {
+   "id": 2,
+   "label": "car",
+   "thing": true,
+   "score": 0.990285,
+   "area_px": 740551
+  },
+  {
+   "id": 3,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.996628,
+   "area_px": 12520
+  }
+ ]
+}

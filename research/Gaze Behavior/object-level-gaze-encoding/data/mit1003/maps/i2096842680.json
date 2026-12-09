@@ -1,0 +1,64 @@
+{
+ "stimulus": "i2096842680",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 8629
+  },
+  {
+   "id": 1,
+   "label": "boat",
+   "thing": true,
+   "score": 0.999465,
+   "area_px": 1515
+  },
+  {
+   "id": 2,
+   "label": "bridge",
+   "thing": false,
+   "score": 0.996525,
+   "area_px": 298062
+  },
+  {
+   "id": 3,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.994645,
+   "area_px": 97856
+  },
+  {
+   "id": 4,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.968631,
+   "area_px": 5242
+  },
+  {
+   "id": 5,
+   "label": "river",
+   "thing": false,
+   "score": 0.950009,
+   "area_px": 42686
+  },
+  {
+   "id": 6,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999593,
+   "area_px": 310720
+  },
+  {
+   "id": 7,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.995051,
+   "area_px": 21722
+  }
+ ]
+}

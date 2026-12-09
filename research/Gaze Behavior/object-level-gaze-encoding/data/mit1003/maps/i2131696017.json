@@ -1,0 +1,64 @@
+{
+ "stimulus": "i2131696017",
+ "height": 1024,
+ "width": 768,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 133390
+  },
+  {
+   "id": 1,
+   "label": "paper-merged",
+   "thing": false,
+   "score": 0.639435,
+   "area_px": 47979
+  },
+  {
+   "id": 2,
+   "label": "vase",
+   "thing": true,
+   "score": 0.964202,
+   "area_px": 13088
+  },
+  {
+   "id": 3,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.783962,
+   "area_px": 81917
+  },
+  {
+   "id": 4,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.945709,
+   "area_px": 31098
+  },
+  {
+   "id": 5,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.99147,
+   "area_px": 53835
+  },
+  {
+   "id": 6,
+   "label": "window-other",
+   "thing": false,
+   "score": 0.995218,
+   "area_px": 254151
+  },
+  {
+   "id": 7,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.942824,
+   "area_px": 170974
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "stimulus": "i2211263127",
+ "height": 1024,
+ "width": 768,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 161721
+  },
+  {
+   "id": 1,
+   "label": "bowl",
+   "thing": true,
+   "score": 0.987649,
+   "area_px": 17664
+  },
+  {
+   "id": 2,
+   "label": "bowl",
+   "thing": true,
+   "score": 0.998134,
+   "area_px": 70436
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.99329,
+   "area_px": 16020
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.998852,
+   "area_px": 15436
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.999455,
+   "area_px": 61631
+  },
+  {
+   "id": 6,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.94084,
+   "area_px": 141736
+  },
+  {
+   "id": 7,
+   "label": "floor-other-merged",
+   "thing": false,
+   "score": 0.817962,
+   "area_px": 3673
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.995961,
+   "area_px": 13944
+  },
+  {
+   "id": 9,
+   "label": "bowl",
+   "thing": true,
+   "score": 0.99311,
+   "area_px": 26361
+  },
+  {
+   "id": 10,
+   "label": "knife",
+   "thing": true,
+   "score": 0.756212,
+   "area_px": 211
+  },
+  {
+   "id": 11,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.943948,
+   "area_px": 56889
+  },
+  {
+   "id": 12,
+   "label": "bowl",
+   "thing": true,
+   "score": 0.894098,
+   "area_px": 4029
+  },
+  {
+   "id": 13,
+   "label": "person",
+   "thing": true,
+   "score": 0.576588,
+   "area_px": 1986
+  },
+  {
+   "id": 14,
+   "label": "cabinet-merged",
+   "thing": false,
+   "score": 0.880909,
+   "area_px": 6301
+  },
+  {
+   "id": 15,
+   "label": "knife",
+   "thing": true,
+   "score": 0.866426,
+   "area_px": 419
+  },
+  {
+   "id": 16,
+   "label": "food-other-merged",
+   "thing": false,
+   "score": 0.93199,
+   "area_px": 50946
+  },
+  {
+   "id": 17,
+   "label": "window-other",
+   "thing": false,
+   "score": 0.926847,
+   "area_px": 89321
+  },
+  {
+   "id": 18,
+   "label": "light",
+   "thing": false,
+   "score": 0.975699,
+   "area_px": 45735
+  },
+  {
+   "id": 19,
+   "label": "paper-merged",
+   "thing": false,
+   "score": 0.554436,
+   "area_px": 1973
+  }
+ ]
+}

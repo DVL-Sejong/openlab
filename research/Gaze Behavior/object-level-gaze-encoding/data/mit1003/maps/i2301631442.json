@@ -1,0 +1,36 @@
+{
+ "stimulus": "i2301631442",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 468806
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.999772,
+   "area_px": 132761
+  },
+  {
+   "id": 2,
+   "label": "floor-wood",
+   "thing": false,
+   "score": 0.971973,
+   "area_px": 30971
+  },
+  {
+   "id": 3,
+   "label": "cell phone",
+   "thing": true,
+   "score": 0.99882,
+   "area_px": 153894
+  }
+ ]
+}

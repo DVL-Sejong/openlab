@@ -1,0 +1,183 @@
+{
+ "stimulus": "i2134841990",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 81772
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.989844,
+   "area_px": 19670
+  },
+  {
+   "id": 2,
+   "label": "cup",
+   "thing": true,
+   "score": 0.726126,
+   "area_px": 3351
+  },
+  {
+   "id": 3,
+   "label": "couch",
+   "thing": true,
+   "score": 0.984048,
+   "area_px": 12603
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.999668,
+   "area_px": 58677
+  },
+  {
+   "id": 5,
+   "label": "couch",
+   "thing": true,
+   "score": 0.899288,
+   "area_px": 71308
+  },
+  {
+   "id": 6,
+   "label": "cardboard",
+   "thing": false,
+   "score": 0.955214,
+   "area_px": 15560
+  },
+  {
+   "id": 7,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.848678,
+   "area_px": 1581
+  },
+  {
+   "id": 8,
+   "label": "ceiling-merged",
+   "thing": false,
+   "score": 0.822471,
+   "area_px": 17709
+  },
+  {
+   "id": 9,
+   "label": "floor-other-merged",
+   "thing": false,
+   "score": 0.981507,
+   "area_px": 11305
+  },
+  {
+   "id": 10,
+   "label": "person",
+   "thing": true,
+   "score": 0.999389,
+   "area_px": 32227
+  },
+  {
+   "id": 11,
+   "label": "person",
+   "thing": true,
+   "score": 0.999174,
+   "area_px": 215394
+  },
+  {
+   "id": 12,
+   "label": "chair",
+   "thing": true,
+   "score": 0.997602,
+   "area_px": 16619
+  },
+  {
+   "id": 13,
+   "label": "rug-merged",
+   "thing": false,
+   "score": 0.930833,
+   "area_px": 5026
+  },
+  {
+   "id": 14,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.655482,
+   "area_px": 1531
+  },
+  {
+   "id": 15,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.995233,
+   "area_px": 145510
+  },
+  {
+   "id": 16,
+   "label": "cabinet-merged",
+   "thing": false,
+   "score": 0.98359,
+   "area_px": 5019
+  },
+  {
+   "id": 17,
+   "label": "apple",
+   "thing": true,
+   "score": 0.900665,
+   "area_px": 1537
+  },
+  {
+   "id": 18,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.998977,
+   "area_px": 4356
+  },
+  {
+   "id": 19,
+   "label": "counter",
+   "thing": false,
+   "score": 0.592467,
+   "area_px": 3481
+  },
+  {
+   "id": 20,
+   "label": "apple",
+   "thing": true,
+   "score": 0.965529,
+   "area_px": 682
+  },
+  {
+   "id": 21,
+   "label": "window-other",
+   "thing": false,
+   "score": 0.966389,
+   "area_px": 15069
+  },
+  {
+   "id": 22,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.927068,
+   "area_px": 32599
+  },
+  {
+   "id": 23,
+   "label": "light",
+   "thing": false,
+   "score": 0.985966,
+   "area_px": 1716
+  },
+  {
+   "id": 24,
+   "label": "paper-merged",
+   "thing": false,
+   "score": 0.909522,
+   "area_px": 12130
+  }
+ ]
+}

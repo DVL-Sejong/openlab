@@ -1,0 +1,64 @@
+{
+ "stimulus": "i2261687971",
+ "height": 684,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 84316
+  },
+  {
+   "id": 1,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.512056,
+   "area_px": 2140
+  },
+  {
+   "id": 2,
+   "label": "dirt-merged",
+   "thing": false,
+   "score": 0.95481,
+   "area_px": 31214
+  },
+  {
+   "id": 3,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.999826,
+   "area_px": 341691
+  },
+  {
+   "id": 4,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.914682,
+   "area_px": 53677
+  },
+  {
+   "id": 5,
+   "label": "stairs",
+   "thing": false,
+   "score": 0.976943,
+   "area_px": 119510
+  },
+  {
+   "id": 6,
+   "label": "wall-wood",
+   "thing": false,
+   "score": 0.974102,
+   "area_px": 45386
+  },
+  {
+   "id": 7,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.998994,
+   "area_px": 22482
+  }
+ ]
+}

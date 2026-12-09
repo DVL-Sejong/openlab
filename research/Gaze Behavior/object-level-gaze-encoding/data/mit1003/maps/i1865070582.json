@@ -1,0 +1,197 @@
+{
+ "stimulus": "i1865070582",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 102576
+  },
+  {
+   "id": 1,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.950786,
+   "area_px": 3640
+  },
+  {
+   "id": 2,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.94313,
+   "area_px": 2223
+  },
+  {
+   "id": 3,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.765792,
+   "area_px": 677
+  },
+  {
+   "id": 4,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.963425,
+   "area_px": 1668
+  },
+  {
+   "id": 5,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.972179,
+   "area_px": 2357
+  },
+  {
+   "id": 6,
+   "label": "net",
+   "thing": false,
+   "score": 0.861167,
+   "area_px": 30276
+  },
+  {
+   "id": 7,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.680176,
+   "area_px": 761
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.999602,
+   "area_px": 128105
+  },
+  {
+   "id": 9,
+   "label": "cup",
+   "thing": true,
+   "score": 0.961457,
+   "area_px": 1342
+  },
+  {
+   "id": 10,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.668189,
+   "area_px": 1700
+  },
+  {
+   "id": 11,
+   "label": "ceiling-merged",
+   "thing": false,
+   "score": 0.992155,
+   "area_px": 32591
+  },
+  {
+   "id": 12,
+   "label": "floor-other-merged",
+   "thing": false,
+   "score": 0.982478,
+   "area_px": 23225
+  },
+  {
+   "id": 13,
+   "label": "counter",
+   "thing": false,
+   "score": 0.906781,
+   "area_px": 10696
+  },
+  {
+   "id": 14,
+   "label": "cup",
+   "thing": true,
+   "score": 0.980784,
+   "area_px": 1611
+  },
+  {
+   "id": 15,
+   "label": "knife",
+   "thing": true,
+   "score": 0.755987,
+   "area_px": 11313
+  },
+  {
+   "id": 16,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.515756,
+   "area_px": 3518
+  },
+  {
+   "id": 17,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.989352,
+   "area_px": 83921
+  },
+  {
+   "id": 18,
+   "label": "sink",
+   "thing": true,
+   "score": 0.849233,
+   "area_px": 3532
+  },
+  {
+   "id": 19,
+   "label": "cabinet-merged",
+   "thing": false,
+   "score": 0.990594,
+   "area_px": 306256
+  },
+  {
+   "id": 20,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.98412,
+   "area_px": 1670
+  },
+  {
+   "id": 21,
+   "label": "tie",
+   "thing": true,
+   "score": 0.996732,
+   "area_px": 3414
+  },
+  {
+   "id": 22,
+   "label": "bowl",
+   "thing": true,
+   "score": 0.940437,
+   "area_px": 3870
+  },
+  {
+   "id": 23,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.872573,
+   "area_px": 416
+  },
+  {
+   "id": 24,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.849516,
+   "area_px": 510
+  },
+  {
+   "id": 25,
+   "label": "bottle",
+   "thing": true,
+   "score": 0.834469,
+   "area_px": 1717
+  },
+  {
+   "id": 26,
+   "label": "window-other",
+   "thing": false,
+   "score": 0.958947,
+   "area_px": 22847
+  }
+ ]
+}

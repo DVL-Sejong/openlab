@@ -5,3 +5,5 @@ data/visual_search/Dataset_EyeData*
 data/visual_search/eyeData/
 data/*/gaze/
 data/*/observations.csv
+data/mit1003/DATA.zip
+data/mit1003/DATA/

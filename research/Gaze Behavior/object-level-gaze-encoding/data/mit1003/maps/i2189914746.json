@@ -1,0 +1,64 @@
+{
+ "stimulus": "i2189914746",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 444472
+  },
+  {
+   "id": 1,
+   "label": "car",
+   "thing": true,
+   "score": 0.560941,
+   "area_px": 1041
+  },
+  {
+   "id": 2,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.519774,
+   "area_px": 73809
+  },
+  {
+   "id": 3,
+   "label": "dirt-merged",
+   "thing": false,
+   "score": 0.729812,
+   "area_px": 93994
+  },
+  {
+   "id": 4,
+   "label": "horse",
+   "thing": true,
+   "score": 0.997713,
+   "area_px": 114917
+  },
+  {
+   "id": 5,
+   "label": "window-other",
+   "thing": false,
+   "score": 0.896143,
+   "area_px": 28148
+  },
+  {
+   "id": 6,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.647766,
+   "area_px": 21696
+  },
+  {
+   "id": 7,
+   "label": "light",
+   "thing": false,
+   "score": 0.970276,
+   "area_px": 8355
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "stimulus": "i2305314113",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 6441
+  },
+  {
+   "id": 1,
+   "label": "sports ball",
+   "thing": true,
+   "score": 0.910331,
+   "area_px": 2125
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.99987,
+   "area_px": 59785
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.940801,
+   "area_px": 4938
+  },
+  {
+   "id": 4,
+   "label": "car",
+   "thing": true,
+   "score": 0.819552,
+   "area_px": 28329
+  },
+  {
+   "id": 5,
+   "label": "rock-merged",
+   "thing": false,
+   "score": 0.992258,
+   "area_px": 684814
+  }
+ ]
+}

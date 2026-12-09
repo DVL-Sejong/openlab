@@ -1,0 +1,64 @@
+{
+ "stimulus": "i109572486",
+ "height": 682,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 117962
+  },
+  {
+   "id": 1,
+   "label": "snow",
+   "thing": false,
+   "score": 0.985211,
+   "area_px": 200780
+  },
+  {
+   "id": 2,
+   "label": "door-stuff",
+   "thing": false,
+   "score": 0.997012,
+   "area_px": 38384
+  },
+  {
+   "id": 3,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.969366,
+   "area_px": 304243
+  },
+  {
+   "id": 4,
+   "label": "shelf",
+   "thing": false,
+   "score": 0.877205,
+   "area_px": 5247
+  },
+  {
+   "id": 5,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.962876,
+   "area_px": 420
+  },
+  {
+   "id": 6,
+   "label": "window-other",
+   "thing": false,
+   "score": 0.987427,
+   "area_px": 24278
+  },
+  {
+   "id": 7,
+   "label": "light",
+   "thing": false,
+   "score": 0.982455,
+   "area_px": 7054
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "stimulus": "i450075958",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 5639
+  },
+  {
+   "id": 1,
+   "label": "fire hydrant",
+   "thing": true,
+   "score": 0.993829,
+   "area_px": 710
+  },
+  {
+   "id": 2,
+   "label": "car",
+   "thing": true,
+   "score": 0.975597,
+   "area_px": 514
+  },
+  {
+   "id": 3,
+   "label": "road",
+   "thing": false,
+   "score": 0.993704,
+   "area_px": 115415
+  },
+  {
+   "id": 4,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.98093,
+   "area_px": 28987
+  },
+  {
+   "id": 5,
+   "label": "house",
+   "thing": false,
+   "score": 0.957291,
+   "area_px": 17817
+  },
+  {
+   "id": 6,
+   "label": "car",
+   "thing": true,
+   "score": 0.763211,
+   "area_px": 113
+  },
+  {
+   "id": 7,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.977999,
+   "area_px": 14741
+  },
+  {
+   "id": 8,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999102,
+   "area_px": 305198
+  },
+  {
+   "id": 9,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.999321,
+   "area_px": 297298
+  }
+ ]
+}

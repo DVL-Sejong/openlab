@@ -1,0 +1,239 @@
+{
+ "stimulus": "i1486171792",
+ "height": 683,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 84489
+  },
+  {
+   "id": 1,
+   "label": "book",
+   "thing": true,
+   "score": 0.861297,
+   "area_px": 346
+  },
+  {
+   "id": 2,
+   "label": "book",
+   "thing": true,
+   "score": 0.927907,
+   "area_px": 2118
+  },
+  {
+   "id": 3,
+   "label": "book",
+   "thing": true,
+   "score": 0.944057,
+   "area_px": 22060
+  },
+  {
+   "id": 4,
+   "label": "book",
+   "thing": true,
+   "score": 0.933842,
+   "area_px": 34072
+  },
+  {
+   "id": 5,
+   "label": "book",
+   "thing": true,
+   "score": 0.79438,
+   "area_px": 372
+  },
+  {
+   "id": 6,
+   "label": "book",
+   "thing": true,
+   "score": 0.861354,
+   "area_px": 338
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.999868,
+   "area_px": 39392
+  },
+  {
+   "id": 8,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.944894,
+   "area_px": 58277
+  },
+  {
+   "id": 9,
+   "label": "book",
+   "thing": true,
+   "score": 0.746515,
+   "area_px": 1157
+  },
+  {
+   "id": 10,
+   "label": "book",
+   "thing": true,
+   "score": 0.862937,
+   "area_px": 165
+  },
+  {
+   "id": 11,
+   "label": "wall-tile",
+   "thing": false,
+   "score": 0.956683,
+   "area_px": 6755
+  },
+  {
+   "id": 12,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.975534,
+   "area_px": 16896
+  },
+  {
+   "id": 13,
+   "label": "ceiling-merged",
+   "thing": false,
+   "score": 0.913293,
+   "area_px": 1534
+  },
+  {
+   "id": 14,
+   "label": "floor-other-merged",
+   "thing": false,
+   "score": 0.950142,
+   "area_px": 4337
+  },
+  {
+   "id": 15,
+   "label": "person",
+   "thing": true,
+   "score": 0.999861,
+   "area_px": 112428
+  },
+  {
+   "id": 16,
+   "label": "book",
+   "thing": true,
+   "score": 0.843626,
+   "area_px": 386
+  },
+  {
+   "id": 17,
+   "label": "clock",
+   "thing": true,
+   "score": 0.757595,
+   "area_px": 328
+  },
+  {
+   "id": 18,
+   "label": "book",
+   "thing": true,
+   "score": 0.825225,
+   "area_px": 460
+  },
+  {
+   "id": 19,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.8742,
+   "area_px": 2872
+  },
+  {
+   "id": 20,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.991641,
+   "area_px": 109289
+  },
+  {
+   "id": 21,
+   "label": "wall-wood",
+   "thing": false,
+   "score": 0.953284,
+   "area_px": 24331
+  },
+  {
+   "id": 22,
+   "label": "book",
+   "thing": true,
+   "score": 0.880841,
+   "area_px": 445
+  },
+  {
+   "id": 23,
+   "label": "cabinet-merged",
+   "thing": false,
+   "score": 0.962146,
+   "area_px": 15925
+  },
+  {
+   "id": 24,
+   "label": "book",
+   "thing": true,
+   "score": 0.834596,
+   "area_px": 323
+  },
+  {
+   "id": 25,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.994727,
+   "area_px": 5633
+  },
+  {
+   "id": 26,
+   "label": "book",
+   "thing": true,
+   "score": 0.776233,
+   "area_px": 298
+  },
+  {
+   "id": 27,
+   "label": "shelf",
+   "thing": false,
+   "score": 0.981023,
+   "area_px": 26569
+  },
+  {
+   "id": 28,
+   "label": "cup",
+   "thing": true,
+   "score": 0.966418,
+   "area_px": 4672
+  },
+  {
+   "id": 29,
+   "label": "book",
+   "thing": true,
+   "score": 0.765526,
+   "area_px": 902
+  },
+  {
+   "id": 30,
+   "label": "curtain",
+   "thing": false,
+   "score": 0.860004,
+   "area_px": 8100
+  },
+  {
+   "id": 31,
+   "label": "window-other",
+   "thing": false,
+   "score": 0.94691,
+   "area_px": 70348
+  },
+  {
+   "id": 32,
+   "label": "paper-merged",
+   "thing": false,
+   "score": 0.949478,
+   "area_px": 43775
+  }
+ ]
+}

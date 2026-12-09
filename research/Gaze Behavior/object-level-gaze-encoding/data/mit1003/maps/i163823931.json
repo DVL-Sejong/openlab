@@ -1,0 +1,183 @@
+{
+ "stimulus": "i163823931",
+ "height": 1024,
+ "width": 681,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 54773
+  },
+  {
+   "id": 1,
+   "label": "book",
+   "thing": true,
+   "score": 0.818907,
+   "area_px": 1505
+  },
+  {
+   "id": 2,
+   "label": "book",
+   "thing": true,
+   "score": 0.826906,
+   "area_px": 1284
+  },
+  {
+   "id": 3,
+   "label": "chair",
+   "thing": true,
+   "score": 0.965644,
+   "area_px": 72674
+  },
+  {
+   "id": 4,
+   "label": "truck",
+   "thing": true,
+   "score": 0.697245,
+   "area_px": 8558
+  },
+  {
+   "id": 5,
+   "label": "vase",
+   "thing": true,
+   "score": 0.618854,
+   "area_px": 864
+  },
+  {
+   "id": 6,
+   "label": "book",
+   "thing": true,
+   "score": 0.946036,
+   "area_px": 73972
+  },
+  {
+   "id": 7,
+   "label": "car",
+   "thing": true,
+   "score": 0.576982,
+   "area_px": 1062
+  },
+  {
+   "id": 8,
+   "label": "door-stuff",
+   "thing": false,
+   "score": 0.625719,
+   "area_px": 21808
+  },
+  {
+   "id": 9,
+   "label": "vase",
+   "thing": true,
+   "score": 0.555105,
+   "area_px": 1982
+  },
+  {
+   "id": 10,
+   "label": "book",
+   "thing": true,
+   "score": 0.682839,
+   "area_px": 908
+  },
+  {
+   "id": 11,
+   "label": "book",
+   "thing": true,
+   "score": 0.933596,
+   "area_px": 3199
+  },
+  {
+   "id": 12,
+   "label": "rug-merged",
+   "thing": false,
+   "score": 0.983281,
+   "area_px": 22172
+  },
+  {
+   "id": 13,
+   "label": "car",
+   "thing": true,
+   "score": 0.687013,
+   "area_px": 7691
+  },
+  {
+   "id": 14,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.990654,
+   "area_px": 108522
+  },
+  {
+   "id": 15,
+   "label": "truck",
+   "thing": true,
+   "score": 0.774546,
+   "area_px": 4861
+  },
+  {
+   "id": 16,
+   "label": "book",
+   "thing": true,
+   "score": 0.858931,
+   "area_px": 2012
+  },
+  {
+   "id": 17,
+   "label": "book",
+   "thing": true,
+   "score": 0.816688,
+   "area_px": 1139
+  },
+  {
+   "id": 18,
+   "label": "book",
+   "thing": true,
+   "score": 0.861907,
+   "area_px": 1826
+  },
+  {
+   "id": 19,
+   "label": "shelf",
+   "thing": false,
+   "score": 0.977749,
+   "area_px": 288432
+  },
+  {
+   "id": 20,
+   "label": "car",
+   "thing": true,
+   "score": 0.810694,
+   "area_px": 881
+  },
+  {
+   "id": 21,
+   "label": "book",
+   "thing": true,
+   "score": 0.913616,
+   "area_px": 2528
+  },
+  {
+   "id": 22,
+   "label": "book",
+   "thing": true,
+   "score": 0.870053,
+   "area_px": 3331
+  },
+  {
+   "id": 23,
+   "label": "truck",
+   "thing": true,
+   "score": 0.763443,
+   "area_px": 5850
+  },
+  {
+   "id": 24,
+   "label": "truck",
+   "thing": true,
+   "score": 0.764306,
+   "area_px": 5510
+  }
+ ]
+}

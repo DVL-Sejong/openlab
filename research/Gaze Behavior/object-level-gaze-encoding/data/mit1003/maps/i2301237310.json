@@ -1,0 +1,260 @@
+{
+ "stimulus": "i2301237310",
+ "height": 680,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 276332
+  },
+  {
+   "id": 1,
+   "label": "vase",
+   "thing": true,
+   "score": 0.761936,
+   "area_px": 1053
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.889504,
+   "area_px": 487
+  },
+  {
+   "id": 3,
+   "label": "vase",
+   "thing": true,
+   "score": 0.718983,
+   "area_px": 1388
+  },
+  {
+   "id": 4,
+   "label": "backpack",
+   "thing": true,
+   "score": 0.894158,
+   "area_px": 9106
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.976242,
+   "area_px": 535
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.890189,
+   "area_px": 484
+  },
+  {
+   "id": 7,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.970745,
+   "area_px": 42534
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.999521,
+   "area_px": 12336
+  },
+  {
+   "id": 9,
+   "label": "vase",
+   "thing": true,
+   "score": 0.718391,
+   "area_px": 505
+  },
+  {
+   "id": 10,
+   "label": "person",
+   "thing": true,
+   "score": 0.999634,
+   "area_px": 17363
+  },
+  {
+   "id": 11,
+   "label": "vase",
+   "thing": true,
+   "score": 0.735123,
+   "area_px": 67789
+  },
+  {
+   "id": 12,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.984315,
+   "area_px": 2337
+  },
+  {
+   "id": 13,
+   "label": "vase",
+   "thing": true,
+   "score": 0.786116,
+   "area_px": 1319
+  },
+  {
+   "id": 14,
+   "label": "person",
+   "thing": true,
+   "score": 0.938792,
+   "area_px": 942
+  },
+  {
+   "id": 15,
+   "label": "ceiling-merged",
+   "thing": false,
+   "score": 0.929668,
+   "area_px": 9783
+  },
+  {
+   "id": 16,
+   "label": "person",
+   "thing": true,
+   "score": 0.900589,
+   "area_px": 238
+  },
+  {
+   "id": 17,
+   "label": "vase",
+   "thing": true,
+   "score": 0.899591,
+   "area_px": 740
+  },
+  {
+   "id": 18,
+   "label": "vase",
+   "thing": true,
+   "score": 0.896949,
+   "area_px": 1061
+  },
+  {
+   "id": 19,
+   "label": "door-stuff",
+   "thing": false,
+   "score": 0.879009,
+   "area_px": 3132
+  },
+  {
+   "id": 20,
+   "label": "person",
+   "thing": true,
+   "score": 0.713081,
+   "area_px": 655
+  },
+  {
+   "id": 21,
+   "label": "person",
+   "thing": true,
+   "score": 0.997864,
+   "area_px": 13878
+  },
+  {
+   "id": 22,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.880106,
+   "area_px": 103094
+  },
+  {
+   "id": 23,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.933611,
+   "area_px": 18168
+  },
+  {
+   "id": 24,
+   "label": "vase",
+   "thing": true,
+   "score": 0.715134,
+   "area_px": 2496
+  },
+  {
+   "id": 25,
+   "label": "person",
+   "thing": true,
+   "score": 0.979596,
+   "area_px": 753
+  },
+  {
+   "id": 26,
+   "label": "person",
+   "thing": true,
+   "score": 0.987454,
+   "area_px": 1448
+  },
+  {
+   "id": 27,
+   "label": "vase",
+   "thing": true,
+   "score": 0.881923,
+   "area_px": 754
+  },
+  {
+   "id": 28,
+   "label": "shelf",
+   "thing": false,
+   "score": 0.669844,
+   "area_px": 57677
+  },
+  {
+   "id": 29,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.986022,
+   "area_px": 11659
+  },
+  {
+   "id": 30,
+   "label": "vase",
+   "thing": true,
+   "score": 0.694247,
+   "area_px": 1334
+  },
+  {
+   "id": 31,
+   "label": "vase",
+   "thing": true,
+   "score": 0.811452,
+   "area_px": 685
+  },
+  {
+   "id": 32,
+   "label": "window-other",
+   "thing": false,
+   "score": 0.898335,
+   "area_px": 21033
+  },
+  {
+   "id": 33,
+   "label": "light",
+   "thing": false,
+   "score": 0.977276,
+   "area_px": 11764
+  },
+  {
+   "id": 34,
+   "label": "person",
+   "thing": true,
+   "score": 0.905448,
+   "area_px": 307
+  },
+  {
+   "id": 35,
+   "label": "vase",
+   "thing": true,
+   "score": 0.652385,
+   "area_px": 1151
+  }
+ ]
+}

@@ -1,0 +1,211 @@
+{
+ "stimulus": "i182241423",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 54837
+  },
+  {
+   "id": 1,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.996805,
+   "area_px": 728
+  },
+  {
+   "id": 2,
+   "label": "car",
+   "thing": true,
+   "score": 0.958548,
+   "area_px": 622
+  },
+  {
+   "id": 3,
+   "label": "chair",
+   "thing": true,
+   "score": 0.979131,
+   "area_px": 669
+  },
+  {
+   "id": 4,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.983695,
+   "area_px": 997
+  },
+  {
+   "id": 5,
+   "label": "chair",
+   "thing": true,
+   "score": 0.991971,
+   "area_px": 1202
+  },
+  {
+   "id": 6,
+   "label": "chair",
+   "thing": true,
+   "score": 0.901274,
+   "area_px": 466
+  },
+  {
+   "id": 7,
+   "label": "traffic light",
+   "thing": true,
+   "score": 0.937379,
+   "area_px": 91
+  },
+  {
+   "id": 8,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.989376,
+   "area_px": 344788
+  },
+  {
+   "id": 9,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.813845,
+   "area_px": 131
+  },
+  {
+   "id": 10,
+   "label": "person",
+   "thing": true,
+   "score": 0.984299,
+   "area_px": 774
+  },
+  {
+   "id": 11,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.997353,
+   "area_px": 2226
+  },
+  {
+   "id": 12,
+   "label": "traffic light",
+   "thing": true,
+   "score": 0.986262,
+   "area_px": 105
+  },
+  {
+   "id": 13,
+   "label": "car",
+   "thing": true,
+   "score": 0.964187,
+   "area_px": 189
+  },
+  {
+   "id": 14,
+   "label": "person",
+   "thing": true,
+   "score": 0.996497,
+   "area_px": 670
+  },
+  {
+   "id": 15,
+   "label": "road",
+   "thing": false,
+   "score": 0.961307,
+   "area_px": 9549
+  },
+  {
+   "id": 16,
+   "label": "person",
+   "thing": true,
+   "score": 0.998587,
+   "area_px": 598
+  },
+  {
+   "id": 17,
+   "label": "car",
+   "thing": true,
+   "score": 0.964325,
+   "area_px": 1388
+  },
+  {
+   "id": 18,
+   "label": "car",
+   "thing": true,
+   "score": 0.957549,
+   "area_px": 251
+  },
+  {
+   "id": 19,
+   "label": "chair",
+   "thing": true,
+   "score": 0.901276,
+   "area_px": 302
+  },
+  {
+   "id": 20,
+   "label": "person",
+   "thing": true,
+   "score": 0.832181,
+   "area_px": 99
+  },
+  {
+   "id": 21,
+   "label": "car",
+   "thing": true,
+   "score": 0.966137,
+   "area_px": 316
+  },
+  {
+   "id": 22,
+   "label": "umbrella",
+   "thing": true,
+   "score": 0.999322,
+   "area_px": 3589
+  },
+  {
+   "id": 23,
+   "label": "car",
+   "thing": true,
+   "score": 0.910125,
+   "area_px": 690
+  },
+  {
+   "id": 24,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999782,
+   "area_px": 204023
+  },
+  {
+   "id": 25,
+   "label": "person",
+   "thing": true,
+   "score": 0.966484,
+   "area_px": 208
+  },
+  {
+   "id": 26,
+   "label": "bicycle",
+   "thing": true,
+   "score": 0.992875,
+   "area_px": 1372
+  },
+  {
+   "id": 27,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.999104,
+   "area_px": 155090
+  },
+  {
+   "id": 28,
+   "label": "chair",
+   "thing": true,
+   "score": 0.864128,
+   "area_px": 462
+  }
+ ]
+}

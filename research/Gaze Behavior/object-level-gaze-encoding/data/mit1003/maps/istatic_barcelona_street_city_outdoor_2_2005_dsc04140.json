@@ -1,0 +1,99 @@
+{
+ "stimulus": "istatic_barcelona_street_city_outdoor_2_2005_dsc04140",
+ "height": 1024,
+ "width": 768,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 2553
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.900845,
+   "area_px": 166
+  },
+  {
+   "id": 2,
+   "label": "boat",
+   "thing": true,
+   "score": 0.854803,
+   "area_px": 1331
+  },
+  {
+   "id": 3,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.995564,
+   "area_px": 300676
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.951627,
+   "area_px": 331
+  },
+  {
+   "id": 5,
+   "label": "sea",
+   "thing": false,
+   "score": 0.972369,
+   "area_px": 3337
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.938077,
+   "area_px": 312
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.940973,
+   "area_px": 364
+  },
+  {
+   "id": 8,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.986532,
+   "area_px": 141120
+  },
+  {
+   "id": 9,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.94929,
+   "area_px": 35858
+  },
+  {
+   "id": 10,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.99947,
+   "area_px": 281726
+  },
+  {
+   "id": 11,
+   "label": "mountain-merged",
+   "thing": false,
+   "score": 0.994384,
+   "area_px": 9349
+  },
+  {
+   "id": 12,
+   "label": "light",
+   "thing": false,
+   "score": 0.965564,
+   "area_px": 9309
+  }
+ ]
+}

@@ -1,0 +1,253 @@
+{
+ "stimulus": "i1492679408",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 91831
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.87462,
+   "area_px": 2131
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.869475,
+   "area_px": 9161
+  },
+  {
+   "id": 3,
+   "label": "chair",
+   "thing": true,
+   "score": 0.996723,
+   "area_px": 27457
+  },
+  {
+   "id": 4,
+   "label": "chair",
+   "thing": true,
+   "score": 0.766125,
+   "area_px": 30026
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.759852,
+   "area_px": 5369
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.90074,
+   "area_px": 3674
+  },
+  {
+   "id": 7,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.98215,
+   "area_px": 16714
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.980381,
+   "area_px": 7294
+  },
+  {
+   "id": 9,
+   "label": "person",
+   "thing": true,
+   "score": 0.997849,
+   "area_px": 9753
+  },
+  {
+   "id": 10,
+   "label": "person",
+   "thing": true,
+   "score": 0.999421,
+   "area_px": 24598
+  },
+  {
+   "id": 11,
+   "label": "person",
+   "thing": true,
+   "score": 0.981876,
+   "area_px": 61560
+  },
+  {
+   "id": 12,
+   "label": "cell phone",
+   "thing": true,
+   "score": 0.922093,
+   "area_px": 1950
+  },
+  {
+   "id": 13,
+   "label": "person",
+   "thing": true,
+   "score": 0.813708,
+   "area_px": 5456
+  },
+  {
+   "id": 14,
+   "label": "ceiling-merged",
+   "thing": false,
+   "score": 0.894211,
+   "area_px": 25511
+  },
+  {
+   "id": 15,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.960088,
+   "area_px": 4713
+  },
+  {
+   "id": 16,
+   "label": "person",
+   "thing": true,
+   "score": 0.992497,
+   "area_px": 16947
+  },
+  {
+   "id": 17,
+   "label": "person",
+   "thing": true,
+   "score": 0.978648,
+   "area_px": 7081
+  },
+  {
+   "id": 18,
+   "label": "person",
+   "thing": true,
+   "score": 0.861365,
+   "area_px": 3639
+  },
+  {
+   "id": 19,
+   "label": "person",
+   "thing": true,
+   "score": 0.989945,
+   "area_px": 11941
+  },
+  {
+   "id": 20,
+   "label": "chair",
+   "thing": true,
+   "score": 0.985633,
+   "area_px": 3169
+  },
+  {
+   "id": 21,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.79268,
+   "area_px": 3273
+  },
+  {
+   "id": 22,
+   "label": "chair",
+   "thing": true,
+   "score": 0.956504,
+   "area_px": 3132
+  },
+  {
+   "id": 23,
+   "label": "chair",
+   "thing": true,
+   "score": 0.992055,
+   "area_px": 2884
+  },
+  {
+   "id": 24,
+   "label": "person",
+   "thing": true,
+   "score": 0.896943,
+   "area_px": 4606
+  },
+  {
+   "id": 25,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.973216,
+   "area_px": 18609
+  },
+  {
+   "id": 26,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999008,
+   "area_px": 51941
+  },
+  {
+   "id": 27,
+   "label": "chair",
+   "thing": true,
+   "score": 0.997723,
+   "area_px": 13630
+  },
+  {
+   "id": 28,
+   "label": "chair",
+   "thing": true,
+   "score": 0.975981,
+   "area_px": 8745
+  },
+  {
+   "id": 29,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.923989,
+   "area_px": 3168
+  },
+  {
+   "id": 30,
+   "label": "tent",
+   "thing": false,
+   "score": 0.942113,
+   "area_px": 5760
+  },
+  {
+   "id": 31,
+   "label": "mountain-merged",
+   "thing": false,
+   "score": 0.92623,
+   "area_px": 5375
+  },
+  {
+   "id": 32,
+   "label": "chair",
+   "thing": true,
+   "score": 0.937131,
+   "area_px": 859
+  },
+  {
+   "id": 33,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.999047,
+   "area_px": 288739
+  },
+  {
+   "id": 34,
+   "label": "person",
+   "thing": true,
+   "score": 0.745096,
+   "area_px": 5736
+  }
+ ]
+}

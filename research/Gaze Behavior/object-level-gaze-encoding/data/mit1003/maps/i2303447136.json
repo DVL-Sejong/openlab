@@ -1,0 +1,64 @@
+{
+ "stimulus": "i2303447136",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 98801
+  },
+  {
+   "id": 1,
+   "label": "bowl",
+   "thing": true,
+   "score": 0.903139,
+   "area_px": 41757
+  },
+  {
+   "id": 2,
+   "label": "hot dog",
+   "thing": true,
+   "score": 0.596854,
+   "area_px": 90345
+  },
+  {
+   "id": 3,
+   "label": "hot dog",
+   "thing": true,
+   "score": 0.933027,
+   "area_px": 156200
+  },
+  {
+   "id": 4,
+   "label": "dining table",
+   "thing": true,
+   "score": 0.887762,
+   "area_px": 61367
+  },
+  {
+   "id": 5,
+   "label": "bowl",
+   "thing": true,
+   "score": 0.994833,
+   "area_px": 23556
+  },
+  {
+   "id": 6,
+   "label": "hot dog",
+   "thing": true,
+   "score": 0.600358,
+   "area_px": 240661
+  },
+  {
+   "id": 7,
+   "label": "food-other-merged",
+   "thing": false,
+   "score": 0.850661,
+   "area_px": 73745
+  }
+ ]
+}

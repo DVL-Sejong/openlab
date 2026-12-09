@@ -1,0 +1,57 @@
+{
+ "stimulus": "i1450211186",
+ "height": 683,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 3678
+  },
+  {
+   "id": 1,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.934678,
+   "area_px": 226556
+  },
+  {
+   "id": 2,
+   "label": "sea",
+   "thing": false,
+   "score": 0.996593,
+   "area_px": 35528
+  },
+  {
+   "id": 3,
+   "label": "sand",
+   "thing": false,
+   "score": 0.936951,
+   "area_px": 8040
+  },
+  {
+   "id": 4,
+   "label": "rock-merged",
+   "thing": false,
+   "score": 0.986352,
+   "area_px": 5150
+  },
+  {
+   "id": 5,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.998066,
+   "area_px": 412417
+  },
+  {
+   "id": 6,
+   "label": "mountain-merged",
+   "thing": false,
+   "score": 0.98791,
+   "area_px": 8023
+  }
+ ]
+}

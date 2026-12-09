@@ -1,0 +1,85 @@
+{
+ "stimulus": "i2305412211",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 66977
+  },
+  {
+   "id": 1,
+   "label": "motorcycle",
+   "thing": true,
+   "score": 0.673052,
+   "area_px": 55097
+  },
+  {
+   "id": 2,
+   "label": "car",
+   "thing": true,
+   "score": 0.95379,
+   "area_px": 174
+  },
+  {
+   "id": 3,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.977491,
+   "area_px": 4571
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.999688,
+   "area_px": 47490
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.999362,
+   "area_px": 105407
+  },
+  {
+   "id": 6,
+   "label": "road",
+   "thing": false,
+   "score": 0.913115,
+   "area_px": 4450
+  },
+  {
+   "id": 7,
+   "label": "rock-merged",
+   "thing": false,
+   "score": 0.897942,
+   "area_px": 382312
+  },
+  {
+   "id": 8,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999541,
+   "area_px": 113490
+  },
+  {
+   "id": 9,
+   "label": "sports ball",
+   "thing": true,
+   "score": 0.874514,
+   "area_px": 1670
+  },
+  {
+   "id": 10,
+   "label": "mountain-merged",
+   "thing": false,
+   "score": 0.98645,
+   "area_px": 4794
+  }
+ ]
+}

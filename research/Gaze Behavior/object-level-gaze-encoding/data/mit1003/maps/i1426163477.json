@@ -1,0 +1,78 @@
+{
+ "stimulus": "i1426163477",
+ "height": 576,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 203
+  },
+  {
+   "id": 1,
+   "label": "surfboard",
+   "thing": true,
+   "score": 0.982847,
+   "area_px": 312
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.994622,
+   "area_px": 332
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.994907,
+   "area_px": 416
+  },
+  {
+   "id": 4,
+   "label": "surfboard",
+   "thing": true,
+   "score": 0.953933,
+   "area_px": 160
+  },
+  {
+   "id": 5,
+   "label": "sea",
+   "thing": false,
+   "score": 0.996835,
+   "area_px": 587203
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.995291,
+   "area_px": 516
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.996412,
+   "area_px": 379
+  },
+  {
+   "id": 8,
+   "label": "surfboard",
+   "thing": true,
+   "score": 0.977063,
+   "area_px": 88
+  },
+  {
+   "id": 9,
+   "label": "surfboard",
+   "thing": true,
+   "score": 0.968398,
+   "area_px": 215
+  }
+ ]
+}

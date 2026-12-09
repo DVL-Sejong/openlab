@@ -1,0 +1,29 @@
+{
+ "stimulus": "i2278199647",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 10933
+  },
+  {
+   "id": 1,
+   "label": "dog",
+   "thing": true,
+   "score": 0.99794,
+   "area_px": 209362
+  },
+  {
+   "id": 2,
+   "label": "rug-merged",
+   "thing": false,
+   "score": 0.996114,
+   "area_px": 566137
+  }
+ ]
+}

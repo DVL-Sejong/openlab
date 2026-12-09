@@ -1,0 +1,99 @@
+{
+ "stimulus": "istatic_houses_boston_2005_IMG_3629",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 7289
+  },
+  {
+   "id": 1,
+   "label": "book",
+   "thing": true,
+   "score": 0.884877,
+   "area_px": 940
+  },
+  {
+   "id": 2,
+   "label": "bed",
+   "thing": true,
+   "score": 0.989447,
+   "area_px": 276223
+  },
+  {
+   "id": 3,
+   "label": "vase",
+   "thing": true,
+   "score": 0.967226,
+   "area_px": 655
+  },
+  {
+   "id": 4,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.973965,
+   "area_px": 10655
+  },
+  {
+   "id": 5,
+   "label": "door-stuff",
+   "thing": false,
+   "score": 0.997384,
+   "area_px": 119751
+  },
+  {
+   "id": 6,
+   "label": "rug-merged",
+   "thing": false,
+   "score": 0.994278,
+   "area_px": 112762
+  },
+  {
+   "id": 7,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.997044,
+   "area_px": 214166
+  },
+  {
+   "id": 8,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.879415,
+   "area_px": 3874
+  },
+  {
+   "id": 9,
+   "label": "curtain",
+   "thing": false,
+   "score": 0.996917,
+   "area_px": 24314
+  },
+  {
+   "id": 10,
+   "label": "window-other",
+   "thing": false,
+   "score": 0.984424,
+   "area_px": 6316
+  },
+  {
+   "id": 11,
+   "label": "light",
+   "thing": false,
+   "score": 0.974643,
+   "area_px": 6317
+  },
+  {
+   "id": 12,
+   "label": "blanket",
+   "thing": false,
+   "score": 0.92298,
+   "area_px": 3170
+  }
+ ]
+}

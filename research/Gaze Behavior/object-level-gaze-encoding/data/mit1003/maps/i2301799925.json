@@ -1,0 +1,127 @@
+{
+ "stimulus": "i2301799925",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 18923
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.999579,
+   "area_px": 24028
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.966324,
+   "area_px": 1849
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.974379,
+   "area_px": 3127
+  },
+  {
+   "id": 4,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.699189,
+   "area_px": 6329
+  },
+  {
+   "id": 5,
+   "label": "grass-merged",
+   "thing": false,
+   "score": 0.977503,
+   "area_px": 292877
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.999808,
+   "area_px": 27087
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.999693,
+   "area_px": 19433
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.99969,
+   "area_px": 36536
+  },
+  {
+   "id": 9,
+   "label": "person",
+   "thing": true,
+   "score": 0.999472,
+   "area_px": 75210
+  },
+  {
+   "id": 10,
+   "label": "person",
+   "thing": true,
+   "score": 0.85832,
+   "area_px": 1547
+  },
+  {
+   "id": 11,
+   "label": "person",
+   "thing": true,
+   "score": 0.999124,
+   "area_px": 79683
+  },
+  {
+   "id": 12,
+   "label": "umbrella",
+   "thing": true,
+   "score": 0.922028,
+   "area_px": 859
+  },
+  {
+   "id": 13,
+   "label": "person",
+   "thing": true,
+   "score": 0.909742,
+   "area_px": 753
+  },
+  {
+   "id": 14,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.99303,
+   "area_px": 146270
+  },
+  {
+   "id": 15,
+   "label": "person",
+   "thing": true,
+   "score": 0.997119,
+   "area_px": 2992
+  },
+  {
+   "id": 16,
+   "label": "paper-merged",
+   "thing": false,
+   "score": 0.949113,
+   "area_px": 48929
+  }
+ ]
+}

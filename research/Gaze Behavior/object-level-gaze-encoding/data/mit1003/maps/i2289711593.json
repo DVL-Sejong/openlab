@@ -1,0 +1,36 @@
+{
+ "stimulus": "i2289711593",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 81039
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.997415,
+   "area_px": 11643
+  },
+  {
+   "id": 2,
+   "label": "floor-other-merged",
+   "thing": false,
+   "score": 0.982389,
+   "area_px": 381258
+  },
+  {
+   "id": 3,
+   "label": "sports ball",
+   "thing": true,
+   "score": 0.852605,
+   "area_px": 312492
+  }
+ ]
+}

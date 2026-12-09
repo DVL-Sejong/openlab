@@ -1,0 +1,50 @@
+{
+ "stimulus": "i2301179161",
+ "height": 1024,
+ "width": 768,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 232739
+  },
+  {
+   "id": 1,
+   "label": "floor-wood",
+   "thing": false,
+   "score": 0.960606,
+   "area_px": 121348
+  },
+  {
+   "id": 2,
+   "label": "ceiling-merged",
+   "thing": false,
+   "score": 0.917247,
+   "area_px": 64800
+  },
+  {
+   "id": 3,
+   "label": "wall-wood",
+   "thing": false,
+   "score": 0.96563,
+   "area_px": 249478
+  },
+  {
+   "id": 4,
+   "label": "sports ball",
+   "thing": true,
+   "score": 0.802546,
+   "area_px": 112234
+  },
+  {
+   "id": 5,
+   "label": "light",
+   "thing": false,
+   "score": 0.966208,
+   "area_px": 5833
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "stimulus": "i2295551038",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 34240
+  },
+  {
+   "id": 1,
+   "label": "car",
+   "thing": true,
+   "score": 0.999398,
+   "area_px": 317685
+  },
+  {
+   "id": 2,
+   "label": "car",
+   "thing": true,
+   "score": 0.514937,
+   "area_px": 2886
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.76676,
+   "area_px": 550
+  },
+  {
+   "id": 4,
+   "label": "floor-other-merged",
+   "thing": false,
+   "score": 0.98854,
+   "area_px": 259728
+  },
+  {
+   "id": 5,
+   "label": "door-stuff",
+   "thing": false,
+   "score": 0.89904,
+   "area_px": 8660
+  },
+  {
+   "id": 6,
+   "label": "car",
+   "thing": true,
+   "score": 0.961085,
+   "area_px": 13503
+  },
+  {
+   "id": 7,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.994668,
+   "area_px": 148074
+  },
+  {
+   "id": 8,
+   "label": "chair",
+   "thing": true,
+   "score": 0.990846,
+   "area_px": 1106
+  }
+ ]
+}

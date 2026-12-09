@@ -1,0 +1,113 @@
+{
+ "stimulus": "i335910791",
+ "height": 683,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 2947
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.993874,
+   "area_px": 282
+  },
+  {
+   "id": 2,
+   "label": "backpack",
+   "thing": true,
+   "score": 0.500569,
+   "area_px": 1253
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.985009,
+   "area_px": 286
+  },
+  {
+   "id": 4,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.99702,
+   "area_px": 203033
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.997933,
+   "area_px": 6085
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.999526,
+   "area_px": 7262
+  },
+  {
+   "id": 7,
+   "label": "backpack",
+   "thing": true,
+   "score": 0.987656,
+   "area_px": 1410
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.999816,
+   "area_px": 9156
+  },
+  {
+   "id": 9,
+   "label": "person",
+   "thing": true,
+   "score": 0.999791,
+   "area_px": 10083
+  },
+  {
+   "id": 10,
+   "label": "backpack",
+   "thing": true,
+   "score": 0.997955,
+   "area_px": 1138
+  },
+  {
+   "id": 11,
+   "label": "stairs",
+   "thing": false,
+   "score": 0.955889,
+   "area_px": 371536
+  },
+  {
+   "id": 12,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.99699,
+   "area_px": 971
+  },
+  {
+   "id": 13,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.99902,
+   "area_px": 82465
+  },
+  {
+   "id": 14,
+   "label": "handbag",
+   "thing": true,
+   "score": 0.99663,
+   "area_px": 1485
+  }
+ ]
+}

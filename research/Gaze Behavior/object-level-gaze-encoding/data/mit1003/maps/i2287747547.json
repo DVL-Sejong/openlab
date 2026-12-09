@@ -1,0 +1,85 @@
+{
+ "stimulus": "i2287747547",
+ "height": 729,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 8049
+  },
+  {
+   "id": 1,
+   "label": "boat",
+   "thing": true,
+   "score": 0.981196,
+   "area_px": 3813
+  },
+  {
+   "id": 2,
+   "label": "boat",
+   "thing": true,
+   "score": 0.845885,
+   "area_px": 2655
+  },
+  {
+   "id": 3,
+   "label": "boat",
+   "thing": true,
+   "score": 0.999598,
+   "area_px": 15983
+  },
+  {
+   "id": 4,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.828035,
+   "area_px": 47921
+  },
+  {
+   "id": 5,
+   "label": "river",
+   "thing": false,
+   "score": 0.964386,
+   "area_px": 110844
+  },
+  {
+   "id": 6,
+   "label": "boat",
+   "thing": true,
+   "score": 0.998045,
+   "area_px": 14251
+  },
+  {
+   "id": 7,
+   "label": "boat",
+   "thing": true,
+   "score": 0.999632,
+   "area_px": 19580
+  },
+  {
+   "id": 8,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.999274,
+   "area_px": 402956
+  },
+  {
+   "id": 9,
+   "label": "dirt-merged",
+   "thing": false,
+   "score": 0.906392,
+   "area_px": 116791
+  },
+  {
+   "id": 10,
+   "label": "boat",
+   "thing": true,
+   "score": 0.812033,
+   "area_px": 3653
+  }
+ ]
+}

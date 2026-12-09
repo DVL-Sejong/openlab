@@ -1,0 +1,22 @@
+{
+ "stimulus": "i2265609722",
+ "height": 628,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 39797
+  },
+  {
+   "id": 1,
+   "label": "book",
+   "thing": true,
+   "score": 0.986963,
+   "area_px": 603275
+  }
+ ]
+}

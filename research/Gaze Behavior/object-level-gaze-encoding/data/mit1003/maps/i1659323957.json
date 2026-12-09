@@ -1,0 +1,148 @@
+{
+ "stimulus": "i1659323957",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 162612
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.822231,
+   "area_px": 5408
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.990401,
+   "area_px": 63861
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.882117,
+   "area_px": 9510
+  },
+  {
+   "id": 4,
+   "label": "banner",
+   "thing": false,
+   "score": 0.925364,
+   "area_px": 61897
+  },
+  {
+   "id": 5,
+   "label": "person",
+   "thing": true,
+   "score": 0.974076,
+   "area_px": 7223
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.946642,
+   "area_px": 20647
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.965394,
+   "area_px": 29730
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.997373,
+   "area_px": 89793
+  },
+  {
+   "id": 9,
+   "label": "person",
+   "thing": true,
+   "score": 0.869638,
+   "area_px": 9669
+  },
+  {
+   "id": 10,
+   "label": "ceiling-merged",
+   "thing": false,
+   "score": 0.90941,
+   "area_px": 157648
+  },
+  {
+   "id": 11,
+   "label": "person",
+   "thing": true,
+   "score": 0.898983,
+   "area_px": 2610
+  },
+  {
+   "id": 12,
+   "label": "person",
+   "thing": true,
+   "score": 0.985048,
+   "area_px": 79145
+  },
+  {
+   "id": 13,
+   "label": "person",
+   "thing": true,
+   "score": 0.87117,
+   "area_px": 1740
+  },
+  {
+   "id": 14,
+   "label": "person",
+   "thing": true,
+   "score": 0.906723,
+   "area_px": 11126
+  },
+  {
+   "id": 15,
+   "label": "person",
+   "thing": true,
+   "score": 0.866872,
+   "area_px": 9659
+  },
+  {
+   "id": 16,
+   "label": "person",
+   "thing": true,
+   "score": 0.902982,
+   "area_px": 5398
+  },
+  {
+   "id": 17,
+   "label": "person",
+   "thing": true,
+   "score": 0.860112,
+   "area_px": 7346
+  },
+  {
+   "id": 18,
+   "label": "person",
+   "thing": true,
+   "score": 0.941494,
+   "area_px": 46040
+  },
+  {
+   "id": 19,
+   "label": "person",
+   "thing": true,
+   "score": 0.910106,
+   "area_px": 5370
+  }
+ ]
+}

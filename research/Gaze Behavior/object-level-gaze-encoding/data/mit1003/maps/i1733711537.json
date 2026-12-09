@@ -1,0 +1,176 @@
+{
+ "stimulus": "i1733711537",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 67470
+  },
+  {
+   "id": 1,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.979129,
+   "area_px": 2013
+  },
+  {
+   "id": 2,
+   "label": "car",
+   "thing": true,
+   "score": 0.987725,
+   "area_px": 2660
+  },
+  {
+   "id": 3,
+   "label": "car",
+   "thing": true,
+   "score": 0.998415,
+   "area_px": 39573
+  },
+  {
+   "id": 4,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.938807,
+   "area_px": 1133
+  },
+  {
+   "id": 5,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.886037,
+   "area_px": 327777
+  },
+  {
+   "id": 6,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.988346,
+   "area_px": 1659
+  },
+  {
+   "id": 7,
+   "label": "car",
+   "thing": true,
+   "score": 0.986976,
+   "area_px": 22559
+  },
+  {
+   "id": 8,
+   "label": "door-stuff",
+   "thing": false,
+   "score": 0.955849,
+   "area_px": 16181
+  },
+  {
+   "id": 9,
+   "label": "road",
+   "thing": false,
+   "score": 0.993786,
+   "area_px": 41652
+  },
+  {
+   "id": 10,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.992331,
+   "area_px": 19543
+  },
+  {
+   "id": 11,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.986986,
+   "area_px": 792
+  },
+  {
+   "id": 12,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.983405,
+   "area_px": 4114
+  },
+  {
+   "id": 13,
+   "label": "pavement-merged",
+   "thing": false,
+   "score": 0.992417,
+   "area_px": 50954
+  },
+  {
+   "id": 14,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.992794,
+   "area_px": 12523
+  },
+  {
+   "id": 15,
+   "label": "floor-other-merged",
+   "thing": false,
+   "score": 0.815856,
+   "area_px": 3551
+  },
+  {
+   "id": 16,
+   "label": "car",
+   "thing": true,
+   "score": 0.991807,
+   "area_px": 3124
+  },
+  {
+   "id": 17,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.982131,
+   "area_px": 3213
+  },
+  {
+   "id": 18,
+   "label": "fence-merged",
+   "thing": false,
+   "score": 0.9683,
+   "area_px": 2235
+  },
+  {
+   "id": 19,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.998761,
+   "area_px": 75149
+  },
+  {
+   "id": 20,
+   "label": "bench",
+   "thing": true,
+   "score": 0.996746,
+   "area_px": 6038
+  },
+  {
+   "id": 21,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.982142,
+   "area_px": 3006
+  },
+  {
+   "id": 22,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.856016,
+   "area_px": 19823
+  },
+  {
+   "id": 23,
+   "label": "roof",
+   "thing": false,
+   "score": 0.922695,
+   "area_px": 59690
+  }
+ ]
+}

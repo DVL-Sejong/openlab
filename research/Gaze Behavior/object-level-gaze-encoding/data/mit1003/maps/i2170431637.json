@@ -1,0 +1,57 @@
+{
+ "stimulus": "i2170431637",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 105879
+  },
+  {
+   "id": 1,
+   "label": "broccoli",
+   "thing": true,
+   "score": 0.797777,
+   "area_px": 3686
+  },
+  {
+   "id": 2,
+   "label": "bowl",
+   "thing": true,
+   "score": 0.98305,
+   "area_px": 607123
+  },
+  {
+   "id": 3,
+   "label": "person",
+   "thing": true,
+   "score": 0.905318,
+   "area_px": 8212
+  },
+  {
+   "id": 4,
+   "label": "table-merged",
+   "thing": false,
+   "score": 0.764267,
+   "area_px": 2369
+  },
+  {
+   "id": 5,
+   "label": "spoon",
+   "thing": true,
+   "score": 0.985938,
+   "area_px": 38782
+  },
+  {
+   "id": 6,
+   "label": "broccoli",
+   "thing": true,
+   "score": 0.962126,
+   "area_px": 20381
+  }
+ ]
+}

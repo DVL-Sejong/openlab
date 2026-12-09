@@ -1,0 +1,29 @@
+{
+ "stimulus": "i2108405712",
+ "height": 1024,
+ "width": 873,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 3931
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.999483,
+   "area_px": 347567
+  },
+  {
+   "id": 2,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.797166,
+   "area_px": 542454
+  }
+ ]
+}

@@ -1,0 +1,169 @@
+{
+ "stimulus": "i2281397626",
+ "height": 768,
+ "width": 1024,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 44911
+  },
+  {
+   "id": 1,
+   "label": "person",
+   "thing": true,
+   "score": 0.99469,
+   "area_px": 1875
+  },
+  {
+   "id": 2,
+   "label": "person",
+   "thing": true,
+   "score": 0.965918,
+   "area_px": 210
+  },
+  {
+   "id": 3,
+   "label": "car",
+   "thing": true,
+   "score": 0.989626,
+   "area_px": 263820
+  },
+  {
+   "id": 4,
+   "label": "person",
+   "thing": true,
+   "score": 0.989819,
+   "area_px": 4018
+  },
+  {
+   "id": 5,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.692041,
+   "area_px": 27587
+  },
+  {
+   "id": 6,
+   "label": "person",
+   "thing": true,
+   "score": 0.995941,
+   "area_px": 1590
+  },
+  {
+   "id": 7,
+   "label": "person",
+   "thing": true,
+   "score": 0.996319,
+   "area_px": 949
+  },
+  {
+   "id": 8,
+   "label": "person",
+   "thing": true,
+   "score": 0.999128,
+   "area_px": 4409
+  },
+  {
+   "id": 9,
+   "label": "floor-wood",
+   "thing": false,
+   "score": 0.994167,
+   "area_px": 183884
+  },
+  {
+   "id": 10,
+   "label": "person",
+   "thing": true,
+   "score": 0.98941,
+   "area_px": 1881
+  },
+  {
+   "id": 11,
+   "label": "ceiling-merged",
+   "thing": false,
+   "score": 0.984615,
+   "area_px": 181397
+  },
+  {
+   "id": 12,
+   "label": "person",
+   "thing": true,
+   "score": 0.99914,
+   "area_px": 5896
+  },
+  {
+   "id": 13,
+   "label": "person",
+   "thing": true,
+   "score": 0.998448,
+   "area_px": 9803
+  },
+  {
+   "id": 14,
+   "label": "car",
+   "thing": true,
+   "score": 0.989843,
+   "area_px": 4114
+  },
+  {
+   "id": 15,
+   "label": "clock",
+   "thing": true,
+   "score": 0.748724,
+   "area_px": 1040
+  },
+  {
+   "id": 16,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.982859,
+   "area_px": 8205
+  },
+  {
+   "id": 17,
+   "label": "car",
+   "thing": true,
+   "score": 0.924903,
+   "area_px": 545
+  },
+  {
+   "id": 18,
+   "label": "person",
+   "thing": true,
+   "score": 0.99589,
+   "area_px": 4086
+  },
+  {
+   "id": 19,
+   "label": "floor-other-merged",
+   "thing": false,
+   "score": 0.895249,
+   "area_px": 6132
+  },
+  {
+   "id": 20,
+   "label": "person",
+   "thing": true,
+   "score": 0.961172,
+   "area_px": 2536
+  },
+  {
+   "id": 21,
+   "label": "person",
+   "thing": true,
+   "score": 0.941991,
+   "area_px": 369
+  },
+  {
+   "id": 22,
+   "label": "curtain",
+   "thing": false,
+   "score": 0.992475,
+   "area_px": 27175
+  }
+ ]
+}

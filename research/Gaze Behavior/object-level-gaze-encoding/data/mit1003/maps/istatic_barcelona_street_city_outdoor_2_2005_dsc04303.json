@@ -1,0 +1,29 @@
+{
+ "stimulus": "istatic_barcelona_street_city_outdoor_2_2005_dsc04303",
+ "height": 1024,
+ "width": 768,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 15482
+  },
+  {
+   "id": 1,
+   "label": "building-other-merged",
+   "thing": false,
+   "score": 0.99604,
+   "area_px": 391743
+  },
+  {
+   "id": 2,
+   "label": "sky-other-merged",
+   "thing": false,
+   "score": 0.99908,
+   "area_px": 379207
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "stimulus": "i1247865242",
+ "height": 1024,
+ "width": 768,
+ "model": "EoMT (ViT-g, 1280 px, COCO panoptic)",
+ "units": [
+  {
+   "id": 0,
+   "label": "unlabeled",
+   "thing": null,
+   "score": null,
+   "area_px": 244609
+  },
+  {
+   "id": 1,
+   "label": "vase",
+   "thing": true,
+   "score": 0.995562,
+   "area_px": 12707
+  },
+  {
+   "id": 2,
+   "label": "vase",
+   "thing": true,
+   "score": 0.99857,
+   "area_px": 16345
+  },
+  {
+   "id": 3,
+   "label": "floor-other-merged",
+   "thing": false,
+   "score": 0.983668,
+   "area_px": 74505
+  },
+  {
+   "id": 4,
+   "label": "potted plant",
+   "thing": true,
+   "score": 0.991366,
+   "area_px": 15689
+  },
+  {
+   "id": 5,
+   "label": "wall-other-merged",
+   "thing": false,
+   "score": 0.969917,
+   "area_px": 342412
+  },
+  {
+   "id": 6,
+   "label": "tree-merged",
+   "thing": false,
+   "score": 0.958608,
+   "area_px": 80165
+  }
+ ]
+}
