@@ -43,10 +43,13 @@ def transition_scores(reference, sequence) -> dict:
 
 def compare_sequences(a, b) -> dict:
     """Two sequences compared without a reference: whether they are identical, whether they hold the
-    same set of units, and the LCS divided by the length of the longer one (None if one is empty)."""
+    same set of units, and the LCS divided by the length of the longer and of the shorter one (None if
+    one is empty)."""
     a, b = list(a), list(b)
+    lcs = lcs_length(a, b)
     return dict(identical=a == b, same_set=set(a) == set(b),
-                lcs_over_longer=lcs_length(a, b) / max(len(a), len(b)) if a and b else None)
+                lcs_over_longer=lcs / max(len(a), len(b)) if a and b else None,
+                lcs_over_shorter=lcs / min(len(a), len(b)) if a and b else None)
 
 
 def sequence_measures(sequence) -> dict:

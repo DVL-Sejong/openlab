@@ -63,6 +63,7 @@ class Measures(unittest.TestCase):
     def test_direct_comparison(self):
         c = og.compare_sequences([1, 2, 1, 3], [1, 3])
         self.assertEqual((c['identical'], c['same_set'], c['lcs_over_longer']), (False, False, 0.5))
+        self.assertEqual(c['lcs_over_shorter'], 1.0)
         c = og.compare_sequences([1, 2, 1], [2, 1])
         self.assertEqual((c['identical'], c['same_set']), (False, True))
         self.assertIsNone(og.compare_sequences([1, 2], [])['lcs_over_longer'])

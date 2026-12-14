@@ -58,9 +58,9 @@ The samples of this dataset carry no timestamps and are placed on a 240 Hz grid.
 
 For both recordings, the first command that reads the recording converts the eye data into `data/<recording>/gaze/` and writes `data/<recording>/observations.csv`. Invalid samples and samples outside the stimulus are removed, and the remaining samples keep their place in time. Nothing else has to be prepared. For the stimuli, the observers, the apparatus and the procedure, please refer to the original papers:
 
-> K. A. Ehinger, B. Hidalgo-Sotelo, A. Torralba, and A. Oliva. Modelling search for people in 900 scenes: A combined source model of eye guidance. *Visual Cognition*, 17(6-7):945–978, 2009.
+> K. A. Ehinger, B. Hidalgo-Sotelo, A. Torralba, and A. Oliva. Modelling search for people in 900 scenes: A combined source model of eye guidance. *Visual Cognition*, 17(6–7):945–978, 2009.
 
-> T. Judd, K. Ehinger, F. Durand, and A. Torralba. Learning to predict where humans look. In *IEEE 12th International Conference on Computer Vision*, pages 2106–2113, 2009.
+> T. Judd, K. Ehinger, F. Durand, and A. Torralba. Learning to predict where humans look. In *2009 IEEE 12th International Conference on Computer Vision (ICCV)*, pages 2106–2113, 2009.
 
 **Free viewing at 30 Hz.** The gaze data collected for this work are available from the corresponding author on reasonable request.
 
@@ -95,14 +95,14 @@ Inputs are timestamps in microseconds, gaze coordinates in stimulus pixels, and 
 | `encode_coordinate_level(..., assignment='mode', radius_px=...)` | the same events with the most frequent stabilized label of their samples (I-VT, mode) |
 | `transition_sequence` | units of the fixation events in temporal order, consecutive repetitions collapsed |
 | `reference_sequence` | reference sequence, the units of the visits built from the samples |
-| `compare_sequences` | two sequences compared directly: identical, same set of units, LCS over the length of the longer one |
+| `compare_sequences` | two sequences compared directly: identical, same set of units, LCS over the length of the longer and of the shorter one |
 | `transition_scores` | LCS and edit distance normalized by the reference length, and the precision |
 | `sequence_measures` | distinct units, transitions and revisits of a sequence |
 | `dwell_times`, `longest_dwell` | summed duration of the fixation events on each unit, and the unit of longest dwell time over the observers of a stimulus |
 | `transition_counts`, `most_frequent_transitions`, `distribution_overlap` | transitions between two units counted over the observers of a stimulus, the most frequent ones, and the overlap of two such distributions |
 | `path_geometry` | Jaccard similarity, DTW and discrete Fréchet distance against the recorded samples |
 
-`min_samples` of the two encoders drops fixation events of fewer samples, which gives a minimum duration.
+`min_samples` of the two encoding functions drops fixation events of fewer samples, which gives a minimum duration.
 
 ## Examples
 
