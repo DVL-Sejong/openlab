@@ -2,7 +2,7 @@
 
 Code and data for the paper
 
-> **Object Assignment for Gaze Samples and the Scale of Transitions Between Visited Objects in Images**<br>
+> **Dependence of Object-Level Scanpaths on Object Assignment, Spatial Scale, and Image Segmentation**<br>
 > Sangbong Yoo<sup>1</sup> and Yun Jang<sup>2</sup> (corresponding author)<br>
 > <sup>1</sup> Korea Institute of Science and Technology (KIST), Seoul, South Korea<br>
 > <sup>2</sup> Sejong University, Seoul, South Korea
